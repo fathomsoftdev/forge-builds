@@ -1,5 +1,10 @@
 # Forge Builds for Android
 
+## Screenshots
+
+<img src="docs/screenshots/build.jpg" alt="Build overview" width="180"> <img src="docs/screenshots/tree.jpg" alt="Passive tree with level slider" width="180"> <img src="docs/screenshots/skills.jpg" alt="Skills and supports" width="180"> <img src="docs/screenshots/gear.jpg" alt="Gear" width="180"> <img src="docs/screenshots/tools.jpg" alt="Build tools" width="180">
+
+
 > **0.7.0.** App id `com.forge.builds`. 1.0 game data from PoB2 `dev` commit
 > d6633d6 (`launchExport` in `pob-dev.lock.json`); older builds keep the legacy rules
 > (`pob-lua-legacy.json`). MIT licensed; see `LICENSE` and `THIRD-PARTY-NOTICES.md`.
