@@ -1,0 +1,433 @@
+{
+  "captures": [
+    {
+      "requestUrl": "https://www.poe2wiki.net/w/api.php?action=query&titles=File%3AAgainst%20the%20Darkness%20inventory%20icon.png%7CFile%3AAlpha%27s%20Howl%20inventory%20icon.png%7CFile%3ARope%20Cuffs%20inventory%20icon.png%7CFile%3ASapphire%20inventory%20icon.png%7CFile%3AFor%20Utopia%20inventory%20icon.png%7CFile%3AFrom%20Nothing%20inventory%20icon.png%7CFile%3AGrip%20of%20Kulemak%20inventory%20icon.png%7CFile%3AHeart%20of%20the%20Well%20inventory%20icon.png%7CFile%3ALavianga%27s%20Spirits%20inventory%20icon.png%7CFile%3AMageblood%20inventory%20icon.png%7CFile%3AMegalomaniac%20inventory%20icon.png%7CFile%3ANascent%20Hope%20inventory%20icon.png%7CFile%3ARedblade%20Banner%20inventory%20icon.png%7CFile%3AShrine%20Sceptre%20%28Lightning%29%20inventory%20icon.png%7CFile%3AStellar%20Amulet%20inventory%20icon.png%7CFile%3AReefsteel%20Greaves%20inventory%20icon.png%7CFile%3AThe%20Black%20Cat%20inventory%20icon.png%7CFile%3AUltimate%20Life%20Flask%20inventory%20icon.png%7CFile%3APelt%20Mantle%20inventory%20icon.png&prop=imageinfo&iiprop=url&format=json&origin=*",
+      "requestedTitles": [
+        "File:Against the Darkness inventory icon.png",
+        "File:Alpha's Howl inventory icon.png",
+        "File:For Utopia inventory icon.png",
+        "File:From Nothing inventory icon.png",
+        "File:Grip of Kulemak inventory icon.png",
+        "File:Heart of the Well inventory icon.png",
+        "File:Lavianga's Spirits inventory icon.png",
+        "File:Mageblood inventory icon.png",
+        "File:Megalomaniac inventory icon.png",
+        "File:Nascent Hope inventory icon.png",
+        "File:Pelt Mantle inventory icon.png",
+        "File:Redblade Banner inventory icon.png",
+        "File:Reefsteel Greaves inventory icon.png",
+        "File:Rope Cuffs inventory icon.png",
+        "File:Sapphire inventory icon.png",
+        "File:Shrine Sceptre (Lightning) inventory icon.png",
+        "File:Stellar Amulet inventory icon.png",
+        "File:The Black Cat inventory icon.png",
+        "File:Ultimate Life Flask inventory icon.png"
+      ],
+      "response": {
+        "bytes": 6882,
+        "path": "wiki-reference-imageinfo.json",
+        "sha256": "d72d02b6d4c04f402b4a71f146c461f0c343807c3ae42bbcce0b59709715a14d"
+      }
+    }
+  ],
+  "entries": [
+    {
+      "bytes": 23266,
+      "contentType": "image/png",
+      "descriptionUrl": "https://www.poe2wiki.net/wiki/File:Against_the_Darkness_inventory_icon.png",
+      "fileTitle": "File:Against the Darkness inventory icon.png",
+      "filename": "wiki_8a37da3c586e551d96791454.png",
+      "finalUrl": "https://www.poe2wiki.net/images/f/f7/Against_the_Darkness_inventory_icon.png",
+      "image": {
+        "format": "PNG",
+        "height": 108,
+        "width": 108
+      },
+      "imageUrl": "https://www.poe2wiki.net/images/f/f7/Against_the_Darkness_inventory_icon.png",
+      "name": "Against the Darkness",
+      "pageId": 3533,
+      "response": "wiki-reference-imageinfo.json",
+      "sha256": "20d7a780cdf55b7c18815b40b7e7d68de28d471991420c3eddd80df55141d90f"
+    },
+    {
+      "bytes": 57050,
+      "contentType": "image/png",
+      "descriptionUrl": "https://www.poe2wiki.net/wiki/File:Alpha%27s_Howl_inventory_icon.png",
+      "fileTitle": "File:Alpha's Howl inventory icon.png",
+      "filename": "wiki_02b45de98c732a2e1880c14b.png",
+      "finalUrl": "https://www.poe2wiki.net/images/e/ec/Alpha%27s_Howl_inventory_icon.png",
+      "image": {
+        "format": "PNG",
+        "height": 212,
+        "width": 212
+      },
+      "imageUrl": "https://www.poe2wiki.net/images/e/ec/Alpha%27s_Howl_inventory_icon.png",
+      "name": "Alpha's Howl",
+      "pageId": 4627,
+      "response": "wiki-reference-imageinfo.json",
+      "sha256": "0c8bd63a5572b28b87037016f4391fdee275988b412c16ee08012455534ca067"
+    },
+    {
+      "bytes": 100396,
+      "contentType": "image/png",
+      "descriptionUrl": "https://www.poe2wiki.net/wiki/File:Pelt_Mantle_inventory_icon.png",
+      "fileTitle": "File:Pelt Mantle inventory icon.png",
+      "filename": "wiki_7af6c73c7954ce72d09170bf.png",
+      "finalUrl": "https://www.poe2wiki.net/images/8/85/Pelt_Mantle_inventory_icon.png",
+      "image": {
+        "format": "PNG",
+        "height": 316,
+        "width": 212
+      },
+      "imageUrl": "https://www.poe2wiki.net/images/8/85/Pelt_Mantle_inventory_icon.png",
+      "name": "Bearskin Mantle",
+      "pageId": 3381,
+      "response": "wiki-reference-imageinfo.json",
+      "sha256": "e462726cd55417032d9751eb45dcf27038cbd85fd8c7ef1ca4906d53fae5b30c"
+    },
+    {
+      "bytes": 72229,
+      "contentType": "image/png",
+      "descriptionUrl": "https://www.poe2wiki.net/wiki/File:Rope_Cuffs_inventory_icon.png",
+      "fileTitle": "File:Rope Cuffs inventory icon.png",
+      "filename": "wiki_ef29a80dddacad69bc56a668.png",
+      "finalUrl": "https://www.poe2wiki.net/images/2/21/Rope_Cuffs_inventory_icon.png",
+      "image": {
+        "format": "PNG",
+        "height": 212,
+        "width": 212
+      },
+      "imageUrl": "https://www.poe2wiki.net/images/2/21/Rope_Cuffs_inventory_icon.png",
+      "name": "Bound Cuffs",
+      "pageId": 5276,
+      "response": "wiki-reference-imageinfo.json",
+      "sha256": "f86ced4fae7ce958ea3f135c3e66e277bc3996cf7cc6f2115a2ec8027b5a90c1"
+    },
+    {
+      "bytes": 72229,
+      "contentType": "image/png",
+      "descriptionUrl": "https://www.poe2wiki.net/wiki/File:Rope_Cuffs_inventory_icon.png",
+      "fileTitle": "File:Rope Cuffs inventory icon.png",
+      "filename": "wiki_ef29a80dddacad69bc56a668.png",
+      "finalUrl": "https://www.poe2wiki.net/images/2/21/Rope_Cuffs_inventory_icon.png",
+      "image": {
+        "format": "PNG",
+        "height": 212,
+        "width": 212
+      },
+      "imageUrl": "https://www.poe2wiki.net/images/2/21/Rope_Cuffs_inventory_icon.png",
+      "name": "Braided Cuffs",
+      "pageId": 5276,
+      "response": "wiki-reference-imageinfo.json",
+      "sha256": "f86ced4fae7ce958ea3f135c3e66e277bc3996cf7cc6f2115a2ec8027b5a90c1"
+    },
+    {
+      "bytes": 22986,
+      "contentType": "image/png",
+      "descriptionUrl": "https://www.poe2wiki.net/wiki/File:Sapphire_inventory_icon.png",
+      "fileTitle": "File:Sapphire inventory icon.png",
+      "filename": "wiki_225015d0faf58bcaed61d863.png",
+      "finalUrl": "https://www.poe2wiki.net/images/3/3d/Sapphire_inventory_icon.png",
+      "image": {
+        "format": "PNG",
+        "height": 108,
+        "width": 108
+      },
+      "imageUrl": "https://www.poe2wiki.net/images/3/3d/Sapphire_inventory_icon.png",
+      "name": "Diamond",
+      "pageId": 3779,
+      "response": "wiki-reference-imageinfo.json",
+      "sha256": "2d5dbc92f7c008c2cceff070e3eadac578d877542c9baca23e1a4a97dca0b8fd"
+    },
+    {
+      "bytes": 24151,
+      "contentType": "image/png",
+      "descriptionUrl": "https://www.poe2wiki.net/wiki/File:For_Utopia_inventory_icon.png",
+      "fileTitle": "File:For Utopia inventory icon.png",
+      "filename": "wiki_33ea9e6042e640c3730be962.png",
+      "finalUrl": "https://www.poe2wiki.net/images/a/a4/For_Utopia_inventory_icon.png",
+      "image": {
+        "format": "PNG",
+        "height": 108,
+        "width": 108
+      },
+      "imageUrl": "https://www.poe2wiki.net/images/a/a4/For_Utopia_inventory_icon.png",
+      "name": "For Utopia",
+      "pageId": 8383,
+      "response": "wiki-reference-imageinfo.json",
+      "sha256": "a7fc7095416a4cba1651f3f71d5ac5946c5200af6bb331e1f17f87b1168129be"
+    },
+    {
+      "bytes": 23354,
+      "contentType": "image/png",
+      "descriptionUrl": "https://www.poe2wiki.net/wiki/File:From_Nothing_inventory_icon.png",
+      "fileTitle": "File:From Nothing inventory icon.png",
+      "filename": "wiki_1364e778045fc1bb64b92247.png",
+      "finalUrl": "https://www.poe2wiki.net/images/b/b9/From_Nothing_inventory_icon.png",
+      "image": {
+        "format": "PNG",
+        "height": 108,
+        "width": 108
+      },
+      "imageUrl": "https://www.poe2wiki.net/images/b/b9/From_Nothing_inventory_icon.png",
+      "name": "From Nothing",
+      "pageId": 4474,
+      "response": "wiki-reference-imageinfo.json",
+      "sha256": "4851dedbbe83fca2d16ef4da42fa212f1f43faea982a22bca877a73036103f8d"
+    },
+    {
+      "bytes": 14585,
+      "contentType": "image/png",
+      "descriptionUrl": "https://www.poe2wiki.net/wiki/File:Grip_of_Kulemak_inventory_icon.png",
+      "fileTitle": "File:Grip of Kulemak inventory icon.png",
+      "filename": "wiki_31068817ce4220b02294530a.png",
+      "finalUrl": "https://www.poe2wiki.net/images/0/09/Grip_of_Kulemak_inventory_icon.png",
+      "image": {
+        "format": "PNG",
+        "height": 108,
+        "width": 108
+      },
+      "imageUrl": "https://www.poe2wiki.net/images/0/09/Grip_of_Kulemak_inventory_icon.png",
+      "name": "Grip of Kulemak",
+      "pageId": 10686,
+      "response": "wiki-reference-imageinfo.json",
+      "sha256": "7689a379a40771ddcfeebf5bfa9bb17a042616ab343e54c0253c2f50d013926d"
+    },
+    {
+      "bytes": 17992,
+      "contentType": "image/png",
+      "descriptionUrl": "https://www.poe2wiki.net/wiki/File:Heart_of_the_Well_inventory_icon.png",
+      "fileTitle": "File:Heart of the Well inventory icon.png",
+      "filename": "wiki_af70b9d204182b95455ee806.png",
+      "finalUrl": "https://www.poe2wiki.net/images/5/57/Heart_of_the_Well_inventory_icon.png",
+      "image": {
+        "format": "PNG",
+        "height": 108,
+        "width": 108
+      },
+      "imageUrl": "https://www.poe2wiki.net/images/5/57/Heart_of_the_Well_inventory_icon.png",
+      "name": "Heart of the Well",
+      "pageId": 10440,
+      "response": "wiki-reference-imageinfo.json",
+      "sha256": "7c482f4df9f3c318a4eeccbfd6e916183b00a72190e32df1909e92071e3bc978"
+    },
+    {
+      "bytes": 43208,
+      "contentType": "image/png",
+      "descriptionUrl": "https://www.poe2wiki.net/wiki/File:Lavianga%27s_Spirits_inventory_icon.png",
+      "fileTitle": "File:Lavianga's Spirits inventory icon.png",
+      "filename": "wiki_2a024391037e711bf5228ee5.png",
+      "finalUrl": "https://www.poe2wiki.net/images/a/a7/Lavianga%27s_Spirits_inventory_icon.png",
+      "image": {
+        "format": "PNG",
+        "height": 212,
+        "width": 105
+      },
+      "imageUrl": "https://www.poe2wiki.net/images/a/a7/Lavianga%27s_Spirits_inventory_icon.png",
+      "name": "Lavianga's Spirits",
+      "pageId": 35700,
+      "response": "wiki-reference-imageinfo.json",
+      "sha256": "817a8dcd1036fd9c1272b27be42ee24d46d45bd0662394013f764152c42bdf60"
+    },
+    {
+      "bytes": 34440,
+      "contentType": "image/png",
+      "descriptionUrl": "https://www.poe2wiki.net/wiki/File:Mageblood_inventory_icon.png",
+      "fileTitle": "File:Mageblood inventory icon.png",
+      "filename": "wiki_44f28865f91c3ca6b1c3dfae.png",
+      "finalUrl": "https://www.poe2wiki.net/images/c/c0/Mageblood_inventory_icon.png",
+      "image": {
+        "format": "PNG",
+        "height": 108,
+        "width": 212
+      },
+      "imageUrl": "https://www.poe2wiki.net/images/c/c0/Mageblood_inventory_icon.png",
+      "name": "Mageblood",
+      "pageId": 37183,
+      "response": "wiki-reference-imageinfo.json",
+      "sha256": "a619f0c5c30f408f523743f62d8d387679a46552db88d2ed7e64afadfe4543c7"
+    },
+    {
+      "bytes": 20974,
+      "contentType": "image/png",
+      "descriptionUrl": "https://www.poe2wiki.net/wiki/File:Megalomaniac_inventory_icon.png",
+      "fileTitle": "File:Megalomaniac inventory icon.png",
+      "filename": "wiki_b798d5e8f3a263f5f4e355fa.png",
+      "finalUrl": "https://www.poe2wiki.net/images/d/df/Megalomaniac_inventory_icon.png",
+      "image": {
+        "format": "PNG",
+        "height": 108,
+        "width": 108
+      },
+      "imageUrl": "https://www.poe2wiki.net/images/d/df/Megalomaniac_inventory_icon.png",
+      "name": "Megalomaniac",
+      "pageId": 5051,
+      "response": "wiki-reference-imageinfo.json",
+      "sha256": "ea4d955733d92d4cfce39371c38879fbe235f5bb69752a98e67eaa8a9f0649ab"
+    },
+    {
+      "bytes": 23082,
+      "contentType": "image/png",
+      "descriptionUrl": "https://www.poe2wiki.net/wiki/File:Nascent_Hope_inventory_icon.png",
+      "fileTitle": "File:Nascent Hope inventory icon.png",
+      "filename": "wiki_9476c3c4a15d8e8bc1ae4cf9.png",
+      "finalUrl": "https://www.poe2wiki.net/images/6/66/Nascent_Hope_inventory_icon.png",
+      "image": {
+        "format": "PNG",
+        "height": 108,
+        "width": 108
+      },
+      "imageUrl": "https://www.poe2wiki.net/images/6/66/Nascent_Hope_inventory_icon.png",
+      "name": "Nascent Hope",
+      "pageId": 8432,
+      "response": "wiki-reference-imageinfo.json",
+      "sha256": "a407d95a62bfe7ec3c8ad67e9515cf7e0b7551840132826dcbdc02e6f9eacea8"
+    },
+    {
+      "bytes": 168317,
+      "contentType": "image/png",
+      "descriptionUrl": "https://www.poe2wiki.net/wiki/File:Redblade_Banner_inventory_icon.png",
+      "fileTitle": "File:Redblade Banner inventory icon.png",
+      "filename": "wiki_c34873956555e1a64b49e177.png",
+      "finalUrl": "https://www.poe2wiki.net/images/a/af/Redblade_Banner_inventory_icon.png",
+      "image": {
+        "format": "PNG",
+        "height": 420,
+        "width": 212
+      },
+      "imageUrl": "https://www.poe2wiki.net/images/a/af/Redblade_Banner_inventory_icon.png",
+      "name": "Redblade Banner",
+      "pageId": 8322,
+      "response": "wiki-reference-imageinfo.json",
+      "sha256": "f23ddf50dd3272e7f6c7ea1ed074db14890a4dac47ceffc6e1c2ed601cc5260e"
+    },
+    {
+      "bytes": 40427,
+      "contentType": "image/png",
+      "descriptionUrl": "https://www.poe2wiki.net/wiki/File:Shrine_Sceptre_(Lightning)_inventory_icon.png",
+      "fileTitle": "File:Shrine Sceptre (Lightning) inventory icon.png",
+      "filename": "wiki_84a436544de1e80c9ac99415.png",
+      "finalUrl": "https://www.poe2wiki.net/images/6/61/Shrine_Sceptre_%28Lightning%29_inventory_icon.png",
+      "image": {
+        "format": "PNG",
+        "height": 316,
+        "width": 212
+      },
+      "imageUrl": "https://www.poe2wiki.net/images/6/61/Shrine_Sceptre_%28Lightning%29_inventory_icon.png",
+      "name": "Shrine Sceptre",
+      "pageId": 3525,
+      "response": "wiki-reference-imageinfo.json",
+      "sha256": "ba34f127f41f82e39f2413440acb7e1cd3ff7abdc97b3c5b9ae14aef66c153f7"
+    },
+    {
+      "bytes": 17456,
+      "contentType": "image/png",
+      "descriptionUrl": "https://www.poe2wiki.net/wiki/File:Stellar_Amulet_inventory_icon.png",
+      "fileTitle": "File:Stellar Amulet inventory icon.png",
+      "filename": "wiki_fb6ba97b8660b6610774bfcb.png",
+      "finalUrl": "https://www.poe2wiki.net/images/2/22/Stellar_Amulet_inventory_icon.png",
+      "image": {
+        "format": "PNG",
+        "height": 108,
+        "width": 108
+      },
+      "imageUrl": "https://www.poe2wiki.net/images/2/22/Stellar_Amulet_inventory_icon.png",
+      "name": "Stellar Amulet",
+      "pageId": 2494,
+      "response": "wiki-reference-imageinfo.json",
+      "sha256": "aa898c4bd28d284ec643f41710d06ae466b3a6bac40bf9dc95912890c58298ed"
+    },
+    {
+      "bytes": 50909,
+      "contentType": "image/png",
+      "descriptionUrl": "https://www.poe2wiki.net/wiki/File:Reefsteel_Greaves_inventory_icon.png",
+      "fileTitle": "File:Reefsteel Greaves inventory icon.png",
+      "filename": "wiki_e0b81b6f6e99aec8f6e250e9.png",
+      "finalUrl": "https://www.poe2wiki.net/images/d/df/Reefsteel_Greaves_inventory_icon.png",
+      "image": {
+        "format": "PNG",
+        "height": 212,
+        "width": 212
+      },
+      "imageUrl": "https://www.poe2wiki.net/images/d/df/Reefsteel_Greaves_inventory_icon.png",
+      "name": "Tasalian Greaves",
+      "pageId": 10014,
+      "response": "wiki-reference-imageinfo.json",
+      "sha256": "2a3b2955e18962e816f8e26112076e85ba92cdce4cb384abd56812e25411dada"
+    },
+    {
+      "bytes": 18376,
+      "contentType": "image/png",
+      "descriptionUrl": "https://www.poe2wiki.net/wiki/File:The_Black_Cat_inventory_icon.png",
+      "fileTitle": "File:The Black Cat inventory icon.png",
+      "filename": "wiki_337170830cb43943f99bf4c7.png",
+      "finalUrl": "https://www.poe2wiki.net/images/b/b6/The_Black_Cat_inventory_icon.png",
+      "image": {
+        "format": "PNG",
+        "height": 108,
+        "width": 108
+      },
+      "imageUrl": "https://www.poe2wiki.net/images/b/b6/The_Black_Cat_inventory_icon.png",
+      "name": "The Black Cat",
+      "pageId": 8388,
+      "response": "wiki-reference-imageinfo.json",
+      "sha256": "5f336bbcc5c61c63d87c9a49e579d085ddadd912dd4aaa78b60f59652d065f0b"
+    },
+    {
+      "bytes": 37311,
+      "contentType": "image/png",
+      "descriptionUrl": "https://www.poe2wiki.net/wiki/File:Ultimate_Life_Flask_inventory_icon.png",
+      "fileTitle": "File:Ultimate Life Flask inventory icon.png",
+      "filename": "wiki_4c74e4bdc35bf115807a5c66.png",
+      "finalUrl": "https://www.poe2wiki.net/images/c/c4/Ultimate_Life_Flask_inventory_icon.png",
+      "image": {
+        "format": "PNG",
+        "height": 212,
+        "width": 105
+      },
+      "imageUrl": "https://www.poe2wiki.net/images/c/c4/Ultimate_Life_Flask_inventory_icon.png",
+      "name": "Ultimate Life Flask",
+      "pageId": 3081,
+      "response": "wiki-reference-imageinfo.json",
+      "sha256": "6b4283d14a075f58401198933b91dad15eacf8723ffdc4abbf166f5d400866e7"
+    },
+    {
+      "bytes": 100396,
+      "contentType": "image/png",
+      "descriptionUrl": "https://www.poe2wiki.net/wiki/File:Pelt_Mantle_inventory_icon.png",
+      "fileTitle": "File:Pelt Mantle inventory icon.png",
+      "filename": "wiki_7af6c73c7954ce72d09170bf.png",
+      "finalUrl": "https://www.poe2wiki.net/images/8/85/Pelt_Mantle_inventory_icon.png",
+      "image": {
+        "format": "PNG",
+        "height": 316,
+        "width": 212
+      },
+      "imageUrl": "https://www.poe2wiki.net/images/8/85/Pelt_Mantle_inventory_icon.png",
+      "name": "Wolfskin Mantle",
+      "pageId": 3381,
+      "response": "wiki-reference-imageinfo.json",
+      "sha256": "e462726cd55417032d9751eb45dcf27038cbd85fd8c7ef1ca4906d53fae5b30c"
+    }
+  ],
+  "input": {
+    "bytes": 20193,
+    "path": "build/getItems.json",
+    "sha256": "3d721aac1ced7291837b8a34012623c7111f4f16e5990cc6cc02aef5921a0f1a"
+  },
+  "lookupRule": "UNIQUE uses exact name; other rarities use exact baseName; additional names use only pinned upstream redirects.",
+  "schemaVersion": 1,
+  "upstreamCommit": "ee33ce63920f23e634cc30e37d8ad339244dbf34",
+  "upstreamInputs": {
+    "aliases": {
+      "bytes": 35116,
+      "path": "upstream/packages/web/src/utils/item-icon-map.json",
+      "sha256": "379c789de17920ac097d2928b55620f9bf8983008b3ccc1f97778c29daca81df"
+    },
+    "resolver": {
+      "bytes": 8999,
+      "path": "upstream/packages/web/src/utils/item-images.ts",
+      "sha256": "519d38cc8ca0b776bef01d066afe0b32d7e87efdcac0d8534d9f54905528b714"
+    }
+  }
+}

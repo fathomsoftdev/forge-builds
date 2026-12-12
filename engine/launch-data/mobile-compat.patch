@@ -1,0 +1,174 @@
+--- a/src/Classes/ImportTab.lua
++++ b/src/Classes/ImportTab.lua
+@@ -1393,7 +1393,7 @@
+ 		end
+ 		for baseName, baseList in pairs(self.build.data.itemBasesByName) do
+ 			local s, e = item.name:find(baseName, 1, true)
+-			if s then
++			if s and not self.build.data.renamedBases[baseName] then
+ 				item.baseName = baseName
+ 				item.namePrefix = item.name:sub(1, s - 1)
+ 				item.nameSuffix = item.name:sub(e + 1)
+--- a/src/Classes/Item.lua
++++ b/src/Classes/Item.lua
+@@ -543,7 +543,7 @@
+ 			if unidentifiedBase and not identifiedBase then
+ 				unidentified = true
+ 				self.name = "Unidentified item"
+-				self.baseName = self.rawLines[l]
++				self.baseName = unidentifiedBase.name
+ 				self.base = unidentifiedBase
+ 			else
+ 				self.name = self.rawLines[l]
+@@ -1102,6 +1102,8 @@
+ 				end
+ 				local baseCandidates = data.itemBasesByName[baseName]
+ 				if baseCandidates then
++					-- Old base names resolve to the renamed base
++					baseName = baseCandidates[1].name
+ 					-- Items with variants can have multiple bases
+ 					self.baseLines[baseName] = {
+ 						line = baseName,
+--- a/src/Modules/CalcActiveSkill.lua
++++ b/src/Modules/CalcActiveSkill.lua
+@@ -272,6 +272,10 @@
+ 			return "Spectre: "..skillMinion.minionData.name
+ 		end
+ 	end
++	local context = activeSkill.activeEffect.grantedEffect.supportContext
++	if context then
++		return skillName .. " (" .. context:sub(1, 1):upper() .. context:sub(2) .. ")"
++	end
+ 	return skillName
+ end
+ 
+--- a/src/Modules/CalcSetup.lua
++++ b/src/Modules/CalcSetup.lua
+@@ -1001,8 +1001,9 @@
+ 		modDB:NewMod("MovementSpeed", "INC", data.characterConstants["movement_velocity_+%_per_10_rampage_stacks"], "Base", { type = "Multiplier", var = "Rampage", limit = data.characterConstants["max_rampage_stacks"] / 20, div = 20 })
+ 		modDB:NewMod("Speed", "INC", 5, "Base", ModFlag.Attack, { type = "Multiplier", var = "SoulEater"})
+ 		modDB:NewMod("Speed", "INC", 5, "Base", ModFlag.Cast, { type = "Multiplier", var = "SoulEater" })
+-		modDB:NewMod("ActiveTrapLimit", "BASE", data.characterConstants["base_number_of_traps_allowed"], "Base")
+-		modDB:NewMod("ActiveMineLimit", "BASE", data.characterConstants["base_number_of_remote_mines_allowed"], "Base")
++		-- Not character constants since 1.0
++		modDB:NewMod("ActiveTrapLimit", "BASE", data.characterConstants["base_number_of_traps_allowed"] or 0, "Base")
++		modDB:NewMod("ActiveMineLimit", "BASE", data.characterConstants["base_number_of_remote_mines_allowed"] or 0, "Base")
+ 		modDB:NewMod("MineThrowCount", "BASE", 1, "Base")
+ 		modDB:NewMod("TrapThrowCount", "BASE", 1, "Base")
+ 		modDB:NewMod("ActiveBrandLimit", "BASE", 3, "Base")
+@@ -2423,6 +2424,52 @@
+ 					end
+ 				end
+ 
++				-- Supports with Attack and Spell versions of their skill only grant the versions matching the skills they support,
++				-- or the first version if they support neither
++				local supportedContexts = { }
++				for _, activeSkill in ipairs(socketGroupSkillList) do
++					if not activeSkill.activeEffect.grantedEffect.supportContext then
++						for _, effect in ipairs(activeSkill.effectList) do
++							if effect.srcInstance and effect.grantedEffect.support then
++								local contexts = supportedContexts[effect.srcInstance] or { }
++								supportedContexts[effect.srcInstance] = contexts
++								contexts.attack = contexts.attack or activeSkill.skillTypes[SkillType.Attack]
++								contexts.spell = contexts.spell or activeSkill.skillTypes[SkillType.Spell]
++							end
++						end
++					end
++				end
++				local removedSkills
++				local hasContextSkill = { }
++				for i = 1, #socketGroupSkillList do
++					local activeSkill = socketGroupSkillList[i]
++					local context = activeSkill.activeEffect.grantedEffect.supportContext
++					if context then
++						local gem = activeSkill.activeEffect.srcInstance
++						local contexts = supportedContexts[gem]
++						local keep
++						if contexts and (contexts.attack or contexts.spell) then
++							keep = contexts[context]
++						else
++							keep = not hasContextSkill[gem]
++						end
++						hasContextSkill[gem] = true
++						if not keep then
++							removedSkills = removedSkills or { }
++							removedSkills[activeSkill] = true
++						end
++					end
++				end
++				if removedSkills then
++					for _, list in ipairs({ socketGroupSkillList, env.player.activeSkillList }) do
++						for i = #list, 1, -1 do
++							if removedSkills[list[i]] then
++								t_remove(list, i)
++							end
++						end
++					end
++				end
++
+ 				if not slotHasActiveSkill and group.displayGemList then
+ 					group.displayGemList = nil
+ 				end
+--- a/src/Modules/Data.lua
++++ b/src/Modules/Data.lua
+@@ -972,6 +972,12 @@
+ 	LoadModule("Data/Skills/" .. type)(data.skills, makeSkillMod, makeFlagMod, makeSkillDataMod)
+ end
+ for skillId, grantedEffect in pairs(data.skills) do
++	-- Supports granting both an Attack and a Spell version of a skill, e.g. "Mana Flare (<<support_context_spell>>)"
++	local name, context = grantedEffect.name:match("^(.-)%s*%(<<support_context_(%a+)>>%)$")
++	if name then
++		grantedEffect.name = name
++		grantedEffect.supportContext = context
++	end
+ 	grantedEffect.name = sanitiseText(grantedEffect.name)
+ 	grantedEffect.id = skillId
+ 	grantedEffect.modSource = "Skill:"..skillId
+@@ -1101,10 +1107,9 @@
+ 
+ local toAddGems = { }
+ for gemId, gem in pairs(data.gems) do
+-    gem.name = sanitiseText(gem.name)
+-    setupGem(gem, gemId)
+-    local loc, _ = gemId:find('Vaal')
+-	if loc then
++  gem.name = sanitiseText(gem.name)
++  setupGem(gem, gemId)
++	if gem.vaalGem and gem.secondaryGrantedEffectId then
+ 		data.gemGrantedEffectIdForVaalGemId[gem.secondaryGrantedEffectId] = gemId
+ 		for otherGemId, otherGem in pairs(data.gems) do
+ 			if otherGem.grantedEffectId == gem.secondaryGrantedEffectId then
+@@ -1189,6 +1194,10 @@
+ 	local list = name and (data.itemBasesByName[name] or data.itemBasesByName[name:gsub(" %(.+%)$", "")])
+ 	return list and list[1]
+ end
++
++-- Map from old base names from before 1.0 to new base names
++---@type table<string, string>
++data.renamedBases = LoadModule("Data/RenamedBases_1_0")
+ 
+ -- Returns a suffix that tells apart bases sharing a name: an implicit or level no other base has, or the base index
+ function data.getItemBaseDistinction(base, others)
+@@ -1260,6 +1269,10 @@
+ 	end)
+ end
+ table.sort(data.itemBaseTypeList)
++-- Old names resolve to the renamed base, but stay out of the base lists
++for oldName, newName in pairs(data.renamedBases) do
++	data.itemBasesByName[oldName] = data.itemBasesByName[newName]
++end
+ 
+ -- Rare templates
+ data.rares = LoadModule("Data/Rares")
+--- a/src/Modules/StatDescriber.lua
++++ b/src/Modules/StatDescriber.lua
+@@ -222,6 +222,9 @@
+ 	elseif spec.k == "plus_two_hundred" then
+ 		val[spec.v].min = val[spec.v].min + 200
+ 		val[spec.v].max = val[spec.v].max + 200
++	elseif spec.k == "subtract_one" then
++		val[spec.v].min = val[spec.v].min - 1
++		val[spec.v].max = val[spec.v].max - 1
+ 	elseif spec.k == "reminderstring" or spec.k == "canonical_line" or spec.k == "canonical_stat" then
+ 	elseif spec.k then
+ 		ConPrintf("Unknown description function: %s", spec.k)

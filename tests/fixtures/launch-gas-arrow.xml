@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<PathOfBuilding2>
+  <Build targetVersion="0_1" level="70" className="Shadow" ascendClassName="Infiltrator" mainSocketGroup="1" viewMode="NOTES" />
+  <Import />
+  <Skills activeSkillSet="1">
+    <SkillSet id="1" title="Gas Arrow"><Skill enabled="true" mainActiveSkill="1" mainActiveSkillCalcs="1" label="Gas Arrow"><Gem gemId="Metadata/Items/Gems/SkillGemGasArrow" nameSpec="Gas Arrow" level="20" quality="0" enabled="true" /></Skill></SkillSet></Skills>
+  <Tree activeSpec="4">
+    <Spec treeVersion="1_0" classId="4" classInternalId="4" ascendClassId="0" ascendancyInternalId="" secondaryAscendClassId="0" nodes="" title="Level 1 - Unallocated start">
+      <URL>https://www.pathofexile.com/passive-skill-tree/AAAABgQAAAAA</URL>
+      <Sockets />
+    </Spec>
+    <Spec treeVersion="1_0" classId="4" classInternalId="4" ascendClassId="0" ascendancyInternalId="" secondaryAscendClassId="0" nodes="10364,55342,17248,53960,49220" title="Level 6 - Early trap route">
+      <URL>https://www.pathofexile.com/passive-skill-tree/AAAABgQABSh8Q2DARNLI2C4AAA==</URL>
+      <Sockets />
+    </Spec>
+    <Spec treeVersion="1_0" classId="4" classInternalId="4" ascendClassId="0" ascendancyInternalId="" secondaryAscendClassId="0" nodes="10364,55342,17248,53960,49220,14725,34233,36778,36479,21336,62984" title="Level 15 - Trap bridge">
+      <URL>https://www.pathofexile.com/passive-skill-tree/AAAABgQACyh8OYVDYFNYhbmOf4-qwETSyNgu9ggAAA==</URL>
+      <Sockets />
+    </Spec>
+    <Spec treeVersion="1_0" classId="4" classInternalId="4" ascendClassId="2" ascendancyInternalId="Shadow2" secondaryAscendClassId="0" nodes="10364,55342,17248,53960,49220,14725,34233,36778,36479,21336,62984,8975,61196,56045,24647,43691,21746,32701,29517,65009,35644,45193,4083,43677,26598,19880,11472,40270,30803,52001" title="Level 22 - Gas Arrow swap">
+      <URL>https://www.pathofexile.com/passive-skill-tree/AAAABgQCHg_zIw8ofCzQOYVDYE2oU1hU8mBHZ-ZzTXhTf72FuYs8jn-Pqp1Oqp2qq7CJwETLIdLI2C7a7e8M9gj98QAA</URL>
+      <Sockets />
+    </Spec>
+    <Spec treeVersion="1_0" classId="4" classInternalId="4" ascendClassId="2" ascendancyInternalId="Shadow2" secondaryAscendClassId="0" nodes="10364,55342,17248,53960,49220,14725,34233,36778,36479,21336,62984,8975,61196,56045,24647,43691,21746,32701,29517,65009,35644,45193,4083,43677,26598,19880,11472,40270,30555,4203,42736,60685,30803,52001" title="Level 31 - Detonating Arrow">
+      <URL>https://www.pathofexile.com/passive-skill-tree/AAAABgQCIg_zEGsjDyh8LNA5hUNgTahTWFTyYEdn5nNNd1t4U3-9hbmLPI5_j6qdTqbwqp2qq7CJwETLIdLI2C7a7e0N7wz2CP3xAAA=</URL>
+      <Sockets />
+    </Spec>
+    <Spec treeVersion="1_0" classId="4" classInternalId="4" ascendClassId="2" ascendancyInternalId="Shadow2" secondaryAscendClassId="0" nodes="10364,55342,17248,53960,49220,14725,34233,36778,36479,21336,62984,8975,61196,56045,24647,43691,21746,32701,29517,65009,35644,45193,4083,43677,26598,19880,11472,40270,30555,4203,42736,60685,1826,39037,57710,4456,42127,41573,24655,60505,6772,16460,28992,30803,52001,36668,58418" title="Level 44 - Later campaign">
+      <URL>https://www.pathofexile.com/passive-skill-tree/AAAABgQCLwciD_MQaxFoGnQjDyh8LNA5hUBMQ2BNqFNYVPJgR2BPZ-ZxQHNNd1t4U3-9hbmLPI5_jzyPqph9nU6iZaSPpvCqnaqrsInARMsh0sjYLtrt4W7kMuxZ7Q3vDPYI_fEAAA==</URL>
+      <Sockets />
+    </Spec>
+    <Spec treeVersion="1_0" classId="4" classInternalId="4" ascendClassId="2" ascendancyInternalId="Shadow2" secondaryAscendClassId="0" nodes="10364,55342,17248,53960,49220,14725,34233,36778,36479,21336,62984,8975,61196,56045,24647,43691,21746,32701,29517,65009,35644,45193,4083,43677,26598,19880,11472,40270,30555,4203,42736,60685,1826,39037,57710,4456,42127,41573,24655,60505,6772,16460,28992,30803,52001,36668,58418,1894,27091,60377,1226" title="All trials - optional reference, not a timed checkpoint">
+      <URL>https://www.pathofexile.com/passive-skill-tree/AAAABgQCMwTKByIHZg_zEGsRaBp0Iw8ofCzQOYVATENgTahTWFTyYEdgT2fmadNxQHNNd1t4U3-9hbmLPI5_jzyPqph9nU6iZaSPpvCqnaqrsInARMsh0sjYLtrt4W7kMuvZ7FntDe8M9gj98QAA</URL>
+      <Sockets />
+    </Spec>
+  </Tree>
+  <Items activeItemSet="1">
+    <Item id="1">
+Rarity: NORMAL
+Recurve Bow
+Item Level: 70
+Implicits: 0
+</Item>
+    <ItemSet id="1" title="Example base only">
+      <Slot name="Weapon 1" itemId="1" />
+    </ItemSet>
+  </Items>
+  <Notes>TRAPS → GAS ARROW | SHADOW / INFILTRATOR | 1.0
+Quick plan: trap through Act 1. Bank Gas Arrow in Act 2. Try the bow at 22 if you can pop the clouds. At 31, Detonating Arrow puts both buttons on one bow.
+
+LEVEL 1–5 | GET MOVING
+Equip a dagger for Shroud → Ethereal Knives. Viper Strike is your other dagger button. Keep a trap weapon ready for Shrapnel Trap and Freezing Trap. Don't swap weapons back and forth on every pack if one setup is already clearing.
+Check Beira for permanent cold resistance. Use the early gem and support rewards you find on your route. Don't skip permanent rewards to copy a race split.
+
+LEVEL 6–21 | TRAPS DO THE WORK
+After the Rust King, cut Concussive Trap with the level 3 uncut. Freezing Trap first; use Concussive when the target is frozen. Shrapnel Trap can set up an Impale that a different attack extracts. On bosses, land the trap combo, then move instead of waiting in a bad spot.
+If you have the sockets: Concentrated Area on Concussive for bosses; Ice Bite I on Freezing Trap. Don't force Concentrated Area for clear if the coverage feels worse.
+Open Refined Arms chests in Red Vale. At the Rust King hand-in, check Renly for a better weapon and move-speed boots. Aim for level 13–14 at the end of Act 1.
+Level 14 / 28 Dex: cut Barrage from a level 5 skill gem and bank it for the bow. Leitis can supply that gem after the Executioner.
+
+ACT 2 | GEMS FIRST, SWAP SECOND
+After the first Jamanra at Halani Gates, take Zarka's level 7 uncut for Gas Arrow. This is the pickup, not the equip point. Do Bone Pits before Keth so Kabala supplies a second level 7 for Sniper's Mark.
+At level 22 / 41 Dex, equip a usable bow. Gas Arrow can clear with its cloud alone if packs die while standing in it. For an early explosion test, try a native Detonator such as a low-level Explosive Grenade on a spare crossbow. Put a single cloud on the ground and aim the grenade at it before testing a pack. This 1.0 weapon-swap shortcut has not been play-tested. If it's slow, clunky, or doesn't pop the cloud, keep the trap setup until 31. No respec needed.
+Act 2 XP: take the bridge packs in Buried Shrines and kill through the Dreadnought if you are underleveled. Aim to enter Act 3 at about 29.
+
+LEVEL 31 / 57 DEX | FULL BOW LOOP
+Cut Detonating Arrow from a level 9 uncut (check Rootdredge in Sandswept Marsh; bank the gem if early). Hold to full stages and let the explosion land inside the cloud. Release early and you don't get the full-stage detonation.
+CLEAR: Gas Arrow where the pack will stand → pop it with Detonating Arrow → move. Use Barrage to cover more ground, not as a required button on every pack. A burning enemy walking into a cloud does not pop it in 1.0. Flame Wall in the skill list is optional, not your trigger.
+BOSS: Drop one cloud at the boss's feet. Fully charge and detonate when the boss will stay in range. Repeat in separate openings. Start here before adding buttons. Sniper's Mark pays only after a crit: use a bow attack that actually hits, or let a real explosion crit. The poison cloud doesn't hit. In 1.0, consuming the Mark on a unique grants three Frenzy Charges; Barrage still works without them. Use it for extra coverage or setup, not guaranteed extra hits on the same boss.
+Don't shotgun the same boss: 1.0 fixes simultaneous overlapping gas explosions hitting one target multiple times. Extra clouds are for coverage, or for a later detonation if they're still there. Different detonation windows are the idea; no exact delay or DPS multiplier is claimed.
+Leave No Trace: the native Detonating Arrow works without it. Once allocated, the node boosts detonated skills by 20% more damage and lets eligible non-Persistent area fire skills detonate. Same-skill auto-popping and Mirage interactions are optional experiments, not required for the build.
+
+GEAR AND LINKS | WHAT ACTUALLY HELPS
+For one weapon upgrade, buy physical bow damage first: it helps the physical/chaos-based poison cloud and the explosion converts physical to fire. Flat fire, Fire Attunement and elemental penetration are for the blast, not the poison. Don't pay for them expecting both halves to scale. Poison damage does not boost the explosion; overlapping clouds don't stack their Necrotic Poison.
+Gas Arrow links: Fire Attunement for blast damage; Magnified Area for coverage. Choose based on what you need, not on a preview DPS number. Perpetual Charge on Barrage is optional. Keep 30 Spirit for Wind Dancer until you have the Spirit and the gem for Projected Mirage; Mirage isn't needed to swap.
+Vendor stops: Renly after Rust King; Shambrin and Zarka in the Caravan for a better weapon, boots, and Dex jewelry; check for a Cultist Bow around 33 only if it beats what you have. Rings: flat physical to attacks + missing resistance is the best shared pickup. Flat fire is fine if committing to fire blasts. Boots: movement speed. If you are getting hit hard, life and resists win over a small damage upgrade.
+Tree + Skills checkpoints: 1, 6, 15, 22, 31, 44. Treat Lv 22 as a test loadout. Stay on Lv 15 Skills if traps are doing better. Separate All Trials is an untimed reference, not a level-100 claim.
+
+Sources
+1.0 patch: https://pathofexile2.com/community/post/683
+Patch text: https://poe2db.tw/us/Version_1.0.0
+Gas Arrow: https://poe2db.tw/us/Gas_Arrow
+Detonating Arrow: https://poe2db.tw/us/Detonating_Arrow
+Sniper's Mark and Barrage: https://poe2db.tw/us/Snipers_Mark and https://poe2db.tw/us/Barrage
+Trap and early Detonator: https://poe2db.tw/us/Concussive_Trap and https://poe2db.tw/us/Explosive_Grenade
+Campaign route and gearing adapted from GuyThatDies:
+https://mobalytics.gg/poe-2/guides/act-1-guide-guythatdies
+https://mobalytics.gg/poe-2/profile/guythatdies/guides/how-to-complete-act-2
+https://mobalytics.gg/poe-2/profile/guythatdies/guides/how-to-campaign-exp
+https://mobalytics.gg/poe-2/guides/campaign-martial-weapon-crafting
+</Notes>
+  <Config />
+</PathOfBuilding2>

@@ -1,0 +1,80 @@
+diff --git a/spec/System/TestMiscCalculator_spec.lua b/spec/System/TestMiscCalculator_spec.lua
+index 362ac16486..b7da1d4dd8 100644
+--- a/spec/System/TestMiscCalculator_spec.lua
++++ b/spec/System/TestMiscCalculator_spec.lua
+@@ -126,7 +126,7 @@ Dueling Wand]])
+ 			assert.True(output.EnergyShield == 0)
+ 		end)
+ 		it("applies Arcane Archery to wand bonuses and revalidates the off hand", function()
+-			local archery = "You can equip a Wand while wielding a Bow\n50% reduced bonuses gained from Equipped Wand"
++			local archery = "You can equip a Wand while wielding a Bow\n50% less bonuses gained from Equipped Wand"
+ 			local bonusWand = new("Item"):Item([[Rarity: Rare
+ Test Wand
+ Dueling Wand
+@@ -144,6 +144,21 @@ Implicits: 0
+ 			assert.are.equals(0, build.itemsTab.slots["Weapon 2"].selItemId)
+ 			assert.is_falsy(build.itemsTab:IsItemValidForSlot(bonusWand, "Weapon 2"))
+ 		end)
++		it("stacks less wand bonus modifiers multiplicatively with reduced modifiers", function()
++			local node = { id = 65536, dn = "Arcane Archery", type = "Keystone", allocMode = 0, sd = {
++				"You can equip a Wand while wielding a Bow\n50% less bonuses gained from Equipped Wand",
++			} }
++			build.spec.tree:ProcessStats(node)
++			build.spec.allocNodes[node.id] = node
++			allocateKeystone("20% less bonuses gained from Equipped Wand\n20% reduced bonuses gained from Equipped Wand")
++			equipInSlot(bow, "Weapon 1")
++			equipInSlot(new("Item"):Item([[Rarity: Rare
++Test Wand
++Dueling Wand
++Implicits: 0
+++100 to maximum Energy Shield]]), "Weapon 2")
++			assert.are.equals(32, build.calcsTab.mainOutput.EnergyShield)
++		end)
+ 		it("retains a wand when comparing a bow with Arcane Archery", function()
+ 			local bonusWand = new("Item"):Item([[Rarity: Rare
+ Test Wand
+diff --git a/src/Modules/CalcSetup.lua b/src/Modules/CalcSetup.lua
+index e1fd695914..4ce3885c78 100644
+--- a/src/Modules/CalcSetup.lua
++++ b/src/Modules/CalcSetup.lua
+@@ -1587,6 +1587,12 @@ function calcs.initEnv(build, mode, override, specEnv)
+ 					if item.rarity == "UNIQUE" or item.rarity == "RELIC" then env.itemModDB.multipliers["UniqueAbyssJewels"] = (env.itemModDB.multipliers["UniqueAbyssJewels"] or 0) + 1 end
+ 					env.itemModDB.multipliers[item.baseName:gsub(" ","")] = (env.itemModDB.multipliers[item.baseName:gsub(" ","")] or 0) + 1
+ 				end
++				local wandEffect
++				if item.type == "Wand" then
++					local inc = nodesModsList:Sum("INC", nil, "EffectOfBonusesFromWand") + modDB:Sum("INC", nil, "EffectOfBonusesFromWand")
++					wandEffect = (1 + inc / 100) * nodesModsList:More(nil, "EffectOfBonusesFromWand") * modDB:More(nil, "EffectOfBonusesFromWand")
++				end
++
+ 				if item.type == "Amulet" and env.allocNodes[39935] and env.allocNodes[39935].dn == "Necromantic Talisman" then
+ 					-- Special handling for Necromantic Talisman
+ 					env.talismanModList = new("ModList"):ModList()
+@@ -1663,13 +1669,12 @@ function calcs.initEnv(build, mode, override, specEnv)
+ 							env.itemModDB:ScaleAddMod(mod, scale)
+ 						end
+ 					end
+-				elseif item.type == "Wand" and (nodesModsList:Sum("INC", nil, "EffectOfBonusesFromWand") + modDB:Sum("INC", nil, "EffectOfBonusesFromWand")) ~= 0 then
+-					local effect = 1 + (nodesModsList:Sum("INC", nil, "EffectOfBonusesFromWand") + modDB:Sum("INC", nil, "EffectOfBonusesFromWand")) / 100
++				elseif wandEffect and wandEffect ~= 1 then
+ 					local combinedList = new("ModList"):ModList()
+ 					for _, mod in ipairs(srcList) do
+ 						combinedList:MergeMod(mod)
+ 					end
+-					env.itemModDB:ScaleAddList(combinedList, scale * effect)
++					env.itemModDB:ScaleAddList(combinedList, scale * wandEffect)
+ 				elseif item.type == "Focus" and calcLib.mod(nodesModsList, nil, "EffectOfBonusesFromFocus") ~=1 then
+ 					scale = calcLib.mod(nodesModsList, nil, "EffectOfBonusesFromFocus") - 1
+ 					local combinedList = new("ModList"):ModList()
+diff --git a/src/Modules/ModParser.lua b/src/Modules/ModParser.lua
+index 21ac64e5f1..705d7f71d0 100644
+--- a/src/Modules/ModParser.lua
++++ b/src/Modules/ModParser.lua
+@@ -4980,6 +4980,7 @@ local specialModList = {
+ 	["projectiles deal (%d+)%% increased damage with hits and ailments for each enemy pierced"] = function(num) return { mod("Damage", "INC", num, nil, 0, bor(KeywordFlag.Hit, KeywordFlag.Ailment), { type = "PerStat", stat = "PiercedCount" }, { type = "SkillType", skillType = SkillType.Projectile }) } end,
+ 	["(%d+)%% increased bonuses gained from equipped quiver"] = function(num) return {mod("EffectOfBonusesFromQuiver", "INC", num)} end,
+ 	["(%d+)%% reduced bonuses gained from equipped wand"] = function(num) return {mod("EffectOfBonusesFromWand", "INC", -num)} end,
++	["(%d+)%% less bonuses gained from equipped wand"] = function(num) return {mod("EffectOfBonusesFromWand", "MORE", -num)} end,
+ 	["(%d+)%% reduced bonuses gained from equipped focus"] = function(num) return {mod("EffectOfBonusesFromFocus", "INC", -num)} end,
+ 	["(%d+)%% increased bonuses gained from equipped rings"] = function(num) return {
+ 		mod("EffectOfBonusesFromRing 1", "INC", num),

@@ -1,0 +1,12 @@
+<resources>
+  <style name="ForgeBaseTheme" parent="android:style/Theme.Material.NoActionBar">
+    <item name="android:fontFamily">sans</item><item name="android:colorAccent">#9CBADE</item>
+    <item name="android:colorBackground">#090C11</item><item name="android:colorBackgroundFloating">#131820</item>
+    <item name="android:textColorPrimary">#F2ECDC</item><item name="android:textColorSecondary">#A6AFBD</item>
+    <item name="android:windowLightStatusBar">false</item><item name="android:statusBarColor">#090C11</item>
+    <item name="android:windowLightNavigationBar">false</item>
+    <item name="android:navigationBarColor">#090C11</item><item name="android:windowBackground">#090C11</item>
+    <item name="android:windowActionModeOverlay">true</item>
+  </style>
+  <style name="AppTheme" parent="ForgeBaseTheme" />
+</resources>

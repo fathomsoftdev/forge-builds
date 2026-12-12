@@ -1,0 +1,32 @@
+{
+  "lua-module": {
+    "url": "https://pob.awx.at/wasm/lua.mjs",
+    "bytes": 69105,
+    "sha256": "f6a8df99c68d11c40178f5971bba2e1d51d5414bb864de9a3a5676deb9c85fdc"
+  },
+  "lua-wasm": {
+    "url": "https://pob.awx.at/wasm/lua.wasm",
+    "bytes": 262158,
+    "sha256": "3e286259ddd6d66b733222cb6aa86998fdaf11a9ac2743b7967d9432f7bdae25"
+  },
+  "tree": {
+    "url": "https://pob.awx.at/data/tree.json",
+    "bytes": 1909388,
+    "sha256": "aea203b7a2643aa553dd0700e91ecc05040ec44e7dec6099224516a0da427039"
+  },
+  "pob-license": {
+    "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/LICENSE.md",
+    "bytes": 66619,
+    "sha256": "b61f62cf2b8e301ef2a4a3c5f7de9460fea53327edf9f260b7c746502fc6bf97"
+  },
+  "pob-lua": {
+    "url": "Generated from locked Android snapshot Lua plus PoB2 dev 1.0 Export d6633d6424df8b22258f37c9746130f0bc0a9ed8 via scripts/stage-launch-data.py",
+    "bytes": 55112627,
+    "sha256": "6541cefe3206b72745f82fad0f7f5f98aaa2b7c530cac2e0e646715c49ce7484"
+  },
+  "pob-lua-legacy": {
+    "url": "Generated from locked baseline by scripts/bundle-pob-dev.mjs",
+    "bytes": 50381518,
+    "sha256": "1ac6d2136934357577b19661c5d3f7181095d828e9de9877d8b2551f6d2eb8a0"
+  }
+}

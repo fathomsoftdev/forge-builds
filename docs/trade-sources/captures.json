@@ -1,0 +1,34 @@
+{
+  "stats": {
+    "url": "https://www.pathofexile.com/api/trade2/data/stats",
+    "status": 200,
+    "contentType": "application/json",
+    "scrapeId": "01a22f52-ada4-718e-ba07-cc4925298a36",
+    "transport": "Firecrawl rawHtml JSON",
+    "source": "Grinding Gear Games trade2"
+  },
+  "items": {
+    "url": "https://www.pathofexile.com/api/trade2/data/items",
+    "status": 200,
+    "contentType": "application/json",
+    "scrapeId": "01a22f54-ee1b-71f3-9b93-a4b969f7a0af",
+    "transport": "Firecrawl rawHtml JSON",
+    "source": "Grinding Gear Games trade2"
+  },
+  "filters": {
+    "url": "https://www.pathofexile.com/api/trade2/data/filters",
+    "status": 200,
+    "contentType": "application/json",
+    "scrapeId": "01a22f54-ee1b-75e5-b53e-90b265e32e4b",
+    "transport": "Firecrawl rawHtml JSON",
+    "source": "Grinding Gear Games trade2"
+  },
+  "leagues": {
+    "url": "https://www.pathofexile.com/api/trade2/data/leagues",
+    "status": 200,
+    "contentType": "application/json",
+    "scrapeId": "01a22f52-36fd-7247-adcf-aca5050dbf71",
+    "transport": "Firecrawl rawHtml JSON",
+    "source": "Grinding Gear Games trade2"
+  }
+}

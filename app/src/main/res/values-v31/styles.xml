@@ -1,0 +1,7 @@
+<resources>
+  <style name="AppTheme" parent="ForgeBaseTheme">
+    <item name="android:windowSplashScreenBackground">#090C11</item>
+    <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher</item>
+    <item name="android:windowSplashScreenIconBackgroundColor">#090C11</item>
+  </style>
+</resources>

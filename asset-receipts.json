@@ -1,0 +1,42 @@
+{
+  "lua-module": {
+    "url": "https://pob.awx.at/wasm/lua.mjs",
+    "bytes": 69105,
+    "sha256": "f6a8df99c68d11c40178f5971bba2e1d51d5414bb864de9a3a5676deb9c85fdc"
+  },
+  "lua-wasm": {
+    "url": "https://pob.awx.at/wasm/lua.wasm",
+    "bytes": 262158,
+    "sha256": "3e286259ddd6d66b733222cb6aa86998fdaf11a9ac2743b7967d9432f7bdae25"
+  },
+  "build-tools": {
+    "url": "https://dl.google.com/android/repository/build-tools_r35_windows.zip",
+    "bytes": 59878107,
+    "sha256": "5753c679a1b90bcf6fbc9945a2ce39dfb9e74f1df0831a1e1866ae5b594326f0"
+  },
+  "platform": {
+    "url": "https://dl.google.com/android/repository/platform-35-ext15_r01.zip",
+    "bytes": 64492044,
+    "sha256": "a93712aedd4f851d9cf1f7281f7c4fe5581ce03a9df37ffc8c53a487eadf311f"
+  },
+  "tree": {
+    "url": "https://pob.awx.at/data/tree.json",
+    "bytes": 1909388,
+    "sha256": "aea203b7a2643aa553dd0700e91ecc05040ec44e7dec6099224516a0da427039"
+  },
+  "pob-license": {
+    "url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/LICENSE.md",
+    "bytes": 66619,
+    "sha256": "b61f62cf2b8e301ef2a4a3c5f7de9460fea53327edf9f260b7c746502fc6bf97"
+  },
+  "jdk": {
+    "url": "https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-jdk_x64_windows_hotspot_17.0.21.1_2.zip",
+    "bytes": 191150540,
+    "sha256": "eafba0944f777abdc74d5aad16049c9b5a1275b6ce99e2939ba9f7f3e6f08c87"
+  },
+  "pob-lua": {
+    "url": "https://pob.awx.at/data/pob-lua.json",
+    "bytes": 45082029,
+    "sha256": "a4183b98e08dacb257ab47652d76ff675790e3a287637d4e28119db1589c911e"
+  }
+}

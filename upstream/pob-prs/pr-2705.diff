@@ -1,0 +1,284 @@
+diff --git a/spec/System/TestPassiveConditions_spec.lua b/spec/System/TestPassiveConditions_spec.lua
+new file mode 100644
+index 0000000000..eab9f41aba
+--- /dev/null
++++ b/spec/System/TestPassiveConditions_spec.lua
+@@ -0,0 +1,217 @@
++describe("TestPassiveConditions", function()
++	local function recalc(customMods)
++		if customMods ~= nil then
++			build.configTab.input.customMods = customMods
++		end
++		build.configTab:BuildModList()
++		build.modFlag = true
++		build.buildFlag = true
++		runCallback("OnFrame")
++		build.calcsTab:BuildOutput()
++		runCallback("OnFrame")
++	end
++
++	local function equipItem(slotName, raw)
++		build.itemsTab:CreateDisplayItemFromRaw(raw)
++		local item = build.itemsTab.displayItem
++		build.itemsTab:AddDisplayItem()
++		build.itemsTab.slots[slotName]:SetSelItemId(item.id)
++		build.itemsTab:PopulateSlots()
++		recalc()
++		return item
++	end
++
++	before_each(function()
++		newBuild()
++		runCallback("OnFrame")
++	end)
++
++	describe("consumed charge in the past # seconds", function()
++		it("applies Endurance Charge bonuses only when an Endurance Charge can be consumed and caps at 1x", function()
++			recalc([[
++				20% increased Armour if you've consumed an Endurance Charge in the past 8 seconds
++				Gain 15% of Damage as Extra Fire Damage if you've consumed an Endurance Charge in the past 8 seconds
++			]])
++			local modDB = build.calcsTab.mainEnv.player.modDB
++			assert.are.equals(0, modDB:Sum("INC", nil, "Armour"))
++			assert.are.equals(0, modDB:Sum("BASE", nil, "DamageGainAsFire"))
++
++			build.configTab.input.useEnduranceCharges = true
++			recalc()
++			modDB = build.calcsTab.mainEnv.player.modDB
++			assert.are.equals(20, modDB:Sum("INC", nil, "Armour"))
++			assert.are.equals(15, modDB:Sum("BASE", nil, "DamageGainAsFire"))
++
++			-- If Minimum == Maximum Endurance Charges, RemovableEnduranceCharge is 0
++			recalc([[
++				20% increased Armour if you've consumed an Endurance Charge in the past 8 seconds
++				Gain 15% of Damage as Extra Fire Damage if you've consumed an Endurance Charge in the past 8 seconds
++				+3 to Minimum Endurance Charges
++			]])
++			modDB = build.calcsTab.mainEnv.player.modDB
++			assert.are.equals(0, modDB:Sum("INC", nil, "Armour"))
++			assert.are.equals(0, modDB:Sum("BASE", nil, "DamageGainAsFire"))
++		end)
++
++		it("applies Frenzy Charge bonuses when Frenzy Charges are used", function()
++			recalc([[
++				15% increased Damage if you've consumed a Frenzy Charge in the past 8 seconds
++				12% increased Skill Speed if you've consumed a Frenzy Charge in the past 8 seconds
++			]])
++			local modDB = build.calcsTab.mainEnv.player.modDB
++			assert.are.equals(0, modDB:Sum("INC", nil, "Damage"))
++			assert.are.equals(0, modDB:Sum("INC", nil, "Speed"))
++
++			build.configTab.input.useFrenzyCharges = true
++			recalc()
++			modDB = build.calcsTab.mainEnv.player.modDB
++			assert.are.equals(15, modDB:Sum("INC", nil, "Damage"))
++			assert.are.equals(12, modDB:Sum("INC", nil, "Speed"))
++		end)
++
++		it("applies Power Charge bonuses when Power Charges are used", function()
++			recalc("20% increased Critical Damage Bonus if you've consumed a Power Charge in the past 8 seconds")
++			assert.are.equals(0, build.calcsTab.mainEnv.player.modDB:Sum("INC", nil, "CritMultiplier"))
++
++			build.configTab.input.usePowerCharges = true
++			recalc()
++			assert.are.equals(20, build.calcsTab.mainEnv.player.modDB:Sum("INC", nil, "CritMultiplier"))
++		end)
++	end)
++
++	describe("used a flask in the past # seconds", function()
++		it("combines multi-line Mana Flask passive stats in ProcessStats", function()
++			local manaBeforeLifeNode = {
++				id = 1,
++				sd = { "20% of Damage is taken from Mana before Life if you've\nused a Mana Flask in the past 8 seconds" },
++			}
++			build.spec.tree:ProcessStats(manaBeforeLifeNode)
++			assert.is_nil(manaBeforeLifeNode.unknown)
++			assert.is_nil(manaBeforeLifeNode.extra)
++			assert.is_true(manaBeforeLifeNode.mods[2] and manaBeforeLifeNode.mods[2].combined == true)
++			assert.are.equals(1, #manaBeforeLifeNode.mods[1].list)
++			assert.are.equals("DamageTakenFromManaBeforeLife", manaBeforeLifeNode.mods[1].list[1].name)
++			assert.are.equals(20, manaBeforeLifeNode.mods[1].list[1].value)
++
++			local costEfficiencyNode = {
++				id = 2,
++				sd = { "30% increased Mana Cost Efficiency of Attacks if you've\nused a Mana Flask in the past 8 seconds" },
++			}
++			build.spec.tree:ProcessStats(costEfficiencyNode)
++			assert.is_nil(costEfficiencyNode.unknown)
++			assert.is_nil(costEfficiencyNode.extra)
++			assert.is_true(costEfficiencyNode.mods[2] and costEfficiencyNode.mods[2].combined == true)
++			assert.are.equals(1, #costEfficiencyNode.mods[1].list)
++			assert.are.equals("ManaCostEfficiency", costEfficiencyNode.mods[1].list[1].name)
++			assert.are.equals(30, costEfficiencyNode.mods[1].list[1].value)
++		end)
++
++		it("applies Mana Flask bonuses via Config or active Mana Flask and implies UsingFlask", function()
++			build.skillsTab:PasteSocketGroup("Fireball 20/0  1")
++			local control = build.configTab.varControls.conditionUsingManaFlask
++			assert.is_not_nil(control)
++			assert.is_false(control.shown())
++
++			recalc([[
++				30% increased Spell Damage if you've used a Mana Flask in the past 8 seconds
++				20% of Damage is taken from Mana before Life if you've used a Mana Flask in the past 8 seconds
++				10% increased Attack Speed if you've used a Flask in the past 8 seconds
++			]])
++			assert.is_true(control.shown())
++			local skill = build.calcsTab.mainEnv.player.mainSkill
++			assert.are.equals(0, skill.skillModList:Sum("INC", skill.skillCfg, "Damage"))
++			assert.are.equals(0, build.calcsTab.mainEnv.player.modDB:Sum("BASE", nil, "DamageTakenFromManaBeforeLife"))
++			assert.are.equals(0, build.calcsTab.mainEnv.player.modDB:Sum("INC", { flags = ModFlag.Attack }, "Speed"))
++
++			-- Activating a Life Flask alone does not satisfy UsingManaFlask, only UsingFlask
++			equipItem("Flask 1", "Rarity: Normal\nLesser Life Flask")
++			build.itemsTab.slots["Flask 1"].active = true
++			recalc()
++			skill = build.calcsTab.mainEnv.player.mainSkill
++			assert.are.equals(0, skill.skillModList:Sum("INC", skill.skillCfg, "Damage"))
++			assert.are.equals(10, build.calcsTab.mainEnv.player.modDB:Sum("INC", { flags = ModFlag.Attack }, "Speed"))
++
++			-- Activating a Mana Flask satisfies UsingManaFlask automatically
++			build.itemsTab.slots["Flask 1"].active = false
++			equipItem("Flask 2", "Rarity: Normal\nLesser Mana Flask")
++			build.itemsTab.slots["Flask 2"].active = true
++			recalc()
++			skill = build.calcsTab.mainEnv.player.mainSkill
++			assert.are.equals(30, skill.skillModList:Sum("INC", skill.skillCfg, "Damage"))
++			assert.are.equals(20, build.calcsTab.mainEnv.player.modDB:Sum("BASE", nil, "DamageTakenFromManaBeforeLife"))
++			assert.are.equals(10, build.calcsTab.mainEnv.player.modDB:Sum("INC", { flags = ModFlag.Attack }, "Speed"))
++
++			-- Deactivating the Mana Flask and toggling the Config option also enables both UsingManaFlask and UsingFlask
++			build.itemsTab.slots["Flask 2"].active = false
++			build.configTab.input.conditionUsingManaFlask = true
++			recalc()
++			skill = build.calcsTab.mainEnv.player.mainSkill
++			assert.are.equals(30, skill.skillModList:Sum("INC", skill.skillCfg, "Damage"))
++			assert.are.equals(20, build.calcsTab.mainEnv.player.modDB:Sum("BASE", nil, "DamageTakenFromManaBeforeLife"))
++			assert.are.equals(10, build.calcsTab.mainEnv.player.modDB:Sum("INC", { flags = ModFlag.Attack }, "Speed"))
++		end)
++
++		it("applies Life Flask bonuses including Recover % maximum Life on Kill and implies UsingFlask", function()
++			local control = build.configTab.varControls.conditionUsingLifeFlask
++			assert.is_not_nil(control)
++			assert.is_false(control.shown())
++
++			recalc([[
++				20% increased Damage if you've used a Life Flask in the past 8 seconds
++				Recover 3% of maximum Life on Kill if you have used a Life Flask in the past 8 seconds
++				10% increased Attack Speed if you've used a Flask in the past 8 seconds
++			]])
++			assert.is_true(control.shown())
++			assert.are.equals(0, build.calcsTab.mainEnv.player.modDB:Sum("INC", nil, "Damage"))
++			assert.are.equals(0, build.calcsTab.mainOutput.LifeOnKill)
++			assert.are.equals(0, build.calcsTab.mainEnv.player.modDB:Sum("INC", { flags = ModFlag.Attack }, "Speed"))
++
++			-- Activating a Mana Flask alone does not satisfy UsingLifeFlask, only UsingFlask
++			equipItem("Flask 2", "Rarity: Normal\nLesser Mana Flask")
++			build.itemsTab.slots["Flask 2"].active = true
++			recalc()
++			assert.are.equals(0, build.calcsTab.mainEnv.player.modDB:Sum("INC", nil, "Damage"))
++			assert.are.equals(0, build.calcsTab.mainOutput.LifeOnKill)
++			assert.are.equals(10, build.calcsTab.mainEnv.player.modDB:Sum("INC", { flags = ModFlag.Attack }, "Speed"))
++
++			-- Toggling the Config option without an active Life Flask enables both UsingLifeFlask and UsingFlask
++			build.itemsTab.slots["Flask 2"].active = false
++			build.configTab.input.conditionUsingLifeFlask = true
++			recalc()
++			local output = build.calcsTab.mainOutput
++			assert.are.equals(20, build.calcsTab.mainEnv.player.modDB:Sum("INC", nil, "Damage"))
++			assert.is_true(output.LifeOnKill > 0)
++			assert.are.equals(round(output.Life * 0.03), round(output.LifeOnKill))
++			assert.are.equals(10, build.calcsTab.mainEnv.player.modDB:Sum("INC", { flags = ModFlag.Attack }, "Speed"))
++		end)
++	end)
++
++	describe("while wielding a Martial Weapon", function()
++		it("applies Spell Damage only while wielding a Martial Weapon and not unarmed or with caster weapons", function()
++			build.skillsTab:PasteSocketGroup("Fireball 20/0  1")
++			recalc("30% increased Spell Damage while wielding a Martial Weapon")
++
++			local function spellDamageInc()
++				local skill = build.calcsTab.mainEnv.player.mainSkill
++				return skill.skillModList:Sum("INC", skill.skillCfg, "Damage")
++			end
++
++			assert.are.equals(0, spellDamageInc())
++
++			equipItem("Weapon 1", "Rarity: Normal\nWithered Wand")
++			assert.are.equals(0, spellDamageInc())
++
++			equipItem("Weapon 1", "Rarity: Normal\nAshen Staff")
++			assert.are.equals(0, spellDamageInc())
++
++			equipItem("Weapon 1", "Rarity: Normal\nWrapped Quarterstaff")
++			assert.are.equals(30, spellDamageInc())
++
++			equipItem("Weapon 1", "Rarity: Normal\nWooden Club")
++			assert.are.equals(30, spellDamageInc())
++
++			equipItem("Weapon 1", "Rarity: Normal\nCrude Bow")
++			assert.are.equals(30, spellDamageInc())
++		end)
++	end)
++end)
+diff --git a/src/Modules/ConfigOptions.lua b/src/Modules/ConfigOptions.lua
+index 8bd514b70e..1d5b13dcc6 100644
+--- a/src/Modules/ConfigOptions.lua
++++ b/src/Modules/ConfigOptions.lua
+@@ -1009,6 +1009,14 @@ Huge sets the radius to 11.
+ 	{ var = "conditionUsingFlask", type = "check", label = "Do you have a Flask active?", ifCond = "UsingFlask", tooltip = "This is automatically enabled if you have a flask active,\nbut you can use this option to force it if necessary.", apply = function(val, modList, enemyModList)
+ 		modList:NewMod("Condition:UsingFlask", "FLAG", true, "Config", { type = "Condition", var = "Combat" })
+ 	end },
++	{ var = "conditionUsingLifeFlask", type = "check", label = "Do you have a ^xE05030Life ^7Flask active?", ifCond = "UsingLifeFlask", implyCond = "UsingFlask", tooltip = "This is automatically enabled if you have a Life flask active,\nbut you can use this option to force it if necessary.", apply = function(val, modList, enemyModList)
++		modList:NewMod("Condition:UsingLifeFlask", "FLAG", true, "Config", { type = "Condition", var = "Combat" })
++		modList:NewMod("Condition:UsingFlask", "FLAG", true, "Config", { type = "Condition", var = "Combat" })
++	end },
++	{ var = "conditionUsingManaFlask", type = "check", label = "Do you have a ^x7070FFMana ^7Flask active?", ifCond = "UsingManaFlask", implyCond = "UsingFlask", tooltip = "This is automatically enabled if you have a Mana flask active,\nbut you can use this option to force it if necessary.", apply = function(val, modList, enemyModList)
++		modList:NewMod("Condition:UsingManaFlask", "FLAG", true, "Config", { type = "Condition", var = "Combat" })
++		modList:NewMod("Condition:UsingFlask", "FLAG", true, "Config", { type = "Condition", var = "Combat" })
++	end },
+ 	{ var = "conditionNoLifeFlaskUsesLeft", type = "check", label = "Are you out of Life Flask uses?", ifCond = "NoLifeFlaskUsesLeft", tooltip = "This is automatically enabled if you have a flask active,\nbut you can use this option to force it if necessary.", apply = function(val, modList, enemyModList)
+ 		modList:NewMod("Condition:NoLifeFlaskUsesLeft", "FLAG", true, "Config", { type = "Condition", var = "Combat" })
+ 	end },
+diff --git a/src/Modules/ModParser.lua b/src/Modules/ModParser.lua
+index 21ac64e5f1..5d948bd7a9 100644
+--- a/src/Modules/ModParser.lua
++++ b/src/Modules/ModParser.lua
+@@ -1447,6 +1447,7 @@ local modTagList = {
+ 	-- Multipliers
+ 	["per power charge"] = { tag = { type = "Multiplier", var = "PowerCharge" } },
+ 	["if you've consumed an? (%D+) charge recently"] = function(charge) return { tag = { type = "Multiplier", var = "Removable" .. firstToUpper(charge) .. "Charge", limit = 1 }} end,
++	["if you[' ]h?a?ve consumed an? (%a+) charge in the past %d+ seconds?"] = function(charge) return { tag = { type = "Multiplier", var = "Removable" .. firstToUpper(charge) .. "Charge", limit = 1 }} end,
+ 	["per frenzy charge"] = { tag = { type = "Multiplier", var = "FrenzyCharge" } },
+ 	["per endurance charge"] = { tag = { type = "Multiplier", var = "EnduranceCharge" } },
+ 	["per siphoning charge"] = { tag = { type = "Multiplier", var = "SiphoningCharge" } },
+@@ -1741,6 +1742,7 @@ local modTagList = {
+ 	["while wielding a two handed weapon"] = { tag = { type = "Condition", var = "UsingTwoHandedWeapon" } },
+ 	["while wielding a two handed melee weapon"] = { tagList = { { type = "Condition", var = "UsingTwoHandedWeapon" }, { type = "Condition", var = "UsingMeleeWeapon" } } },
+ 	["while wielding a wand"] = { tag = { type = "Condition", var = "UsingWand" } },
++	["while wielding a martial weapon"] = { tag = { type = "Condition", var = "UsingMartialWeapon" } },
+ 	["while wielding two different weapon types"] = { tag = { type = "Condition", var = "WieldingDifferentWeaponTypes" } },
+ 	["while unarmed"] = { tag = { type = "Condition", var = "Unarmed" } },
+ 	["while you are unencumbered"] = { tag = { type = "Condition", var = "Unencumbered" } },
+@@ -1870,9 +1872,10 @@ local modTagList = {
+ 	["during any mana flask effect"] = { tag = { type = "Condition", var = "UsingManaFlask" } },
+ 	["during effect of any life flask"] = { tag = { type = "Condition", var = "UsingLifeFlask" } },
+ 	["during any life flask effect"] = { tag = { type = "Condition", var = "UsingLifeFlask" } },
+-	["if you've used a life flask in the past 10 seconds"] = { tag = { type = "Condition", var = "UsingLifeFlask" } },
+-	["if you've used a mana flask in the past 10 seconds"] = { tag = { type = "Condition", var = "UsingManaFlask" } },
+-	["if you've used a mana flask recently"] = { tag = { type = "Condition", var = "UsingManaFlask" } },
++	["if you[' ]h?a?ve used a flask in the past %d+ seconds?"] = { tag = { type = "Condition", var = "UsingFlask" } },
++	["if you[' ]h?a?ve used a life flask in the past %d+ seconds?"] = { tag = { type = "Condition", var = "UsingLifeFlask" } },
++	["if you[' ]h?a?ve used a mana flask in the past %d+ seconds?"] = { tag = { type = "Condition", var = "UsingManaFlask" } },
++	["if you[' ]h?a?ve used a mana flask recently"] = { tag = { type = "Condition", var = "UsingManaFlask" } },
+ 	["while you have no life flask uses left"] = { tag = { type = "Condition", var = "NoLifeFlaskUsesLeft" } },
+ 	["during effect of any life or mana flask"] = { tag = { type = "Condition", varList = { "UsingManaFlask", "UsingLifeFlask" } } },
+ 	["while on consecrated ground"] = { tag = { type = "Condition", var = "OnConsecratedGround" } },
+@@ -5065,6 +5068,7 @@ local specialModList = {
+ 	["recover (%d+)%% of mana when you kill a cursed enemy"] = function(num) return { mod("ManaOnKill", "BASE", 1, { type = "PercentStat", stat = "Mana", percent = num }, { type = "ActorCondition", actor = "enemy", var = "Cursed" }) } end,
+ 	["recover (%d+)%% of energy shield when you kill a cursed enemy"] = function(num) return { mod("EnergyShieldOnKill", "BASE", 1, { type = "PercentStat", stat = "EnergyShield", percent = num }, { type = "ActorCondition", actor = "enemy", var = "Cursed" }) } end,
+ 	["recover (%d+)%% of life on kill if you've spent life recently"] = function(num) return { mod("LifeOnKill", "BASE", 1, { type = "PercentStat", stat = "Life", percent = num }, { type = "MultiplierThreshold", var = "LifeSpentRecently", threshold = 1 }) } end,
++	["recover (%d+)%% of ?m?a?x?i?m?u?m? life on kill if you[' ]h?a?ve used a life flask in the past %d+ seconds?"] = function(num) return { mod("LifeOnKill", "BASE", 1, { type = "PercentStat", stat = "Life", percent = num }, { type = "Condition", var = "UsingLifeFlask" }) } end,
+ 	["(%d+)%% chance to recover all life when you kill an enemy"] = function(chance) return {
+ 		mod("LifeOnKill", "BASE", 1, { type = "PercentStat", stat = "Life", percent = chance }, { type = "Condition", var = "AverageResourceGain" }),
+ 		mod("LifeOnKill", "BASE", 1, { type = "PercentStat", stat = "Life", percent = 100 }, { type = "Condition", var = "MaxResourceGain" })

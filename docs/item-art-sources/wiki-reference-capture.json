@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "captureRecordedAt": "2026-11-30T19:59:08.6938346Z",
+  "transport": "Firecrawl rawHtml",
+  "conversationId": "5166d7ac-9500-806c-b3c0-7dd4dd35b792",
+  "scrapeId": "01a22e08-ef65-72d9-b133-78b680056994",
+  "requestUrl": "https://www.poe2wiki.net/w/api.php?action=query&titles=File%3AAgainst%20the%20Darkness%20inventory%20icon.png%7CFile%3AAlpha%27s%20Howl%20inventory%20icon.png%7CFile%3ARope%20Cuffs%20inventory%20icon.png%7CFile%3ASapphire%20inventory%20icon.png%7CFile%3AFor%20Utopia%20inventory%20icon.png%7CFile%3AFrom%20Nothing%20inventory%20icon.png%7CFile%3AGrip%20of%20Kulemak%20inventory%20icon.png%7CFile%3AHeart%20of%20the%20Well%20inventory%20icon.png%7CFile%3ALavianga%27s%20Spirits%20inventory%20icon.png%7CFile%3AMageblood%20inventory%20icon.png%7CFile%3AMegalomaniac%20inventory%20icon.png%7CFile%3ANascent%20Hope%20inventory%20icon.png%7CFile%3ARedblade%20Banner%20inventory%20icon.png%7CFile%3AShrine%20Sceptre%20%28Lightning%29%20inventory%20icon.png%7CFile%3AStellar%20Amulet%20inventory%20icon.png%7CFile%3AReefsteel%20Greaves%20inventory%20icon.png%7CFile%3AThe%20Black%20Cat%20inventory%20icon.png%7CFile%3AUltimate%20Life%20Flask%20inventory%20icon.png%7CFile%3APelt%20Mantle%20inventory%20icon.png&prop=imageinfo&iiprop=url&format=json&origin=*",
+  "statusCode": 200,
+  "responsePath": "wiki-reference-imageinfo.json",
+  "contentType": "application/json; charset=utf-8"
+}

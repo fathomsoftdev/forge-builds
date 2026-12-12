@@ -1,0 +1,10 @@
+.tools/
+build/
+dist/
+upstream/
+app/src/main/assets/data/
+app/src/main/assets/wasm/
+app/src/main/assets/engine/
+__pycache__/
+*.keystore
+local.properties

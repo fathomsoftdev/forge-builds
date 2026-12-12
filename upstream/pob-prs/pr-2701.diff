@@ -1,0 +1,189 @@
+diff --git a/spec/System/TestDebuffs_spec.lua b/spec/System/TestDebuffs_spec.lua
+index 1da152e889..17ecadd3e4 100644
+--- a/spec/System/TestDebuffs_spec.lua
++++ b/spec/System/TestDebuffs_spec.lua
+@@ -122,6 +122,79 @@ describe("TestAilments", function()
+ 		assert.are.equal(baseChaosHit, outputAtStacks(2, 10).AverageHit)
+ 	end)
+ 
++	it("adds chaos hit damage taken to the player's Withered with Withering Disintegration", function()
++		build.skillsTab:PasteSocketGroup("Essence Drain 15/0  1")
++		build.skillsTab:PasteSocketGroup("Fireball 15/0  1")
++		build.skillsTab:PasteSocketGroup("Withering Presence 15/0  1")
++		build.skillsTab:PasteSocketGroup("Flame Wall 15/0  1")
++		build.configTab.input.customMods = [[
++			100% chance to Poison on Hit
++		]]
++
++		local function outputAtStacks(group, stacks)
++			build.mainSocketGroup = group
++			build.configTab.input.multiplierWitheredStackCount = stacks
++			build.configTab:BuildModList()
++			runCallback("OnFrame")
++			return build.calcsTab.mainOutput
++		end
++
++		local essenceDrain = outputAtStacks(1, 0)
++		local baseChaosHit = essenceDrain.AverageHit
++		local baseFireHit = outputAtStacks(2, 0).AverageHit
++		assert.is_true(baseChaosHit > 0 and essenceDrain.PoisonDPS > 0)
++		assert.is_true(baseFireHit > 0)
++		assert.is_true(outputAtStacks(4, 0).TotalDot > 0)
++
++		build.configTab.input.customMods = build.configTab.input.customMods .. [[
++			Withered you inflict also increases Chaos Hit Damage Taken
++			You deal no Damage over Time
++		]]
++		local zeroStacks = outputAtStacks(1, 0)
++		assert.near(baseChaosHit, zeroStacks.AverageHit, 0.0001)
++		assert.are.equal(0, zeroStacks.TotalDotDPS)
++		assert.near(baseChaosHit * 1.05, outputAtStacks(1, 1).AverageHit, 0.0001)
++		assert.near(baseChaosHit * 1.5, outputAtStacks(1, 10).AverageHit, 0.0001)
++		assert.near(baseChaosHit * 1.5, outputAtStacks(1, 15).AverageHit, 0.0001)
++		assert.near(baseFireHit, outputAtStacks(2, 10).AverageHit, 0.0001)
++		assert.are.equal(0, outputAtStacks(4, 10).TotalDot)
++
++		build.configTab.input.customMods = build.configTab.input.customMods .. "\n20% increased Withered Magnitude"
++		assert.near(baseChaosHit * 1.6, outputAtStacks(1, 10).AverageHit, 0.0001)
++
++		build.configTab.input.witheredStacksFromYou = 4
++		assert.near(baseChaosHit * 1.24, outputAtStacks(1, 10).AverageHit, 0.0001)
++		assert.near(baseChaosHit * 1.06, outputAtStacks(1, 1).AverageHit, 0.0001)
++		build.configTab.input.witheredStacksFromYou = 0
++		assert.near(baseChaosHit, outputAtStacks(1, 10).AverageHit, 0.0001)
++	end)
++
++	it("keeps minion-only Withered and minion damage over time when the player takes Withering Disintegration", function()
++		build.skillsTab:PasteSocketGroup("Skeletal Sniper 15/0  1\nWithering Touch 1/0  1")
++		build.configTab.input.multiplierWitheredStackCount = 10
++		build.configTab.input.customMods = [[
++			Minions gain 100% of Physical Damage as Extra Chaos Damage
++			Minions poison Enemies on Hit
++		]]
++
++		local function minionOutput()
++			build.configTab:BuildModList()
++			runCallback("OnFrame")
++			return build.calcsTab.mainOutput.Minion
++		end
++
++		local baseline = minionOutput()
++		assert.is_true(baseline.TotalDPS > 0 and baseline.TotalDotDPS > 0)
++		assert.is_true(build.calcsTab.mainEnv.enemy.modDB:Sum("INC", nil, "DamageTakenOverTime") > 0)
++		build.configTab.input.customMods = build.configTab.input.customMods .. [[
++			Withered you inflict also increases Chaos Hit Damage Taken
++			You deal no Damage over Time
++		]]
++		local withKeystone = minionOutput()
++		assert.near(baseline.TotalDPS, withKeystone.TotalDPS, 0.0001)
++		assert.near(baseline.TotalDotDPS, withKeystone.TotalDotDPS, 0.0001)
++	end)
++
+ 	it("increases the Withered player's damage taken over time without scaling hits", function()
+ 		build.configTab.input.enemyChaosDamage = 100
+ 
+diff --git a/src/Modules/CalcOffence.lua b/src/Modules/CalcOffence.lua
+index ddb7b161e9..a87bc8e6e2 100644
+--- a/src/Modules/CalcOffence.lua
++++ b/src/Modules/CalcOffence.lua
+@@ -2566,6 +2566,7 @@ function calcs.offence(env, actor, activeSkill)
+ 	end
+ 
+ 	-- Cache global damage disabling flags
++	local canDealDamageOverTime = not skillModList:Flag(skillCfg, "DealNoDamageOverTime")
+ 	local canDeal = { }
+ 	for _, damageType in ipairs(dmgTypeList) do
+ 		canDeal[damageType] = not skillModList:Flag(skillCfg, "DealNo"..damageType, "DealNoDamage")
+@@ -5529,7 +5530,7 @@ function calcs.offence(env, actor, activeSkill)
+ 		---@param defaultDamageTypes table
+ 		local function calcDamagingAilmentOutputs(ailment, ailmentDamageType, defaultDamageTypes)
+ 
+-			if not canDeal[ailmentDamageType] then
++			if not canDealDamageOverTime or not canDeal[ailmentDamageType] then
+ 				return
+ 			end
+ 
+@@ -6310,7 +6311,7 @@ function calcs.offence(env, actor, activeSkill)
+ 		combineStat("ImpaleModifier", "CHANCE", "ImpaleChance")
+ 	end
+ 
+-	if skillData.decay and canDeal.Chaos then
++	if canDealDamageOverTime and skillData.decay and canDeal.Chaos then
+ 		-- Calculate DPS for Decay effect
+ 		skillFlags.decay = true
+ 		activeSkill.decayCfg = {
+@@ -6356,7 +6357,7 @@ function calcs.offence(env, actor, activeSkill)
+ 	end
+ 
+ 	local baseDropsBurningGround = modDB:Sum("BASE", nil, "DropsBurningGround")
+-	if baseDropsBurningGround > 0 then
++	if canDealDamageOverTime and baseDropsBurningGround > 0 then
+ 		if canDeal.Fire then
+ 			local dotCfg = {
+ 				flags = bor(ModFlag.Dot),
+@@ -6418,7 +6419,9 @@ function calcs.offence(env, actor, activeSkill)
+ 	activeSkill.dotCfg = dotCfg
+ 	output.TotalDotInstance = 0
+ 
+-	runSkillFunc("preDotFunc")
++	if canDealDamageOverTime then
++		runSkillFunc("preDotFunc")
++	end
+ 
+ 	---Section Handles Generic Damage over time [DOT]
+ 	for _, damageType in ipairs(dmgTypeList) do
+@@ -6431,7 +6434,7 @@ function calcs.offence(env, actor, activeSkill)
+ 		else
+ 			baseVal = 0
+ 		end
+-		if baseVal > 0 or (output[damageType.."Dot"] or 0) > 0 then
++		if canDealDamageOverTime and (baseVal > 0 or (output[damageType.."Dot"] or 0) > 0) then
+ 			skillFlags.dot = true
+ 			local effMult = 1
+ 			--Section handles Enemy Damage Taken based on Configs
+diff --git a/src/Modules/CalcPerform.lua b/src/Modules/CalcPerform.lua
+index 0ef226e59c..a67693c8e1 100644
+--- a/src/Modules/CalcPerform.lua
++++ b/src/Modules/CalcPerform.lua
+@@ -715,6 +715,11 @@ local function doActorMisc(env, actor)
+ 			modDB:NewMod("Condition:CanWither", "FLAG", true, "Config")
+ 			local effect = modDB:Max(nil, "WitherEffectStack")
+ 			enemyDB:NewMod("DamageTakenOverTime", "INC", effect, "Withered", { type = "Multiplier", var = "WitheredStack", limit = 10 } )
++			local chaosHitEffect = modDB:Max(nil, "WitherChaosHitEffectStack")
++			if chaosHitEffect then
++				local playerStackLimit = enemyDB:Override(nil, "WitheredStacksFromYou") or 10
++				enemyDB:NewMod("ChaosDamageTaken", "INC", chaosHitEffect, "Withered", ModFlag.Hit, { type = "Multiplier", var = "WitheredStack", limit = playerStackLimit })
++			end
+ 		end
+ 		if modDB:Flag(nil, "Condition:CanInflictIncision") then
+ 			local effect = 10 * (1 + modDB:Sum("INC", nil, "IncisionEffect") / 100)
+@@ -2587,6 +2592,9 @@ function calcs.perform(env, skipEHP)
+ 		if activeSkill.skillModList:Flag(nil, "Condition:CanWither") or (activeSkill.minion and env.minion and env.minion.modDB:Flag(nil, "Condition:CanWither")) then
+ 			local effect = activeSkill.minion and 5 or m_floor(5 * (1 + modDB:Sum("INC", nil, "WitherEffect") / 100))
+ 			modDB:NewMod("WitherEffectStack", "MAX", effect)
++			if not activeSkill.minion and modDB:Flag(nil, "WitheredAddsChaosHitDamageTaken") then
++				modDB:NewMod("WitherChaosHitEffectStack", "MAX", effect)
++			end
+ 		end
+ 		if activeSkill.skillModList:Flag(nil, "ApplyCriticalWeakness") then
+ 			modDB:NewMod("ApplyCriticalWeakness", "FLAG", true)
+diff --git a/src/Modules/ModParser.lua b/src/Modules/ModParser.lua
+index 21ac64e5f1..7b092ef031 100644
+--- a/src/Modules/ModParser.lua
++++ b/src/Modules/ModParser.lua
+@@ -4438,6 +4438,7 @@ local specialModList = {
+ 	["your warcries do not grant buffs or charges to you"] = { flag("CannotGainWarcryBuffs") },
+ 	["(%d+)%% chance to inflict corrosion on hit with attacks"] = { flag("Condition:CanCorrode") },
+ 	["(%d+)%% chance to inflict withered for (%d+) seconds on hit"] = { flag("Condition:CanWither") },
++	["withered you inflict also increase[sd] chaos hit damage taken"] = { flag("WitheredAddsChaosHitDamageTaken") },
+ 	["melee weapon hits inflict (%d+) withered debuffs for (%d+) seconds"] = { flag("Condition:CanWither") },
+ 	["inflict withered for (%d+) seconds on hit if you've cast (.-) in the past (%d+) seconds"] = function (_, _, curse) return { flag("Condition:CanWither", { type = "Condition", var = "SelfCast"..curse:gsub("^%l", string.upper):gsub(" %l", string.upper):gsub(" ", "") }) } end,
+ 	["(%d+)%% chance for attack hits to apply t?e?n? ?incision"] = { flag("Condition:CanInflictIncision") },
+@@ -5686,6 +5687,7 @@ local specialModList = {
+ 	["deal no lightning damage"] = { flag("DealNoLightning") },
+ 	["deal no elemental damage"] = { flag("DealNoLightning"), flag("DealNoCold"), flag("DealNoFire") },
+ 	["deal no chaos damage"] = { flag("DealNoChaos") },
++	["you deal no damage over time"] = { flag("DealNoDamageOverTime") },
+ 	["deal no damage"] = { flag("DealNoLightning"), flag("DealNoCold"), flag("DealNoFire"), flag("DealNoChaos"), flag("DealNoPhysical") },
+ 	["you can't deal damage with skills yourself"] = {
+ 		flag("DealNoLightning", { type = "SkillType", skillTypeList = {SkillType.SummonsTotem, SkillType.RemoteMined, SkillType.Trapped}, neg = true }, {type = "Condition", var="usedByMirage", neg = true}),

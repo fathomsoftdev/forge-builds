@@ -1,0 +1,2865 @@
+{
+  "artworkOwner": "Grinding Gear Games",
+  "capturedAt": "2026-11-30T16:26:42.672035+00:00",
+  "engineCatalogue": {
+    "member": "src/Data/Gems.lua",
+    "memberSha256": "28649ca509d1356fc44be7c020611c09bd189e385e6908955ae92d8855cf5ff6",
+    "path": "app/src/main/assets/data/pob-lua-legacy.json",
+    "sha256": "1ac6d2136934357577b19661c5d3f7181095d828e9de9877d8b2551f6d2eb8a0"
+  },
+  "entries": [
+    {
+      "bytes": 1994,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Advancing_Storm",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemAdvancingStorm",
+        "grantedEffectId": "SupportAdvancingStormPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemAdvancingStormSupport",
+        "variantId": "AdvancingStormSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/5ddec2178e1acc52e2d99439d11956b47f9d9c1a29814d5fc2cd755fbc08c61e\" href=\"/us/Advancing_Storm\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/MovingStorms.webp\" alt=\"MovingStorms\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/5ddec2178e1acc52e2d99439d11956b47f9d9c1a29814d5fc2cd755fbc08c61e\" href=\"/us/Advancing_Storm\">Advancing Storm</a>"
+      },
+      "filename": "poe2db_95064faa4c6a1151fc8b.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/MovingStorms.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/MovingStorms.webp",
+      "name": "Advancing Storm",
+      "sha256": "0435525f032b6ca3f450a6620a2fed726495fd2455cf54b05d903c68f5916539",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1908,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Animus_Exchange",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemAnimusExchange",
+        "grantedEffectId": "AnimusExchangePlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemAnimusExchange",
+        "variantId": "AnimusExchange"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/77bf65f4b565112289c880b4085b863735c5e571814c9ed3be596327a29a0ad5\" href=\"/us/Animus_Exchange\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionAnimusExhange.webp\" alt=\"ExpeditionAnimusExhange\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/77bf65f4b565112289c880b4085b863735c5e571814c9ed3be596327a29a0ad5\" href=\"/us/Animus_Exchange\">Animus Exchange</a>"
+      },
+      "filename": "poe2db_d954144938c017d57dbe.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionAnimusExhange.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionAnimusExhange.webp",
+      "name": "Animus Exchange",
+      "sha256": "f3eeb1e0eec1b77b7ffbaa7416ea72f4def5475606b6b23541bdd59424adc330",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2316,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Animus_Splinters",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemAnimusSplinters",
+        "grantedEffectId": "MetaAnimusSplintersPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemAnimusSplinters",
+        "variantId": "AnimusSplinters"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/972d3a6a9d526fde1986b6d6bfb25394788fc17e1fe45fff7caf3d427eaa9e02\" href=\"/us/Animus_Splinters\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionFalseLife.webp\" alt=\"ExpeditionFalseLife\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/972d3a6a9d526fde1986b6d6bfb25394788fc17e1fe45fff7caf3d427eaa9e02\" href=\"/us/Animus_Splinters\">Animus Splinters</a>"
+      },
+      "filename": "poe2db_57d1ccbf0d07843bcc99.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionFalseLife.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionFalseLife.webp",
+      "name": "Animus Splinters",
+      "sha256": "031cae836b8a137face0592983c4c6788f7c91ea29b06cf4a2bcfb79a3c9d23d",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 4882,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Arbiters_Reach",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemArbitersReach",
+        "grantedEffectId": "ArbitersReachWardPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemArbitersReachSupport",
+        "variantId": "ArbitersReachSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/69df4cfb729ef5e645b6f5c1c5bac528940eb0f4166abeeef327cbdf976a5f0e\" href=\"/us/Arbiters_Reach\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/MothersWard.webp\" alt=\"MothersWard\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/69df4cfb729ef5e645b6f5c1c5bac528940eb0f4166abeeef327cbdf976a5f0e\" href=\"/us/Arbiters_Reach\">Arbiter's Reach</a>"
+      },
+      "filename": "poe2db_d0cde8803ee7c35e3173.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/MothersWard.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/MothersWard.webp",
+      "name": "Arbiter's Reach",
+      "sha256": "4c22095282df46b30a52eb7b4ff25966e54979a48b35b72a2c9010cda6d9a014",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1652,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Archon_of_Chayula",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemArchonOfChayula",
+        "grantedEffectId": "ArchonOfChayulaPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemArchonOfChayula",
+        "variantId": "ArchonOfChayula"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FArchonOfChayula\" href=\"/us/Archon_of_Chayula\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AcolyteOfChayulaSpecialNodeSkill.webp\" alt=\"AcolyteOfChayulaSpecialNodeSkill\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FArchonOfChayula\" href=\"/us/Archon_of_Chayula\">Archon of Chayula</a>"
+      },
+      "filename": "poe2db_2c0adc3e720861b66303.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AcolyteOfChayulaSpecialNodeSkill.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AcolyteOfChayulaSpecialNodeSkill.webp",
+      "name": "Archon of Chayula",
+      "sha256": "728e132902e49963a677632f414f024063877fcdafa6286318dedc3e26ba1b5f",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2192,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Azmerian_Swarms",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemAzmerianSwarm",
+        "grantedEffectId": "AzmerianSwarmPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemAzmerianSwarm",
+        "variantId": "AzmerianSwarm"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FAzmerianSwarm\" href=\"/us/Azmerian_Swarms\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FluttermothSkillIcon.webp\" alt=\"FluttermothSkillIcon\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FAzmerianSwarm\" href=\"/us/Azmerian_Swarms\">Azmerian Swarms</a>"
+      },
+      "filename": "poe2db_83a3a7f539061399d150.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FluttermothSkillIcon.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/FluttermothSkillIcon.webp",
+      "name": "Azmerian Swarms",
+      "sha256": "674567875961d948be508abb3d036587e96679bf8823b301135b6c7d65f98f1d",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2306,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Azmerian_Wolf",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemAzmerianWolf",
+        "grantedEffectId": "SummonAzmerianWolfPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemAzmerianWolf",
+        "variantId": "AzmerianWolf"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FAzmerianWolf\" href=\"/us/Azmerian_Wolf\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ThePackLeaderBaseMinionSkill.webp\" alt=\"ThePackLeaderBaseMinionSkill\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FAzmerianWolf\" href=\"/us/Azmerian_Wolf\">Azmerian Wolf</a>"
+      },
+      "filename": "poe2db_37b91fe2e7fbbb357a0d.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ThePackLeaderBaseMinionSkill.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ThePackLeaderBaseMinionSkill.webp",
+      "name": "Azmerian Wolf",
+      "sha256": "fa7187c45a0976cae0da622be68dbb0451bf53fc9402a325135443c447b9c586",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2376,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Bitter_Dead",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemBitterDead",
+        "grantedEffectId": "BitterDeadPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemBitterDead",
+        "variantId": "BitterDead"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FBitterDead\" href=\"/us/Bitter_Dead\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionBitterDead.webp\" alt=\"ExpeditionBitterDead\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FBitterDead\" href=\"/us/Bitter_Dead\">Bitter Dead</a>"
+      },
+      "filename": "poe2db_a0866f5647955c1f72a4.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionBitterDead.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionBitterDead.webp",
+      "name": "Bitter Dead",
+      "sha256": "bac00af1bf9b14e10cb13690bc988d85f0def7022dd7856bf30d7afe161721f0",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2140,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Black_Powder_Blitz",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SkillGemBlackPowderBlitz",
+        "grantedEffectId": "BlackPowderBlitzReservationPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemBlackPowderBlitzReservation",
+        "variantId": "BlackPowderBlitzReservation"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FBlackPowderBlitzReservation\" href=\"/us/Black_Powder_Blitz\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ShankgonneSkill.webp\" alt=\"ShankgonneSkill\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FBlackPowderBlitzReservation\" href=\"/us/Black_Powder_Blitz\">Black Powder Blitz</a>"
+      },
+      "filename": "poe2db_0fd5ae275dd19743d6f7.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ShankgonneSkill.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ShankgonneSkill.webp",
+      "name": "Black Powder Blitz",
+      "sha256": "c22988210dd59cd42439ac26f2851e40e0ff4c4f5d176df35fcf16374c273ea6",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1670,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Blazing_Critical",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemBlazingCritical",
+        "grantedEffectId": "SupportBlazingCriticalPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemBlazingCriticalSupport",
+        "variantId": "BlazingCriticalSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/6ef7264762717c67976fb2c90637eda39ee05c1da5f5878a9d0ee6fa03f9b065\" href=\"/us/Blazing_Critical\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BlazingCritsSupport.webp\" alt=\"BlazingCritsSupport\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/6ef7264762717c67976fb2c90637eda39ee05c1da5f5878a9d0ee6fa03f9b065\" href=\"/us/Blazing_Critical\">Blazing Critical</a>"
+      },
+      "filename": "poe2db_cb7008cc564a9b7e8c9f.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BlazingCritsSupport.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BlazingCritsSupport.webp",
+      "name": "Blazing Critical",
+      "sha256": "e6c785e0a227767834c822dddcf96436317b2c41f3915944c494498eb3d070bf",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 4584,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Breachlords_Amalgam",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemBreachlordsAmalgam",
+        "grantedEffectId": "SupportBreachlordsAmalgam",
+        "metadataId": "Metadata/Items/Gems/SkillGemBreachlordsAmalgamSupport",
+        "variantId": "BreachlordsAmalgamSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/510574dbae07a33bd914ea0e1bdb747c7484d1659050f1c24eafe25a3952b97e\" href=\"/us/Breachlords_Amalgam\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/BreachlordsAmalgam.webp\" alt=\"BreachlordsAmalgam\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/510574dbae07a33bd914ea0e1bdb747c7484d1659050f1c24eafe25a3952b97e\" href=\"/us/Breachlords_Amalgam\">Breachlord's Amalgam</a>"
+      },
+      "filename": "poe2db_49e507ce1fdec8cf8332.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/BreachlordsAmalgam.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/BreachlordsAmalgam.webp",
+      "name": "Breachlord's Amalgam",
+      "sha256": "2844515d1958374cae5f0186c238ee3c9dd7adc0f87c55cf40bfc8ee42c9e20d",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 4056,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Breachlords_Rift",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemBreachlordsRift",
+        "grantedEffectId": "SupportBreachlordsRift",
+        "metadataId": "Metadata/Items/Gems/SkillGemBreachlordsRiftSupport",
+        "variantId": "BreachlordsRiftSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/63b2ebf368580601cb4bb24305ae4300f63d886e388502152e8a97c767134d07\" href=\"/us/Breachlords_Rift\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/BreachlordsRemorse.webp\" alt=\"BreachlordsRemorse\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/63b2ebf368580601cb4bb24305ae4300f63d886e388502152e8a97c767134d07\" href=\"/us/Breachlords_Rift\">Breachlord's Rift</a>"
+      },
+      "filename": "poe2db_6c719f3dc36351e94386.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/BreachlordsRemorse.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/BreachlordsRemorse.webp",
+      "name": "Breachlord's Rift",
+      "sha256": "4c29bc4acc6879ef31f40a75ed65d0e76b91f27677240f7c73af34a6864cd820",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1778,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Brittle_Armour",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemBrittleArmour",
+        "grantedEffectId": "SupportBrittleArmourPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemBrittleArmourSupport",
+        "variantId": "BrittleArmourSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/8bd7b3005b6d2a4b6a8c6d476eadebc4b6bdc50711ba1fd103010d882f18da19\" href=\"/us/Brittle_Armour\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BrittleArmour.webp\" alt=\"BrittleArmour\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/8bd7b3005b6d2a4b6a8c6d476eadebc4b6bdc50711ba1fd103010d882f18da19\" href=\"/us/Brittle_Armour\">Brittle Armour</a>"
+      },
+      "filename": "poe2db_0b305604e56a8da2e4e3.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BrittleArmour.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BrittleArmour.webp",
+      "name": "Brittle Armour",
+      "sha256": "265bc76fe4425e085305bd9cf79097278da1f47031f86a578140d355d1dbf4b1",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 2644,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Bursting_Fen_Toad",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SkillGemExplodingPoisonToad",
+        "grantedEffectId": "ExplodingPoisonToadPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemExplodingPoisonToad",
+        "variantId": "ExplodingPoisonToad"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FExplodingPoisonToad\" href=\"/us/Bursting_Fen_Toad\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MurkshaftToads.webp\" alt=\"MurkshaftToads\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FExplodingPoisonToad\" href=\"/us/Bursting_Fen_Toad\">Bursting Fen Toad</a>"
+      },
+      "filename": "poe2db_5534edca494a9b6db86b.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MurkshaftToads.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MurkshaftToads.webp",
+      "name": "Bursting Fen Toad",
+      "sha256": "2b68009267d41463318154bbcb1742abd39d35ffe6e735445a3812e795354bc2",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1882,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Cackling_Companions",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemHyenaCackle",
+        "grantedEffectId": "HyenaCacklePlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemHyenaCackle",
+        "variantId": "HyenaCackle"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FHyenaCackle\" href=\"/us/Cackling_Companions\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HandoftheClanSkill.webp\" alt=\"HandoftheClanSkill\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FHyenaCackle\" href=\"/us/Cackling_Companions\">Cackling Companions</a>"
+      },
+      "filename": "poe2db_28fcd273a64b1352e8db.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HandoftheClanSkill.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HandoftheClanSkill.webp",
+      "name": "Cackling Companions",
+      "sha256": "38d50f5d4164bbded0051379c2c9eb097a0c82781b89c59873354ce36f79a936",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1656,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Cast_on_Charm_Use",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemCastOnCharmUse",
+        "grantedEffectId": "MetaCastOnCharmUsePlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemCastOnCharmUse",
+        "variantId": "CastOnCharmUse"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FCastOnCharmUse\" href=\"/us/Cast_on_Charm_Use\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnCharm.webp\" alt=\"CastOnCharm\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FCastOnCharmUse\" href=\"/us/Cast_on_Charm_Use\">Cast on Charm Use</a>"
+      },
+      "filename": "poe2db_68ddbdb67ee556802841.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnCharm.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastOnCharm.webp",
+      "name": "Cast on Charm Use",
+      "sha256": "8700b9c2b324da4ac68fd5d316e501274a356880a37c16385179a969a8efefea",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2010,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Catalysing_Elements",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemCatalysingElements",
+        "grantedEffectId": "SupportCatalysingElementsPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemCatalysingElementsSupport",
+        "variantId": "CatalysingElementsSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/18b31d4b43c75e8ff4d0e90c319f2511c91aeccc05b99dc7884759ddc73a8a37\" href=\"/us/Catalysing_Elements\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/CatalysingElementsSupport.webp\" alt=\"CatalysingElementsSupport\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/18b31d4b43c75e8ff4d0e90c319f2511c91aeccc05b99dc7884759ddc73a8a37\" href=\"/us/Catalysing_Elements\">Catalysing Elements</a>"
+      },
+      "filename": "poe2db_36673de745adbee71ac3.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/CatalysingElementsSupport.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/CatalysingElementsSupport.webp",
+      "name": "Catalysing Elements",
+      "sha256": "49ea1ca3162f4222f65c810fa3c14f49dcc5c3a15a7290506f8169bc34b3e509",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 4622,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Cathas_Brilliance",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemCathasBrilliance",
+        "grantedEffectId": "SupportCathasBrilliance",
+        "metadataId": "Metadata/Items/Gems/SkillGemCathasBrillianceSupport",
+        "variantId": "CathasBrillianceSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/e4028327f3c53a0b1ca7ab0c3ba18b2c208286aff577045d950811154ae004d1\" href=\"/us/Cathas_Brilliance\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/CathasBrilliance.webp\" alt=\"CathasBrilliance\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/e4028327f3c53a0b1ca7ab0c3ba18b2c208286aff577045d950811154ae004d1\" href=\"/us/Cathas_Brilliance\">Catha's Brilliance</a>"
+      },
+      "filename": "poe2db_aabe28b57e5c8bcf78e4.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/CathasBrilliance.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/CathasBrilliance.webp",
+      "name": "Catha's Brilliance",
+      "sha256": "f96ad584c5119ce4bc532a30488c8bf3cb9c180d304ba995ec0f920580072d17",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1762,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Chaotic_Surge",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SkillGemChaoticInfusion",
+        "grantedEffectId": "ChaosSpearTriggerChaosSurgePlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemChaosSpearTriggerChaosSurge",
+        "variantId": "ChaosSpearTriggerChaosSurge"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FChaosSpearTriggerChaosSurge\" href=\"/us/Chaotic_Surge\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SpireofIreSkillIcon.webp\" alt=\"SpireofIreSkillIcon\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FChaosSpearTriggerChaosSurge\" href=\"/us/Chaotic_Surge\">Chaotic Surge</a>"
+      },
+      "filename": "poe2db_3d444cdad52541a733cb.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SpireofIreSkillIcon.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SpireofIreSkillIcon.webp",
+      "name": "Chaotic Surge",
+      "sha256": "be32a17403220242e5a60579f347e954b1199479fab3011aa2c40029f31be67b",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2098,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Charged_Mark",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemChargedMark",
+        "grantedEffectId": "SupportChargedMarkPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemChargedMarkSupport",
+        "variantId": "ChargedMarkSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_green\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/79c4636452d34b16d77971bf8b1e3340764e48753da1510e5b768b159439557f\" href=\"/us/Charged_Mark\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ChargedMark.webp\" alt=\"ChargedMark\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_green\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/79c4636452d34b16d77971bf8b1e3340764e48753da1510e5b768b159439557f\" href=\"/us/Charged_Mark\">Charged Mark</a>"
+      },
+      "filename": "poe2db_82585881d002b0b2dcdf.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ChargedMark.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ChargedMark.webp",
+      "name": "Charged Mark",
+      "sha256": "7770c78ecc9fbeef7234b62812fc13f449c7700206e57d1dc806ccfd94c2654f",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1984,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Coiling_Bolts",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemCoilingBolts",
+        "grantedEffectId": "CoilingBoltsPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemCoilingBolts",
+        "variantId": "CoilingBolts"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_blue\" data-hover=\"?s=Data%5CGemEffects%2FCoilingBolts\" href=\"/us/Coiling_Bolts\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CoilOfUndoingSkill.webp\" alt=\"CoilOfUndoingSkill\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_blue\" data-hover=\"?s=Data%5CGemEffects%2FCoilingBolts\" href=\"/us/Coiling_Bolts\">Coiling Bolts</a>"
+      },
+      "filename": "poe2db_7e0faabab762778655d4.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CoilOfUndoingSkill.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CoilOfUndoingSkill.webp",
+      "name": "Coiling Bolts",
+      "sha256": "85eefbd7335742d762ae26d0ce373da8758c2d65361ebf09768a2c697d26c51f",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1952,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Concussive_Runes",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemConcussiveRunes",
+        "grantedEffectId": "SupportConcussiveRunesPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemConcussiveRunesSupport",
+        "variantId": "ConcussiveRunesSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/7cf5d17839097bfe5b98931160c50fec3ed3fe24c489ed48bfa2bc02603c7c9c\" href=\"/us/Concussive_Runes\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpeditionPummel.webp\" alt=\"ExpeditionPummel\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/7cf5d17839097bfe5b98931160c50fec3ed3fe24c489ed48bfa2bc02603c7c9c\" href=\"/us/Concussive_Runes\">Concussive Runes</a>"
+      },
+      "filename": "poe2db_47d4f187e9705f7afa34.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpeditionPummel.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpeditionPummel.webp",
+      "name": "Concussive Runes",
+      "sha256": "f0bfca78e698c0304bf69d00e255a0ab3f9a95301f7ca640d1f27514252cf0ca",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1756,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Concussive_Spells",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemConcussiveSpells",
+        "grantedEffectId": "SupportConcussiveSpellsPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemConcussiveSpellsSupport",
+        "variantId": "ConcussiveSpellsSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/211a947f11927641db69cad6757e34561e55afdcf5dcc126e73f85bf7e71c4c3\" href=\"/us/Concussive_Spells\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/DazeonCrit.webp\" alt=\"DazeonCrit\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/211a947f11927641db69cad6757e34561e55afdcf5dcc126e73f85bf7e71c4c3\" href=\"/us/Concussive_Spells\">Concussive Spells</a>"
+      },
+      "filename": "poe2db_41ff8ad7a69908b2abc9.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/DazeonCrit.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/DazeonCrit.webp",
+      "name": "Concussive Spells",
+      "sha256": "687a73a3aad9e0b91d995ed729ac3ab33c1b232684960444a69679d150db48f6",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 2200,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Conductive_Runes",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemConductiveRunes",
+        "grantedEffectId": "ConductiveRunesPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemConductiveRunes",
+        "variantId": "ConductiveRunes"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/ac5fc8a1f49e039b2107973b2e759482fdba4b9ad7145959b505685b6f66858f\" href=\"/us/Conductive_Runes\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRunewordHazard.webp\" alt=\"ExpeditionRunewordHazard\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/ac5fc8a1f49e039b2107973b2e759482fdba4b9ad7145959b505685b6f66858f\" href=\"/us/Conductive_Runes\">Conductive Runes</a>"
+      },
+      "filename": "poe2db_476e279a278873747a9f.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRunewordHazard.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRunewordHazard.webp",
+      "name": "Conductive Runes",
+      "sha256": "c6b29bdfec4c5f7627e61f315fe4a57c384efdbd6de9dd41e4bf8420b36d4524",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1736,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Consecrate",
+      "engine": {
+        "gameId": "Metadata/items/Gems/SkillGemStaffConsecrate",
+        "grantedEffectId": "StaffConsecratePlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemStaffConsecrate",
+        "variantId": "StaffConsecrate"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FStaffConsecrate\" href=\"/us/Consecrate\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/BuffIcons/consecrated.webp\" alt=\"consecrated\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FStaffConsecrate\" href=\"/us/Consecrate\">Consecrate</a>"
+      },
+      "filename": "poe2db_b5bfdbfef3a8214cc265.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/BuffIcons/consecrated.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/BuffIcons/consecrated.webp",
+      "name": "Consecrate",
+      "sha256": "88ec51a261e037f81e94a4ec3ae6d0907b82ffb9f732873df2baad02cf35f795",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2160,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Controlled_Hazard",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemControlledHazard",
+        "grantedEffectId": "SupportControlledHazardPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemControlledHazardSupport",
+        "variantId": "ControlledHazardSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_green\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/89741cfc32e5167e562b0a556c5eb3f0eebb7d59f564439e6caee0777b5d928b\" href=\"/us/Controlled_Hazard\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ControlledHazard.webp\" alt=\"ControlledHazard\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_green\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/89741cfc32e5167e562b0a556c5eb3f0eebb7d59f564439e6caee0777b5d928b\" href=\"/us/Controlled_Hazard\">Controlled Hazard</a>"
+      },
+      "filename": "poe2db_c95d37c989a0c8b8881b.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ControlledHazard.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ControlledHazard.webp",
+      "name": "Controlled Hazard",
+      "sha256": "1eb882095b050195f0cae2afe0ad028445a2ebe4aa448b4768ab9cc4d0e2299e",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1978,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Coursing_Current",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemDeadlyCurrent",
+        "grantedEffectId": "SupportDeadlyCurrentPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemDeadlyCurrentSupport",
+        "variantId": "DeadlyCurrentSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/cf61778bba3d1168608c3c2f75563d482085a1d46e6d2d4afb14b1e3c7ad2c24\" href=\"/us/Coursing_Current\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/DeadlyCurrent.webp\" alt=\"DeadlyCurrent\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/cf61778bba3d1168608c3c2f75563d482085a1d46e6d2d4afb14b1e3c7ad2c24\" href=\"/us/Coursing_Current\">Coursing Current</a>"
+      },
+      "filename": "poe2db_78fba83b9f8dda66433d.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/DeadlyCurrent.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/DeadlyCurrent.webp",
+      "name": "Coursing Current",
+      "sha256": "f9e01b1fbe1282bbe7ea75159e25fead49d39b3ad01a24aebdce752a71721659",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 2082,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Crackling_Palm",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemCracklingPalm",
+        "grantedEffectId": "CracklingPalmPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemCracklingPalm",
+        "variantId": "CracklingPalm"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FCracklingPalm\" href=\"/us/Crackling_Palm\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ThunderfistUniqueSkill.webp\" alt=\"ThunderfistUniqueSkill\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FCracklingPalm\" href=\"/us/Crackling_Palm\">Crackling Palm</a>"
+      },
+      "filename": "poe2db_c106664010459a0f6c25.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ThunderfistUniqueSkill.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ThunderfistUniqueSkill.webp",
+      "name": "Crackling Palm",
+      "sha256": "078038b3a9035d8a03d5939ff2d9b4cee8fa0c4b4cd02620daedc0d4df8afc84",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1922,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Creeping_Chill",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemCreepingChill",
+        "grantedEffectId": "SupportCreepingChillPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemCreepingChillSupport",
+        "variantId": "CreepingChillSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/fd2069365c979aa1b236d3e5d55dfa85889f343c30331e90415e22d03687b349\" href=\"/us/Creeping_Chill\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/CreepingChillSupport.webp\" alt=\"CreepingChillSupport\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/fd2069365c979aa1b236d3e5d55dfa85889f343c30331e90415e22d03687b349\" href=\"/us/Creeping_Chill\">Creeping Chill</a>"
+      },
+      "filename": "poe2db_dac51fb02b6b4e526d36.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/CreepingChillSupport.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/CreepingChillSupport.webp",
+      "name": "Creeping Chill",
+      "sha256": "6874c8165ec15fee9ed1544c5847eb5d6098cf2ed74094d4e139ff983220c8e9",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 2240,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Crushing_Fear",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemCrushingFear",
+        "grantedEffectId": "CrushingFearPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemCrushingFear",
+        "variantId": "CrushingFear"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FCrushingFear\" href=\"/us/Crushing_Fear\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ChokingMistsSkillIcon.webp\" alt=\"ChokingMistsSkillIcon\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FCrushingFear\" href=\"/us/Crushing_Fear\">Crushing Fear</a>"
+      },
+      "filename": "poe2db_593e7c6c2c77e08c2daa.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ChokingMistsSkillIcon.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ChokingMistsSkillIcon.webp",
+      "name": "Crushing Fear",
+      "sha256": "f15e8d8a6548165f464dffdab2da25376214c3e427e2bcac931d49bf7861264b",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2198,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Deadly_Resolve",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemDeadlyResolve",
+        "grantedEffectId": "SupportDeadlyResolvePlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemDangerousResolveSupport",
+        "variantId": "DangerousResolveSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_red\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/92a0af430e90ded56f57ebefb8d664779904a70794d49cad7816de2db4799061\" href=\"/us/Deadly_Resolve\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/DangerousResolveSupport.webp\" alt=\"DangerousResolveSupport\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_red\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/92a0af430e90ded56f57ebefb8d664779904a70794d49cad7816de2db4799061\" href=\"/us/Deadly_Resolve\">Deadly Resolve</a>"
+      },
+      "filename": "poe2db_bc1842153d5388f3bb4a.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/DangerousResolveSupport.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/DangerousResolveSupport.webp",
+      "name": "Deadly Resolve",
+      "sha256": "888672525205b88bb56cf3fb021ddd0d1f9743f99b8c5e18c56afdc3b941ccb7",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 2662,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Detonate_Living",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemDetonateLiving",
+        "grantedEffectId": "DetonateLivingPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemDetonateLiving",
+        "variantId": "DetonateLiving"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FDetonateLiving\" href=\"/us/Detonate_Living\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionDetonateLiving.webp\" alt=\"ExpeditionDetonateLiving\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FDetonateLiving\" href=\"/us/Detonate_Living\">Detonate Living</a>"
+      },
+      "filename": "poe2db_7bca416195a368e6c5b1.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionDetonateLiving.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionDetonateLiving.webp",
+      "name": "Detonate Living",
+      "sha256": "d047a03ec504ba3e765363e0666830a112d4d5c201b543ce7593dd45ec1dd667",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2076,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Echoing_Cry",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemEchoingCry",
+        "grantedEffectId": "SupportEchoingCryPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemEchoingCrySupport",
+        "variantId": "EchoingCrySupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_red\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/310b17f6b27ceeaf1f834589be267f3b51ef1e83e340db289ed9801c0a805cc9\" href=\"/us/Echoing_Cry\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/EchoingCrySupport.webp\" alt=\"EchoingCrySupport\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_red\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/310b17f6b27ceeaf1f834589be267f3b51ef1e83e340db289ed9801c0a805cc9\" href=\"/us/Echoing_Cry\">Echoing Cry</a>"
+      },
+      "filename": "poe2db_64d16f9f4d34d1398e0b.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/EchoingCrySupport.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/EchoingCrySupport.webp",
+      "name": "Echoing Cry",
+      "sha256": "10c166043a4bcc7e63a1fe1d7c6649bb45587ee055d1d5ea668bb38d6ad87431",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1660,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Empowered_Sparks_I",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemEmpoweredSparks",
+        "grantedEffectId": "SupportEmpoweredSparksPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemEmpoweredSparksSupport",
+        "variantId": "EmpoweredSparksSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/1e58fa292110fd472dc6ddcfba800d92c94676e758d007c61334f9e1485ae4aa\" href=\"/us/Empowered_Sparks_I\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/EmpoweredSparks.webp\" alt=\"EmpoweredSparks\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/1e58fa292110fd472dc6ddcfba800d92c94676e758d007c61334f9e1485ae4aa\" href=\"/us/Empowered_Sparks_I\">Empowered Sparks I</a>"
+      },
+      "filename": "poe2db_23cd3f74ed48260f250c.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/EmpoweredSparks.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/EmpoweredSparks.webp",
+      "name": "Empowered Sparks I",
+      "sha256": "b5eed1054b6fb57372133b47b5f06abaf59f3017a31b128d0885a46c1d73b336",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 4188,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Eshs_Prowess",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemEshsProwess",
+        "grantedEffectId": "SupportEshsProwess",
+        "metadataId": "Metadata/Items/Gems/SkillGemEshsProwessSupport",
+        "variantId": "EshsProwessSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/65436d04b703b52a86b22d97dfa1c3e4699d58140e9cce7b92082e364534db23\" href=\"/us/Eshs_Prowess\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/EshsProwess.webp\" alt=\"EshsProwess\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/65436d04b703b52a86b22d97dfa1c3e4699d58140e9cce7b92082e364534db23\" href=\"/us/Eshs_Prowess\">Esh's Prowess</a>"
+      },
+      "filename": "poe2db_080e457e0aaa8285e1c2.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/EshsProwess.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/EshsProwess.webp",
+      "name": "Esh's Prowess",
+      "sha256": "9cf27a08a73e297e2d6bbf58d296276e5056fd41ae3c27f0fc0fb4c6a9c5eea0",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1932,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Eternal_March",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemEternalMarch",
+        "grantedEffectId": "EternalMarchPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemEternalMarch",
+        "variantId": "EternalMarch"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/fe0710b3d4df09448ab881891527c43b46b50244e5c65a240db7a1d346407ff9\" href=\"/us/Eternal_March\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionWardforgedMinions.webp\" alt=\"ExpeditionWardforgedMinions\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/fe0710b3d4df09448ab881891527c43b46b50244e5c65a240db7a1d346407ff9\" href=\"/us/Eternal_March\">Eternal March</a>"
+      },
+      "filename": "poe2db_95a9ebda529db2cc8a3e.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionWardforgedMinions.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionWardforgedMinions.webp",
+      "name": "Eternal March",
+      "sha256": "3a61cb21a756209c2fe2dadc062f6e8c7a93888a505dc0b2007aecca11b8518d",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2646,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Eternal_Mark",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemEternalMark",
+        "grantedEffectId": "SupportEternalMarkPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemEternalMarkSupport",
+        "variantId": "EternalMarkSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/df4aedd672e746fb417f3a1e2dcbaa4f7e580ceb54530301758a1340d23052fc\" href=\"/us/Eternal_Mark\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/Undeterred.webp\" alt=\"Undeterred\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/df4aedd672e746fb417f3a1e2dcbaa4f7e580ceb54530301758a1340d23052fc\" href=\"/us/Eternal_Mark\">Eternal Mark</a>"
+      },
+      "filename": "poe2db_08942f0fe5dd95e72ab9.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/Undeterred.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/Undeterred.webp",
+      "name": "Eternal Mark",
+      "sha256": "de03b9f8ebaaff04312fd0009c86e9a09a809821a8a409ad7bea664fd925bf4e",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1836,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Expand",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemExpand",
+        "grantedEffectId": "SupportExpandPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemExpandSupport",
+        "variantId": "ExpandSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/de79d87ca6645b9b5692c5b4f359e3421c8879ede4be8a8024948554bebfc440\" href=\"/us/Expand\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpandSupport.webp\" alt=\"ExpandSupport\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/de79d87ca6645b9b5692c5b4f359e3421c8879ede4be8a8024948554bebfc440\" href=\"/us/Expand\">Expand</a>"
+      },
+      "filename": "poe2db_bc0e0bf382f1b1a3366b.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpandSupport.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpandSupport.webp",
+      "name": "Expand",
+      "sha256": "beaa855135b9e7e653b9dc8ea6f7f479f67437d4de9c2bb413ed8f0ba138dc1f",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 2110,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Explosive_Transmutation",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemExplosiveTransmutation",
+        "grantedEffectId": "ExplosiveTransmutationPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemExplosiveTransmutation",
+        "variantId": "ExplosiveTransmutation"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/6c6457a0e253808bbf2702ce81a75cb49b1402467626e84e54aa93566c32d219\" href=\"/us/Explosive_Transmutation\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionExplosiveTransmutation.webp\" alt=\"ExpeditionExplosiveTransmutation\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/6c6457a0e253808bbf2702ce81a75cb49b1402467626e84e54aa93566c32d219\" href=\"/us/Explosive_Transmutation\">Explosive Transmutation</a>"
+      },
+      "filename": "poe2db_dd1469d04eb4574a9d5e.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionExplosiveTransmutation.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionExplosiveTransmutation.webp",
+      "name": "Explosive Transmutation",
+      "sha256": "99a545da5f0d44375b70ebcbc65334f387ff69bbf9c9a39aa6722b08e6aa5d16",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1862,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Exposing_Cry",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemExposingCry",
+        "grantedEffectId": "SupportExposingCryPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemExposingCrySupport",
+        "variantId": "ExposingCrySupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_red\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/cfa2956702c5b2dc14c3ed74eb88a19294b2dbef4a8183a1f19413a5f8e51ff1\" href=\"/us/Exposing_Cry\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpositionSupport.webp\" alt=\"ExpositionSupport\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_red\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/cfa2956702c5b2dc14c3ed74eb88a19294b2dbef4a8183a1f19413a5f8e51ff1\" href=\"/us/Exposing_Cry\">Exposing Cry</a>"
+      },
+      "filename": "poe2db_14138a5c0c252ec37b53.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpositionSupport.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpositionSupport.webp",
+      "name": "Exposing Cry",
+      "sha256": "da60b8ab1b20b4f4767ce1b65b7d0be5c4fe3d473ab3b1ad8ee89d99ebbfc3af",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 2028,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Fist_Of_Kalguur",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemFistOfKalguur",
+        "grantedEffectId": "SupportFistOfKalguurPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemFistOfKalguurSupport",
+        "variantId": "FistOfKalguurSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/702f9dbdc284e81c5d57bf036507d6858cd50163fc7ea963df8f9569002d40f1\" href=\"/us/Fist_Of_Kalguur\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpeditionFistofKalguur.webp\" alt=\"ExpeditionFistofKalguur\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/702f9dbdc284e81c5d57bf036507d6858cd50163fc7ea963df8f9569002d40f1\" href=\"/us/Fist_Of_Kalguur\">Fist Of Kalguur</a>"
+      },
+      "filename": "poe2db_243a4550ddf05eecc0aa.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpeditionFistofKalguur.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpeditionFistofKalguur.webp",
+      "name": "Fist Of Kalguur",
+      "sha256": "a3a930bdc02404854509c53039c8b6ca5896464c40a9dd955bd7b3cd127ce8cb",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1898,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Fragments_Of_The_Past",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemFragmentsOfThePast",
+        "grantedEffectId": "FragmentsOfThePastPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemFragmentsOfThePast",
+        "variantId": "FragmentsOfThePast"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FFragmentsOfThePast\" href=\"/us/Fragments_Of_The_Past\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionFragmentsofthePast.webp\" alt=\"ExpeditionFragmentsofthePast\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FFragmentsOfThePast\" href=\"/us/Fragments_Of_The_Past\">Fragments Of The Past</a>"
+      },
+      "filename": "poe2db_79816035a5f61cadab8f.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionFragmentsofthePast.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionFragmentsofthePast.webp",
+      "name": "Fragments Of The Past",
+      "sha256": "aae33d54f8d5a6bc1950ed1ed3de5a57a3dbecd068fe365ee25f66dd1d4fd602",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1738,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Frostflame_Nova",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemFrostflameNova",
+        "grantedEffectId": "FrostflameNovaPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemFrostflameNova",
+        "variantId": "FrostflameNova"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FFrostflameNova\" href=\"/us/Frostflame_Nova\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionFrostfireNova.webp\" alt=\"ExpeditionFrostfireNova\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FFrostflameNova\" href=\"/us/Frostflame_Nova\">Frostflame Nova</a>"
+      },
+      "filename": "poe2db_e85799688da549b55716.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionFrostfireNova.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionFrostfireNova.webp",
+      "name": "Frostflame Nova",
+      "sha256": "2e285d7044f627f17154c44745d7d13a489367929e72f95ded19a488eda29e11",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1790,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Future-Past",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemFuturePast",
+        "grantedEffectId": "FuturePastPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemFuturePast",
+        "variantId": "FuturePast"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FFuturePast\" href=\"/us/Future-Past\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HinekorasSightUnique.webp\" alt=\"HinekorasSightUnique\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FFuturePast\" href=\"/us/Future-Past\">Future-Past</a>"
+      },
+      "filename": "poe2db_d589fb54bf80ed2cb361.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HinekorasSightUnique.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HinekorasSightUnique.webp",
+      "name": "Future-Past",
+      "sha256": "7e29476c3d23e8076b576cc9d7c1310ffd7206bd8d1bd1f33e37132ce546c842",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2040,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Gemini_Surge",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SkillGemGeminiSurge",
+        "grantedEffectId": "GeminiSurgePlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemGeminiSurge",
+        "variantId": "GeminiSurge"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FGeminiSurge\" href=\"/us/Gemini_Surge\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AmazonElementalInfusionSkillIcon.webp\" alt=\"AmazonElementalInfusionSkillIcon\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FGeminiSurge\" href=\"/us/Gemini_Surge\">Gemini Surge</a>"
+      },
+      "filename": "poe2db_4c73cfbd3ebf0f89d98e.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AmazonElementalInfusionSkillIcon.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AmazonElementalInfusionSkillIcon.webp",
+      "name": "Gemini Surge",
+      "sha256": "469c42cb6cec95583a5ce9bc664928982490a7992cddef5a8f8346bd8fb008e6",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1712,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Gorge",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemGorge",
+        "grantedEffectId": "SupportGorgePlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemGorgeSupport",
+        "variantId": "GorgeSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/f5233dbf53d566b76ba0d399597e0855dd57516b585ae94dc6efd24e1517ed7f\" href=\"/us/Gorge\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/Mortuary.webp\" alt=\"Mortuary\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/f5233dbf53d566b76ba0d399597e0855dd57516b585ae94dc6efd24e1517ed7f\" href=\"/us/Gorge\">Gorge</a>"
+      },
+      "filename": "poe2db_91afbf3b9ace5c080fca.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/Mortuary.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/Mortuary.webp",
+      "name": "Gorge",
+      "sha256": "0a59f1a07c1da2d6193c933bcbe03ee36f415c8c3bec9bf8b81829ea3ae925cd",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1936,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Grim_Pillars",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemGrimPillars",
+        "grantedEffectId": "GrimPillarsPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemGrimPillars",
+        "variantId": "GrimPillars"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FGrimPillars\" href=\"/us/Grim_Pillars\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionGrimPillars.webp\" alt=\"ExpeditionGrimPillars\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FGrimPillars\" href=\"/us/Grim_Pillars\">Grim Pillars</a>"
+      },
+      "filename": "poe2db_dacdb4093691e9625ca2.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionGrimPillars.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionGrimPillars.webp",
+      "name": "Grim Pillars",
+      "sha256": "3f20e7c20e6bf9876855c385e8bc43b137d334c678b76bcadbc43721b9449ed3",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1578,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Harbinger_of_Madness",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemHarbingerOfMadness",
+        "grantedEffectId": "HarbingerOfMadnessPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemHarbingerOfMadness",
+        "variantId": "HarbingerOfMadness"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FHarbingerOfMadness\" href=\"/us/Harbinger_of_Madness\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Murkmaw.webp\" alt=\"Murkmaw\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FHarbingerOfMadness\" href=\"/us/Harbinger_of_Madness\">Harbinger of Madness</a>"
+      },
+      "filename": "poe2db_103304a6d92e63f7a145.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Murkmaw.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Murkmaw.webp",
+      "name": "Harbinger of Madness",
+      "sha256": "295644cc401d1a79d6d1cf827d9118361b9a55b3cf5414006b034116c9a475e7",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1970,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Healing_Runes",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemHealingRunes",
+        "grantedEffectId": "SupportHealingRunesPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemHealingRunesSupport",
+        "variantId": "HealingRunesSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/1092cf088dfbc9f1974aa767c4a4e3530629bedfa525630bd0a66f67c9f953ec\" href=\"/us/Healing_Runes\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpeditionHealingRunes.webp\" alt=\"ExpeditionHealingRunes\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/1092cf088dfbc9f1974aa767c4a4e3530629bedfa525630bd0a66f67c9f953ec\" href=\"/us/Healing_Runes\">Healing Runes</a>"
+      },
+      "filename": "poe2db_b9e4388f267f9fe4edbd.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpeditionHealingRunes.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpeditionHealingRunes.webp",
+      "name": "Healing Runes",
+      "sha256": "f92f5d3060aea47ea6ce8fca37059d0f1b365950207923ff2e39b118d54893f2",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 4022,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Her_Declaration",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemHerDeclaration",
+        "grantedEffectId": "SupportHerDeclarationPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemHerDeclarationSupport",
+        "variantId": "HerDeclarationSupport"
+      },
+      "evidence": {
+        "detailIdentity": {
+          "gameId": "Metadata/Items/Gem/SupportGemHerDeclaration",
+          "page": "https://poe2db.tw/us/Her_Declaration"
+        },
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/f19069b1c60cbacc40494cf15f8254519ce76c0d7d8e3a5c7ea23ea2313d9961\" href=\"/us/Her_Declaration\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/MothersDeclaration.webp\" alt=\"MothersDeclaration\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/f19069b1c60cbacc40494cf15f8254519ce76c0d7d8e3a5c7ea23ea2313d9961\" href=\"/us/Her_Declaration\">Her Declaration</a>"
+      },
+      "filename": "poe2db_31f036c9f1006fea3af4.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/MothersDeclaration.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/MothersDeclaration.webp",
+      "name": "Her Declaration",
+      "sha256": "9995eb8dfaf880b99a9abb2861987d7a27611c15fddb4513c6a29f9025a47f9a",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1896,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Herald_of_the_Royal_Queen",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemUniqueAtziriHerald",
+        "grantedEffectId": "UniqueAtziriHeraldPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemUniqueAtziriHerald",
+        "variantId": "UniqueAtziriHerald"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FUniqueAtziriHerald\" href=\"/us/Herald_of_the_Royal_Queen\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AtziriHeraldOfBlood.webp\" alt=\"AtziriHeraldOfBlood\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FUniqueAtziriHerald\" href=\"/us/Herald_of_the_Royal_Queen\">Herald of the Royal Queen</a>"
+      },
+      "filename": "poe2db_a2fdac0a872e93882361.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AtziriHeraldOfBlood.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AtziriHeraldOfBlood.webp",
+      "name": "Herald of the Royal Queen",
+      "sha256": "027258548729e443d093a5fdadb5bfba0948849a4d4c6470a7ef522a9d433752",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1948,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Hollow_Focus",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SkillGemAscendancyHollowFocus",
+        "grantedEffectId": "HollowFocusPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemHollowFocus",
+        "variantId": "HollowFocus"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FHollowFocus\" href=\"/us/Hollow_Focus\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MartialArtistSpectralBellSkill.webp\" alt=\"MartialArtistSpectralBellSkill\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FHollowFocus\" href=\"/us/Hollow_Focus\">Hollow Focus</a>"
+      },
+      "filename": "poe2db_9f79b028e87abbd6a817.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MartialArtistSpectralBellSkill.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MartialArtistSpectralBellSkill.webp",
+      "name": "Hollow Focus",
+      "sha256": "9a51d2387746b86a60935c698529cc2cea7027b4fe636c41b341935a09f512b2",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1940,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Hollow_Form",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SkillGemAscendancyHollowForm",
+        "grantedEffectId": "MetaHollowFormPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemHollowForm",
+        "variantId": "HollowForm"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FHollowForm\" href=\"/us/Hollow_Form\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MartialArtistMantraofIllusionsSkill.webp\" alt=\"MartialArtistMantraofIllusionsSkill\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FHollowForm\" href=\"/us/Hollow_Form\">Hollow Form</a>"
+      },
+      "filename": "poe2db_1e56746f8cae6e947f46.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MartialArtistMantraofIllusionsSkill.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MartialArtistMantraofIllusionsSkill.webp",
+      "name": "Hollow Form",
+      "sha256": "7c36f2db87b2737a85e207c7d92cee227b5605f298b00424687553fce3bdf028",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1876,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Hollow_Resonance",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SkillGemAscendancyHollowResonance",
+        "grantedEffectId": "HollowResonancePlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemHollowResonance",
+        "variantId": "HollowResonance"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FHollowResonance\" href=\"/us/Hollow_Resonance\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MartialArtistCarrySpectralBellSkill.webp\" alt=\"MartialArtistCarrySpectralBellSkill\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FHollowResonance\" href=\"/us/Hollow_Resonance\">Hollow Resonance</a>"
+      },
+      "filename": "poe2db_a3f5c0df9ec80c3b3d3f.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MartialArtistCarrySpectralBellSkill.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MartialArtistCarrySpectralBellSkill.webp",
+      "name": "Hollow Resonance",
+      "sha256": "314d49a0874646f3ad3f03bb5183c639ce5692815210a198fb851cb21e69757f",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2398,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Hollow_Shell",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemHollowShell",
+        "grantedEffectId": "HollowShellPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemHollowShell",
+        "variantId": "HollowShell"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FHollowShell\" href=\"/us/Hollow_Shell\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionHollowShell.webp\" alt=\"ExpeditionHollowShell\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FHollowShell\" href=\"/us/Hollow_Shell\">Hollow Shell</a>"
+      },
+      "filename": "poe2db_eb8f6c499eda6e9916a0.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionHollowShell.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionHollowShell.webp",
+      "name": "Hollow Shell",
+      "sha256": "4c0bc2d87bbbc15e8a637069bc181c48faaa39da279026c17460ee6e6e5c0bb2",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2118,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Icestorm",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SkillGemIcestorm",
+        "grantedEffectId": "IcestormPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemIcestorm",
+        "variantId": "Icestorm"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_blue\" data-hover=\"?s=Data%5CGemEffects%2FIcestorm\" href=\"/us/Icestorm\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/IceStormSkillStaff.webp\" alt=\"IceStormSkillStaff\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_blue\" data-hover=\"?s=Data%5CGemEffects%2FIcestorm\" href=\"/us/Icestorm\">Icestorm</a>"
+      },
+      "filename": "poe2db_6b1b3aca13716aba7a88.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/IceStormSkillStaff.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/IceStormSkillStaff.webp",
+      "name": "Icestorm",
+      "sha256": "fb5e4f8739d1050f85a8623791acddc2dc08c242fc492b17ed55c4b2089021cc",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2318,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Leylines",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemLeylines",
+        "grantedEffectId": "LeylinesPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemLeylines",
+        "variantId": "Leylines"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FLeylines\" href=\"/us/Leylines\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionLeylines.webp\" alt=\"ExpeditionLeylines\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FLeylines\" href=\"/us/Leylines\">Leylines</a>"
+      },
+      "filename": "poe2db_2d6642fb5591cbb1df8b.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionLeylines.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionLeylines.webp",
+      "name": "Leylines",
+      "sha256": "79a9d428bdf610cc5f0af251065d1f77aff806161f4bf63e53ac48384590ffce",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1800,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Mark_of_Siphoning",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemMarkOfSiphoning",
+        "grantedEffectId": "SupportMarkOfSiphoningPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemMarkOfSiphoningSupport",
+        "variantId": "MarkOfSiphoningSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/4896ad86717e83fd3b82bb736ed222984d5e17272ad257905509331b2e973e4e\" href=\"/us/Mark_of_Siphoning\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/MarkedForDrain.webp\" alt=\"MarkedForDrain\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/4896ad86717e83fd3b82bb736ed222984d5e17272ad257905509331b2e973e4e\" href=\"/us/Mark_of_Siphoning\">Mark of Siphoning</a>"
+      },
+      "filename": "poe2db_55a696123327f1fcf518.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/MarkedForDrain.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/MarkedForDrain.webp",
+      "name": "Mark of Siphoning",
+      "sha256": "26b2615785c844169c7476c8bdd8ef6970aae74f735a6350a2d35d805f7b9363",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1800,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Mark_of_Siphoning_II",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemMarkOfSiphoningTwo",
+        "grantedEffectId": "SupportMarkOfSiphoningPlayerTwo",
+        "metadataId": "Metadata/Items/Gems/SkillGemMarkOfSiphoningSupportTwo",
+        "variantId": "MarkOfSiphoningSupportTwo"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/237b82624fc36389bc071110c0fe2a858727f603ae2b0828ed7b8ef6f85f33dd\" href=\"/us/Mark_of_Siphoning_II\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/MarkedForDrain.webp\" alt=\"MarkedForDrain\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/237b82624fc36389bc071110c0fe2a858727f603ae2b0828ed7b8ef6f85f33dd\" href=\"/us/Mark_of_Siphoning_II\">Mark of Siphoning II</a>"
+      },
+      "filename": "poe2db_55a696123327f1fcf518.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/MarkedForDrain.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/MarkedForDrain.webp",
+      "name": "Mark of Siphoning II",
+      "sha256": "26b2615785c844169c7476c8bdd8ef6970aae74f735a6350a2d35d805f7b9363",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 2192,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Maul",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemBearMaul",
+        "grantedEffectId": "BearMaulPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemBearMaul",
+        "variantId": "BearMaul"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/c6bf662dae8c908db0f188d88595df5b7c4ba0bd82c3a20410a277fd589ca3f1\" href=\"/us/Maul\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidBearMaul.webp\" alt=\"DruidBearMaul\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/c6bf662dae8c908db0f188d88595df5b7c4ba0bd82c3a20410a277fd589ca3f1\" href=\"/us/Maul\">Maul</a>"
+      },
+      "filename": "poe2db_3ef6ba41811be10fa6b9.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidBearMaul.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidBearMaul.webp",
+      "name": "Maul",
+      "sha256": "3c26118441ae9eff73ce78b663645b34c019cfc17748a8fbf3dc404a0feb31a4",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 4320,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Medveds_Felling",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemMedvedsFelling",
+        "grantedEffectId": "SupportMedvedsFelling",
+        "metadataId": "Metadata/Items/Gems/SkillGemMedvedsFellingSupport",
+        "variantId": "MedvedsFellingSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/c95207fdf8664b0f60fcde0abc3f02da50204a5f1ae4a555c218592a6db3fb65\" href=\"/us/Medveds_Felling\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/MedvedsFelling.webp\" alt=\"MedvedsFelling\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/c95207fdf8664b0f60fcde0abc3f02da50204a5f1ae4a555c218592a6db3fb65\" href=\"/us/Medveds_Felling\">Medved's Felling</a>"
+      },
+      "filename": "poe2db_d0df2ab35720d9e59f5c.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/MedvedsFelling.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/MedvedsFelling.webp",
+      "name": "Medved's Felling",
+      "sha256": "a4c5e3bad1f6e96940876b419cfb29b11ba86d8bd8405f4d4322f41a99a2aab8",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 2252,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Midnight_Zenith",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemMidnightStar",
+        "grantedEffectId": "MidnightStarPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemMidnightStar",
+        "variantId": "MidnightStar"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FMidnightStar\" href=\"/us/Midnight_Zenith\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/NattblomSkillIcon.webp\" alt=\"NattblomSkillIcon\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FMidnightStar\" href=\"/us/Midnight_Zenith\">Midnight Zenith</a>"
+      },
+      "filename": "poe2db_125df1594583addd2074.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/NattblomSkillIcon.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/NattblomSkillIcon.webp",
+      "name": "Midnight Zenith",
+      "sha256": "39dd1d808a6f1b2c19bc1423634d85f23752498e4d9be963898bbeb913daee01",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2058,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Minion_Splash_I",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemMinionMeleeSplash",
+        "grantedEffectId": "SupportMinionMeleeSplashPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemMinionMeleeSplashSupport",
+        "variantId": "MinionMeleeSplashSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_red\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/50b52c9406b943113b5b985502051c31feca283198f068c94c800c3125a7fc05\" href=\"/us/Minion_Splash_I\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/MinionMeleeSplashSupport.webp\" alt=\"MinionMeleeSplashSupport\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_red\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/50b52c9406b943113b5b985502051c31feca283198f068c94c800c3125a7fc05\" href=\"/us/Minion_Splash_I\">Minion Splash I</a>"
+      },
+      "filename": "poe2db_3674aa26603b0da2961a.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/MinionMeleeSplashSupport.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/MinionMeleeSplashSupport.webp",
+      "name": "Minion Splash I",
+      "sha256": "c433855387e19084903597dc781e1055a32a2315ebe6cf9d83184cfd2cc60543",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 2058,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Minion_Splash_II",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemMinionMeleeSplashTwo",
+        "grantedEffectId": "SupportMinionMeleeSplashPlayerTwo",
+        "metadataId": "Metadata/Items/Gems/SkillGemMinionMeleeSplashSupportTwo",
+        "variantId": "MinionMeleeSplashSupportTwo"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_red\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/2d369b401f574cad8bb9ffb9f8397e41064b9d258632e95f6e09463280658b3f\" href=\"/us/Minion_Splash_II\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/MinionMeleeSplashSupport.webp\" alt=\"MinionMeleeSplashSupport\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_red\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/2d369b401f574cad8bb9ffb9f8397e41064b9d258632e95f6e09463280658b3f\" href=\"/us/Minion_Splash_II\">Minion Splash II</a>"
+      },
+      "filename": "poe2db_3674aa26603b0da2961a.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/MinionMeleeSplashSupport.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/MinionMeleeSplashSupport.webp",
+      "name": "Minion Splash II",
+      "sha256": "c433855387e19084903597dc781e1055a32a2315ebe6cf9d83184cfd2cc60543",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1748,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Mist_Raven",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemMistRaven",
+        "grantedEffectId": "SummonMistRavenPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemMistRaven",
+        "variantId": "MistRaven"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FMistRaven\" href=\"/us/Mist_Raven\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MistRavenSummon.webp\" alt=\"MistRavenSummon\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FMistRaven\" href=\"/us/Mist_Raven\">Mist Raven</a>"
+      },
+      "filename": "poe2db_84b57e083538f32a1eb6.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MistRavenSummon.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/MistRavenSummon.webp",
+      "name": "Mist Raven",
+      "sha256": "fa4e1723a3bdd7ea09b998e091708afe2412be4e185121378ec762d51ddd7ea1",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2238,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Molten_Crash",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemMoltenCrash",
+        "grantedEffectId": "MoltenCrashPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemMoltenCrash",
+        "variantId": "MoltenCrash"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FMoltenCrash\" href=\"/us/Molten_Crash\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/VesselofWrath.webp\" alt=\"VesselofWrath\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FMoltenCrash\" href=\"/us/Molten_Crash\">Molten Crash</a>"
+      },
+      "filename": "poe2db_f86a90f63aa5b1207f4f.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/VesselofWrath.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/VesselofWrath.webp",
+      "name": "Molten Crash",
+      "sha256": "58d2597369869194ac5ad95b6d418a37a6d9f23f43368cb3b9531f9b947702ff",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1764,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Molten_Shower",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemMoltenShower",
+        "grantedEffectId": "TriggeredMoltenShowerPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemMoltenShower",
+        "variantId": "MoltenShower"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FMoltenShower\" href=\"/us/Molten_Shower\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/VolcanicEruptionSkillIcon.webp\" alt=\"VolcanicEruptionSkillIcon\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FMoltenShower\" href=\"/us/Molten_Shower\">Molten Shower</a>"
+      },
+      "filename": "poe2db_56f49e6294b1f8d6c66c.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/VolcanicEruptionSkillIcon.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/VolcanicEruptionSkillIcon.webp",
+      "name": "Molten Shower",
+      "sha256": "31e578697b017a9d8b231ded8420a7bf7429213f15252fe591296caad9646e6a",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 4872,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Olroths_Conviction",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportOlrothsConviction",
+        "grantedEffectId": "SupportOlrothsConvictionPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemOlrothsConvictionSupport",
+        "variantId": "OlrothsConvictionSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/b189d5417c1c5fee8341883c3fa0250b4308e3b827c0319f0939d8b422903729\" href=\"/us/Olroths_Conviction\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/OlrothsConviction.webp\" alt=\"OlrothsConviction\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/b189d5417c1c5fee8341883c3fa0250b4308e3b827c0319f0939d8b422903729\" href=\"/us/Olroths_Conviction\">Olroth's Conviction</a>"
+      },
+      "filename": "poe2db_6b82619aa07c2a5cd592.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/OlrothsConviction.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/OlrothsConviction.webp",
+      "name": "Olroth's Conviction",
+      "sha256": "c0c86d12939bea1df5e49b2442ff9bebbd04076ff4ca05370cf2df2af1722c71",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 5238,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Olroths_Hubris",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemOlrothsHubris",
+        "grantedEffectId": "SupportOlrothsHubrisPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemOlrothsHubrisSupport",
+        "variantId": "OlrothsHubrisSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/ae8b4dde4c7000bce340a596e1053d08a921990f668ba5a26d733f3ad853c1b9\" href=\"/us/Olroths_Hubris\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/OlrothsHubris.webp\" alt=\"OlrothsHubris\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/ae8b4dde4c7000bce340a596e1053d08a921990f668ba5a26d733f3ad853c1b9\" href=\"/us/Olroths_Hubris\">Olroth's Hubris</a>"
+      },
+      "filename": "poe2db_c5350c2180265ea31bb4.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/OlrothsHubris.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/OlrothsHubris.webp",
+      "name": "Olroth's Hubris",
+      "sha256": "4145bafa860de4d60e9a8f84cf064e90fc9f41a01d667d2d45f813d778519315",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1746,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Opening_Move",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemOpeningMove",
+        "grantedEffectId": "SupportOpeningMovePlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemOpeningMoveSupport",
+        "variantId": "OpeningMoveSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_red\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/1369bbe0d4d4fa69769223d4d62d69f5ddbe3f94fdf90b1f7095ae83c9f87074\" href=\"/us/Opening_Move\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/OpeningMoveSupport.webp\" alt=\"OpeningMoveSupport\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_red\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/1369bbe0d4d4fa69769223d4d62d69f5ddbe3f94fdf90b1f7095ae83c9f87074\" href=\"/us/Opening_Move\">Opening Move</a>"
+      },
+      "filename": "poe2db_b198cb758d0496665fe4.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/OpeningMoveSupport.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/OpeningMoveSupport.webp",
+      "name": "Opening Move",
+      "sha256": "51c6908df8e2790607cc9f0325c5b0212726cc9fdf4a5e643182fb0792f76d72",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1420,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Phantasmal_Arrow",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SkillGemPhantasmalArrow",
+        "grantedEffectId": "PhantasmalArrowPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemPhantasmalArrowPlayer",
+        "variantId": "PhantasmalArrowPlayer"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FPhantasmalArrowPlayer\" href=\"/us/Phantasmal_Arrow\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/GhostfuseArrow.webp\" alt=\"GhostfuseArrow\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FPhantasmalArrowPlayer\" href=\"/us/Phantasmal_Arrow\">Phantasmal Arrow</a>"
+      },
+      "filename": "poe2db_03b64040d5d277edcda2.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/GhostfuseArrow.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/GhostfuseArrow.webp",
+      "name": "Phantasmal Arrow",
+      "sha256": "6d50c15f5e51f5886fdeb37b526595cb599bb9a06d69e784337a73424d787ecb",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1782,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Pinnacle_of_Power",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SkillGemPinnacleOfPower",
+        "grantedEffectId": "PinnacleOfPowerPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemPinnacleOfPower",
+        "variantId": "PinnacleOfPower"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FPinnacleOfPower\" href=\"/us/Pinnacle_of_Power\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ElementalPowerSkillWand.webp\" alt=\"ElementalPowerSkillWand\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FPinnacleOfPower\" href=\"/us/Pinnacle_of_Power\">Pinnacle of Power</a>"
+      },
+      "filename": "poe2db_7fbf994294088f2533e2.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ElementalPowerSkillWand.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ElementalPowerSkillWand.webp",
+      "name": "Pinnacle of Power",
+      "sha256": "aff4ff12fee841e70762e6f6c8d433df9976b3030b5934caf60e271b1d5e41b3",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1994,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Poison_Spores",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemPoisonSpores",
+        "grantedEffectId": "SupportPoisonSpores",
+        "metadataId": "Metadata/Items/Gems/SkillGemPoisonSporesSupport",
+        "variantId": "PoisonSporesSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_green\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/546f658da9d83bd870fc539406771d673444ecd0dc279505294ce0331923f354\" href=\"/us/Poison_Spores\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/PoisonSporesSupport.webp\" alt=\"PoisonSporesSupport\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_green\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/546f658da9d83bd870fc539406771d673444ecd0dc279505294ce0331923f354\" href=\"/us/Poison_Spores\">Poison Spores</a>"
+      },
+      "filename": "poe2db_50de683e5c3d051de0bd.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/PoisonSporesSupport.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/PoisonSporesSupport.webp",
+      "name": "Poison Spores",
+      "sha256": "25dc5ce99a81f047496b5bdd7a067d01b2e3dedb7baabcecfcff850f362396e8",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1922,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Powered_by_Verisium",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemPoweredByVerisium",
+        "grantedEffectId": "PoweredByVerisiumPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemPoweredByVerisium",
+        "variantId": "PoweredByVerisium"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FPoweredByVerisium\" href=\"/us/Powered_by_Verisium\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionVerisiumInfusion.webp\" alt=\"ExpeditionVerisiumInfusion\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FPoweredByVerisium\" href=\"/us/Powered_by_Verisium\">Powered by Verisium</a>"
+      },
+      "filename": "poe2db_77632db790bfe9198db3.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionVerisiumInfusion.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionVerisiumInfusion.webp",
+      "name": "Powered by Verisium",
+      "sha256": "76de1a3ff7d89d3974b494e4f8c6d705621a03a08926d4f15c7f9d0984cf7bd8",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1750,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Practical_Magic_I",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemPracticalMagic",
+        "grantedEffectId": "SupportPracticalMagicPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemPracticalMagicSupport",
+        "variantId": "PracticalMagicSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/fcf63c65da06e95085de73cdfd30ba746c666337d7ec2fd9d605304fb1cf44e5\" href=\"/us/Practical_Magic_I\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/StunningMagic.webp\" alt=\"StunningMagic\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/fcf63c65da06e95085de73cdfd30ba746c666337d7ec2fd9d605304fb1cf44e5\" href=\"/us/Practical_Magic_I\">Practical Magic I</a>"
+      },
+      "filename": "poe2db_409f30a8a4e625bb91e8.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/StunningMagic.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/StunningMagic.webp",
+      "name": "Practical Magic I",
+      "sha256": "527aab15c2e17ecdb5b372b81003f9f899a76eb052e68135bf0efdc1d2bd8c74",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1750,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Practical_Magic_II",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemPracticalMagicTwo",
+        "grantedEffectId": "SupportPracticalMagicPlayerTwo",
+        "metadataId": "Metadata/Items/Gems/SkillGemPracticalMagicSupportTwo",
+        "variantId": "PracticalMagicSupportTwo"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/b88c67da537f159f3738886b7a12bdf4a36169a0615adab94ee69fcf2e5c30e3\" href=\"/us/Practical_Magic_II\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/StunningMagic.webp\" alt=\"StunningMagic\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/b88c67da537f159f3738886b7a12bdf4a36169a0615adab94ee69fcf2e5c30e3\" href=\"/us/Practical_Magic_II\">Practical Magic II</a>"
+      },
+      "filename": "poe2db_409f30a8a4e625bb91e8.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/StunningMagic.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/StunningMagic.webp",
+      "name": "Practical Magic II",
+      "sha256": "527aab15c2e17ecdb5b372b81003f9f899a76eb052e68135bf0efdc1d2bd8c74",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1792,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Primal_Bounty",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SkillGemPrimalBounty",
+        "grantedEffectId": "PrimalBountyPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemPrimalBounty",
+        "variantId": "PrimalBounty"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FPrimalBounty\" href=\"/us/Primal_Bounty\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WildspeakerOwlFeathersSkill.webp\" alt=\"WildspeakerOwlFeathersSkill\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FPrimalBounty\" href=\"/us/Primal_Bounty\">Primal Bounty</a>"
+      },
+      "filename": "poe2db_2b316d601d318cd018a2.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WildspeakerOwlFeathersSkill.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WildspeakerOwlFeathersSkill.webp",
+      "name": "Primal Bounty",
+      "sha256": "431694f8c04fa2e8dd55e4c14b1471618973354b294716db2adb748f02e6a253",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 4784,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Prototype_Seventeen",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemPrototypeSeventeen",
+        "grantedEffectId": "SupportPrototypeSeventeenPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemPrototypeSeventeenSupport",
+        "variantId": "PrototypeSeventeenSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/d0731af61c97eb7f4661df332da1266580f6123629d6e5f733f5da0a8af3e4e3\" href=\"/us/Prototype_Seventeen\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/PrototypeSeventeen.webp\" alt=\"PrototypeSeventeen\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/d0731af61c97eb7f4661df332da1266580f6123629d6e5f733f5da0a8af3e4e3\" href=\"/us/Prototype_Seventeen\">Prototype Seventeen</a>"
+      },
+      "filename": "poe2db_a7fdd00dfd9fd8d008c1.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/PrototypeSeventeen.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/PrototypeSeventeen.webp",
+      "name": "Prototype Seventeen",
+      "sha256": "799717e21442cfc5bdd5b8971858af769de869c5a6847a470c8cfad3651761d1",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 2048,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Rain_of_Blades",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemRainOfBlades",
+        "grantedEffectId": "RainOfBladesPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemRainOfBlades",
+        "variantId": "RainOfBlades"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FRainOfBlades\" href=\"/us/Rain_of_Blades\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRainofBlades.webp\" alt=\"ExpeditionRainofBlades\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FRainOfBlades\" href=\"/us/Rain_of_Blades\">Rain of Blades</a>"
+      },
+      "filename": "poe2db_34a2dbfcceacf5043089.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRainofBlades.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRainofBlades.webp",
+      "name": "Rain of Blades",
+      "sha256": "1cabbf14cefef04c884e54b56f0a20be684f1b882f05a8305b26a15c5c1a3e67",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2146,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Refutation",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemRefutation",
+        "grantedEffectId": "RefutationPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemRefutation",
+        "variantId": "Refutation"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FRefutation\" href=\"/us/Refutation\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRunicFortress.webp\" alt=\"ExpeditionRunicFortress\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FRefutation\" href=\"/us/Refutation\">Refutation</a>"
+      },
+      "filename": "poe2db_52d16b7bc533af739f79.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRunicFortress.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRunicFortress.webp",
+      "name": "Refutation",
+      "sha256": "7b5fd93dbef917a7d24294ff34345ae9c1369a86aa23bce7cc97c67ab34a5fe2",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2216,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Remnants_of_Kalguur",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemRemnantsOfKalguur",
+        "grantedEffectId": "MetaRemnantsOfKalguurPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemRemnantsOfKalguur",
+        "variantId": "RemnantsOfKalguur"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FRemnantsOfKalguur\" href=\"/us/Remnants_of_Kalguur\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRemnantsofKalguur.webp\" alt=\"ExpeditionRemnantsofKalguur\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FRemnantsOfKalguur\" href=\"/us/Remnants_of_Kalguur\">Remnants of Kalguur</a>"
+      },
+      "filename": "poe2db_36e76111d60816456787.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRemnantsofKalguur.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRemnantsofKalguur.webp",
+      "name": "Remnants of Kalguur",
+      "sha256": "d30b500e7bc2d5e9dd7f66468e916173d55f421654f65904819356458ecac70c",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2018,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Rend",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemRend",
+        "grantedEffectId": "WyvernRendPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemWyvernRend",
+        "variantId": "WyvernRend"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FWyvernRend\" href=\"/us/Rend\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidWyvernSwipe.webp\" alt=\"DruidWyvernSwipe\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FWyvernRend\" href=\"/us/Rend\">Rend</a>"
+      },
+      "filename": "poe2db_11ccc7479579a6652c1f.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidWyvernSwipe.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidWyvernSwipe.webp",
+      "name": "Rend",
+      "sha256": "4eca58719ac3cc74f3b1543f3d6913aa0c663ed96b7105b1bafe9f8135e47c7b",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1940,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Rending_Apex",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemRendingApex",
+        "grantedEffectId": "SupportRendingApexPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemRendingApexSupport",
+        "variantId": "RendingApexSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_red\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/71a95fde11645e82e103ccce5495de123729ed45d7ee84b51a4a9f6f64ff3678\" href=\"/us/Rending_Apex\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ApexBoostSupport.webp\" alt=\"ApexBoostSupport\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_red\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/71a95fde11645e82e103ccce5495de123729ed45d7ee84b51a4a9f6f64ff3678\" href=\"/us/Rending_Apex\">Rending Apex</a>"
+      },
+      "filename": "poe2db_b963591244a0d2224885.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ApexBoostSupport.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ApexBoostSupport.webp",
+      "name": "Rending Apex",
+      "sha256": "1e607536331c5cfb5202509d7599b682c6a6a1d2d60ab322452aee7287095fc8",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1888,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Repulsion",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemRepulsion",
+        "grantedEffectId": "CurseOfRepulsionPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemRepulsion",
+        "variantId": "Repulsion"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FRepulsion\" href=\"/us/Repulsion\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionMarkofRepulsion.webp\" alt=\"ExpeditionMarkofRepulsion\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FRepulsion\" href=\"/us/Repulsion\">Repulsion</a>"
+      },
+      "filename": "poe2db_5fa8daa617892e519c7a.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionMarkofRepulsion.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionMarkofRepulsion.webp",
+      "name": "Repulsion",
+      "sha256": "f076269c93a0f616f71e5d8c4354ab8a3d89ef42d2a44af1e61f305a8b6753ec",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2632,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Righteous_Descent",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemRighteousDescent",
+        "grantedEffectId": "RighteousDescentPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemRighteousDescent",
+        "variantId": "RighteousDescent"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FRighteousDescent\" href=\"/us/Righteous_Descent\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ChallengersAscentSkill.webp\" alt=\"ChallengersAscentSkill\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FRighteousDescent\" href=\"/us/Righteous_Descent\">Righteous Descent</a>"
+      },
+      "filename": "poe2db_09c97f3f0aa2c084904a.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ChallengersAscentSkill.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ChallengersAscentSkill.webp",
+      "name": "Righteous Descent",
+      "sha256": "bb57cfbe20a9d7a650b8d2bc444b63d77eb112a474077fa2aa1f5674bedd0393",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2212,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Rite_of_Restoration",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemSigilOfLife",
+        "grantedEffectId": "SacredGroundPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemSigilOfLife",
+        "variantId": "SigilOfLife"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FSigilOfLife\" href=\"/us/Rite_of_Restoration\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuskofDreamsSkill.webp\" alt=\"HuskofDreamsSkill\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FSigilOfLife\" href=\"/us/Rite_of_Restoration\">Rite of Restoration</a>"
+      },
+      "filename": "poe2db_e9a7843aac94b27ae8d8.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuskofDreamsSkill.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HuskofDreamsSkill.webp",
+      "name": "Rite of Restoration",
+      "sha256": "80093dc446e3f5251e75f5a043c9a787638590b1aed00b2d6f9701604c5da6c5",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1772,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Runeforged_Blades",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemRuneforgedBlades",
+        "grantedEffectId": "SupportRuneforgedBladesPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemRuneforgedBladesSupport",
+        "variantId": "RuneforgedBladesSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/cbee3018a1a4ad2c44a38ce1e926bec3874144eec8e29cded5bc406e9e95aaef\" href=\"/us/Runeforged_Blades\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BlankWhiteSupport.webp\" alt=\"BlankWhiteSupport\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/cbee3018a1a4ad2c44a38ce1e926bec3874144eec8e29cded5bc406e9e95aaef\" href=\"/us/Runeforged_Blades\">Runeforged Blades</a>"
+      },
+      "filename": "poe2db_46282a77e57a337ac60b.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BlankWhiteSupport.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/BlankWhiteSupport.webp",
+      "name": "Runeforged Blades",
+      "sha256": "070f99de8a896c74869cc20e3dcc0f5ca69f660c4789ac0fd2d763dfdbb26c98",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 2044,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Runic_Extraction",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemRunicExtraction",
+        "grantedEffectId": "SupportRunicExtractionPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemRunicExtractionSupport",
+        "variantId": "RunicExtractionSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/6db16174dd28403f7ef2580a55c6eeb732522e3cebabfbcb40919624c5bf4a4a\" href=\"/us/Runic_Extraction\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpeditionRunicExtraction.webp\" alt=\"ExpeditionRunicExtraction\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/6db16174dd28403f7ef2580a55c6eeb732522e3cebabfbcb40919624c5bf4a4a\" href=\"/us/Runic_Extraction\">Runic Extraction</a>"
+      },
+      "filename": "poe2db_108f4a0ad89d11eb498f.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpeditionRunicExtraction.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpeditionRunicExtraction.webp",
+      "name": "Runic Extraction",
+      "sha256": "617365cc7747dddf0ab7aa18d0f79e27949abbd78151d79dedbae0084cfaaae3",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1996,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Runic_Infusion",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemRunicInfusion",
+        "grantedEffectId": "SupportRunicInfusionPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemRunicInfusionSupport",
+        "variantId": "RunicInfusionSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/69abc588b6a26b63d7047ffadbbb8bf67a7a3cd236a223efeb68284ea00128b3\" href=\"/us/Runic_Infusion\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpeditionRunicInfusion.webp\" alt=\"ExpeditionRunicInfusion\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/69abc588b6a26b63d7047ffadbbb8bf67a7a3cd236a223efeb68284ea00128b3\" href=\"/us/Runic_Infusion\">Runic Infusion</a>"
+      },
+      "filename": "poe2db_6dec662b20e604957f9d.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpeditionRunicInfusion.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpeditionRunicInfusion.webp",
+      "name": "Runic Infusion",
+      "sha256": "f8cd2b267223edc1bf2295798562b93288bfe0ea92be285739c1d96e02239251",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1308,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Runic_Reprieve",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemRunicReprieve",
+        "grantedEffectId": "RunicReprievePlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemRunicReprieve",
+        "variantId": "RunicReprieve"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FRunicReprieve\" href=\"/us/Runic_Reprieve\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionKalguuranWard.webp\" alt=\"ExpeditionKalguuranWard\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FRunicReprieve\" href=\"/us/Runic_Reprieve\">Runic Reprieve</a>"
+      },
+      "filename": "poe2db_293ace0f57cbe3582ae3.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionKalguuranWard.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionKalguuranWard.webp",
+      "name": "Runic Reprieve",
+      "sha256": "91884f4e5714f81cefb8fe839e3639252750bc7077a4a280f6675a52432b884d",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2092,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Runic_Tempering",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemRunicTempering",
+        "grantedEffectId": "RunicTemperingPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemRunicTempering",
+        "variantId": "RunicTempering"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FRunicTempering\" href=\"/us/Runic_Tempering\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SerlesMasterwork.webp\" alt=\"SerlesMasterwork\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FRunicTempering\" href=\"/us/Runic_Tempering\">Runic Tempering</a>"
+      },
+      "filename": "poe2db_25fd672fe4d52977ba3f.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SerlesMasterwork.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/SerlesMasterwork.webp",
+      "name": "Runic Tempering",
+      "sha256": "fe4a8a29377a2e1255330abc31052db4cee2cf338c22bdc252499c7cbd3c9c24",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1090,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Sanguine_Revelry",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SkillGemSanguineRevelry",
+        "grantedEffectId": "SanguineRevelryPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemSanguineRevelry",
+        "variantId": "SanguineRevelry"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FSanguineRevelry\" href=\"/us/Sanguine_Revelry\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CrimsonChrysalis.webp\" alt=\"CrimsonChrysalis\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FSanguineRevelry\" href=\"/us/Sanguine_Revelry\">Sanguine Revelry</a>"
+      },
+      "filename": "poe2db_6d10d5b576cafa30c522.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CrimsonChrysalis.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CrimsonChrysalis.webp",
+      "name": "Sanguine Revelry",
+      "sha256": "791770a1d6747b2a2e4fba4345ea0059f1ad040dc06dfbea85451c678ec4913b",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1808,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Scouring_Flame",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemScouringFlame",
+        "grantedEffectId": "SupportScouringFlamePlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemScouringFlame",
+        "variantId": "ScouringFlame"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/5f904c1817a2ffbfe8ff06183dee057b9599107b35c082f2f3d6290619cd05d9\" href=\"/us/Scouring_Flame\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpeditionScouringFlame.webp\" alt=\"ExpeditionScouringFlame\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/5f904c1817a2ffbfe8ff06183dee057b9599107b35c082f2f3d6290619cd05d9\" href=\"/us/Scouring_Flame\">Scouring Flame</a>"
+      },
+      "filename": "poe2db_4bb69df4d4d2c207ce50.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpeditionScouringFlame.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ExpeditionScouringFlame.webp",
+      "name": "Scouring Flame",
+      "sha256": "685dc490544bd88650eaf6bbfb2b9b1c8af6f4e985ad220d5227d8c5fedebe8e",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 4606,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Seraphs_Heart",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemSeraphsHeart",
+        "grantedEffectId": "SupportSeraphsHeartPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemSeraphsHeartSupport",
+        "variantId": "SeraphsHeartSupport"
+      },
+      "evidence": {
+        "detailIdentity": {
+          "gameId": "Metadata/Items/Gem/SupportGemSeraphsHeart",
+          "page": "https://poe2db.tw/us/Seraphs_Heart"
+        },
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/f56ec828d697ca82c0faf6ca1f8213b851bbe53e6cb705147fda4335a78d1147\" href=\"/us/Seraphs_Heart\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/SeraphsHeart.webp\" alt=\"SeraphsHeart\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/f56ec828d697ca82c0faf6ca1f8213b851bbe53e6cb705147fda4335a78d1147\" href=\"/us/Seraphs_Heart\">Seraph's Heart</a>"
+      },
+      "filename": "poe2db_c48ae584a1ddbb5cc8bd.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/SeraphsHeart.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/SeraphsHeart.webp",
+      "name": "Seraph's Heart",
+      "sha256": "1589260c196c3fc0bfb6d97db8a7303b3d9b1557f3f9d0fe6ff16e82016daeee",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 2248,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Shattering_Spite",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemShatteringSpite",
+        "grantedEffectId": "ShatteringSpitePlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemShatteringSpite",
+        "variantId": "ShatteringSpite"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FShatteringSpite\" href=\"/us/Shattering_Spite\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AtzirisContempt.webp\" alt=\"AtzirisContempt\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FShatteringSpite\" href=\"/us/Shattering_Spite\">Shattering Spite</a>"
+      },
+      "filename": "poe2db_634ff40cacf0232fcb75.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AtzirisContempt.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/AtzirisContempt.webp",
+      "name": "Shattering Spite",
+      "sha256": "e14a1faa069a91f3a3be5a4153e82944e5c4dcd3f5e5b306b3915b02dca57c36",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2098,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Shock_Conduction",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemCoursingCurrent",
+        "grantedEffectId": "SupportShockConductionPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemShockConductionSupport",
+        "variantId": "ShockConductionSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/208b7623d444379328718e530f350933ae0d66ba102405fa9141a0a6dcbf4493\" href=\"/us/Shock_Conduction\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ShockingProliferationSupport.webp\" alt=\"ShockingProliferationSupport\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_blue\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/208b7623d444379328718e530f350933ae0d66ba102405fa9141a0a6dcbf4493\" href=\"/us/Shock_Conduction\">Shock Conduction</a>"
+      },
+      "filename": "poe2db_1b2cbd765804551eb2ac.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ShockingProliferationSupport.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ShockingProliferationSupport.webp",
+      "name": "Shock Conduction",
+      "sha256": "8349dbbac905f7d6c1e1537f7709ec96307709b6fe052d5ae161efffa1d2288e",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1944,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Shred",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SkillGemWolfShred",
+        "grantedEffectId": "WolfShredPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemWolfShred",
+        "variantId": "WolfShred"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FWolfShred\" href=\"/us/Shred\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidFrozenClaws.webp\" alt=\"DruidFrozenClaws\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FWolfShred\" href=\"/us/Shred\">Shred</a>"
+      },
+      "filename": "poe2db_588603d9e72bad9fbade.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidFrozenClaws.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/DruidFrozenClaws.webp",
+      "name": "Shred",
+      "sha256": "34a834c847cd3b3d97f8bfe48d2e2c5c6262a240d0603a96aa0f94b487fccb9a",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1658,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Skyfall",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemSkyfall",
+        "grantedEffectId": "SkyfallPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemSkyfall",
+        "variantId": "Skyfall"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FSkyfall\" href=\"/us/Skyfall\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionVerisiumComet.webp\" alt=\"ExpeditionVerisiumComet\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FSkyfall\" href=\"/us/Skyfall\">Skyfall</a>"
+      },
+      "filename": "poe2db_2085920991293a123327.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionVerisiumComet.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionVerisiumComet.webp",
+      "name": "Skyfall",
+      "sha256": "34fb4c76ab10a7ba82d3480606842441c3b879136f5b99abfac6a377322b6528",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1476,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Soaring_Midnight",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemGlacialClash",
+        "grantedEffectId": "NightfallSoaringMidnightPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemNightfallShieldThrow",
+        "variantId": "NightfallShieldThrow"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FNightfallShieldThrow\" href=\"/us/Soaring_Midnight\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ShieldNightfall1.webp\" alt=\"ShieldNightfall1\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FNightfallShieldThrow\" href=\"/us/Soaring_Midnight\">Soaring Midnight</a>"
+      },
+      "filename": "poe2db_d71bd9b8e2724ef134f9.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ShieldNightfall1.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ShieldNightfall1.webp",
+      "name": "Soaring Midnight",
+      "sha256": "9eea56fcde2b15e70a4c56004b6691d0a5aa2273ff1e336eed974c7529daec55",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2282,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Spiraling_Conspiracy",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemSpiralingConspiracy",
+        "grantedEffectId": "SummonSpiralingConspiracyPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemSpiralingConspiracy",
+        "variantId": "SpiralingConspiracy"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_blue\" data-hover=\"?s=Data%5CGemEffects%2FSpiralingConspiracy\" href=\"/us/Spiraling_Conspiracy\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RoostOfTheRavenKingSwarm.webp\" alt=\"RoostOfTheRavenKingSwarm\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_blue\" data-hover=\"?s=Data%5CGemEffects%2FSpiralingConspiracy\" href=\"/us/Spiraling_Conspiracy\">Spiraling Conspiracy</a>"
+      },
+      "filename": "poe2db_88cf08d06070ee8bafc5.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RoostOfTheRavenKingSwarm.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/RoostOfTheRavenKingSwarm.webp",
+      "name": "Spiraling Conspiracy",
+      "sha256": "37646b75aaa54492cf32fccb7bc2405c0f876f6bfdfd286e656173f5bc235c64",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2244,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Spirit_Vessel",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemSpiritVessel",
+        "grantedEffectId": "SpiritVesselPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemSpiritVessel",
+        "variantId": "SpiritVessel"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FSpiritVessel\" href=\"/us/Spirit_Vessel\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TheAncientOrder.webp\" alt=\"TheAncientOrder\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FSpiritVessel\" href=\"/us/Spirit_Vessel\">Spirit Vessel</a>"
+      },
+      "filename": "poe2db_f6ea2d02fb4d628a11b9.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TheAncientOrder.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TheAncientOrder.webp",
+      "name": "Spirit Vessel",
+      "sha256": "ae94ddb7cfeaaeb3f55a9ef437b3f1dfa076a9cb2f134c7af2c0055565fcff97",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1526,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Splinter_Totem_I",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemSplinteringTotem",
+        "grantedEffectId": "SupportSplinteringTotemPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemSplinteringTotemSupport",
+        "variantId": "SplinteringTotemSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_red\" data-hover=\"?s=Data%5CGemEffects%2FSplinteringTotemSupport\" href=\"/us/Splinter_Totem_I\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/SplinterTotemSupport.webp\" alt=\"SplinterTotemSupport\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_red\" data-hover=\"?s=Data%5CGemEffects%2FSplinteringTotemSupport\" href=\"/us/Splinter_Totem_I\">Splinter Totem I</a>"
+      },
+      "filename": "poe2db_3cc4a1cb138be580bf93.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/SplinterTotemSupport.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/SplinterTotemSupport.webp",
+      "name": "Splinter Totem I",
+      "sha256": "0095a948b19e7aec0e78373a0bbb44f94b4fb18b327ac6f6be8a4214eb21b5cd",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1526,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Splinter_Totem_II",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemSplinteringTotemTwo",
+        "grantedEffectId": "SupportSplinteringTotemPlayerTwo",
+        "metadataId": "Metadata/Items/Gems/SkillGemSplinteringTotemSupportTwo",
+        "variantId": "SplinteringTotemSupportTwo"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_red\" data-hover=\"?s=Data%5CGemEffects%2FSplinteringTotemSupportTwo\" href=\"/us/Splinter_Totem_II\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/SplinterTotemSupport.webp\" alt=\"SplinterTotemSupport\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_red\" data-hover=\"?s=Data%5CGemEffects%2FSplinteringTotemSupportTwo\" href=\"/us/Splinter_Totem_II\">Splinter Totem II</a>"
+      },
+      "filename": "poe2db_3cc4a1cb138be580bf93.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/SplinterTotemSupport.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/SplinterTotemSupport.webp",
+      "name": "Splinter Totem II",
+      "sha256": "0095a948b19e7aec0e78373a0bbb44f94b4fb18b327ac6f6be8a4214eb21b5cd",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1826,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Starborn_Onslaught",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemStarbornOnslaught",
+        "grantedEffectId": "StarbornOnslaughtPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemStarbornOnslaught",
+        "variantId": "StarbornOnslaught"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FStarbornOnslaught\" href=\"/us/Starborn_Onslaught\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HimindrygrSkillIcon.webp\" alt=\"HimindrygrSkillIcon\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FStarbornOnslaught\" href=\"/us/Starborn_Onslaught\">Starborn Onslaught</a>"
+      },
+      "filename": "poe2db_b874d67355f39f47bab6.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HimindrygrSkillIcon.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/HimindrygrSkillIcon.webp",
+      "name": "Starborn Onslaught",
+      "sha256": "70f6a1b8a6436454f0f8b08b69ca8ebf71f231fc52cd9d29c7a96a80671f9a36",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 4434,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Styrns_Ferocity",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemStyrnsFerocity",
+        "grantedEffectId": "SupportStyrnsFerocity",
+        "metadataId": "Metadata/Items/Gems/SkillGemStyrnsFerocitySupport",
+        "variantId": "StyrnsFerocitySupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/de197438860a8a1c4c0a4a059e6d6e4ab7c2dc4199464c5b28c24d3f0fd8c9fe\" href=\"/us/Styrns_Ferocity\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/KnightsFerocity.webp\" alt=\"KnightsFerocity\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/de197438860a8a1c4c0a4a059e6d6e4ab7c2dc4199464c5b28c24d3f0fd8c9fe\" href=\"/us/Styrns_Ferocity\">Styrn's Ferocity</a>"
+      },
+      "filename": "poe2db_717de8397111d11a9569.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/KnightsFerocity.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/KnightsFerocity.webp",
+      "name": "Styrn's Ferocity",
+      "sha256": "56632908c9599b1a691f91ed4d323a9e11a19945a53137380b34121dd2a280d8",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 4456,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Styrns_Mountain",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemStyrnsMountain",
+        "grantedEffectId": "SupportStyrnsMountain",
+        "metadataId": "Metadata/Items/Gems/SkillGemStyrnsMountainSupport",
+        "variantId": "StyrnsMountainSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FStyrnsMountainSupport\" href=\"/us/Styrns_Mountain\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/KnightsLegacy.webp\" alt=\"KnightsLegacy\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FStyrnsMountainSupport\" href=\"/us/Styrns_Mountain\">Styrn's Mountain</a>"
+      },
+      "filename": "poe2db_cbc06b41589166bc685e.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/KnightsLegacy.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/KnightsLegacy.webp",
+      "name": "Styrn's Mountain",
+      "sha256": "83e98160f44f45088f1e6a302f9ca4824072a72744d8afa21e4d13abebcf5f44",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 6518,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Tangmazus_Thurible",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemTangmazusThurible",
+        "grantedEffectId": "SupportTangMazusThuriblePlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemTangmazusThuribleSupport",
+        "variantId": "TangmazusThuribleSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FTangmazusThuribleSupport\" href=\"/us/Tangmazus_Thurible\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/TangmazusThurible.webp\" alt=\"TangmazusThurible\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FTangmazusThuribleSupport\" href=\"/us/Tangmazus_Thurible\">Tangmazu's Thurible</a>"
+      },
+      "filename": "poe2db_2d0b5a3c987930ef39ab.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/TangmazusThurible.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/TangmazusThurible.webp",
+      "name": "Tangmazu's Thurible",
+      "sha256": "06d79d1fc9f5750a3b255eee71d6b6fdf93feb17894b3b2cb3cbdd1db0a60a74",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1964,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Tectonic_Slams",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemSlamAftershocks",
+        "grantedEffectId": "SupportSlamAftershocksPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemSlamAftershocksSupport",
+        "variantId": "SlamAftershocksSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_red\" data-hover=\"?s=Data%5CGemEffects%2FSlamAftershocksSupport\" href=\"/us/Tectonic_Slams\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/CascadingSlams.webp\" alt=\"CascadingSlams\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_red\" data-hover=\"?s=Data%5CGemEffects%2FSlamAftershocksSupport\" href=\"/us/Tectonic_Slams\">Tectonic Slams</a>"
+      },
+      "filename": "poe2db_be63d8c4299dbe5e9b80.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/CascadingSlams.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/CascadingSlams.webp",
+      "name": "Tectonic Slams",
+      "sha256": "e9a9d98b1c93a18d5985ec03d401e9d825181761d7ad40cdaae286c90f1bbd6e",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1924,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/The_Stars_Answer",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemTheStarsAnswer",
+        "grantedEffectId": "TheStarsAnswerPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemTheStarsAnswer",
+        "variantId": "TheStarsAnswer"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FTheStarsAnswer\" href=\"/us/The_Stars_Answer\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Runeseeker.webp\" alt=\"Runeseeker\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FTheStarsAnswer\" href=\"/us/The_Stars_Answer\">The Stars Answer</a>"
+      },
+      "filename": "poe2db_55137e4fb727d1a22a0e.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Runeseeker.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Runeseeker.webp",
+      "name": "The Stars Answer",
+      "sha256": "5606ab01306a0c5e569f040255d09f7c2281d5ad64a5f4ab18bbc6823890f15d",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1988,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Thrill_of_the_Kill",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemThrillOfTheKill",
+        "grantedEffectId": "SupportThrillOfTheKillPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemThrillOfTheKillSupport",
+        "variantId": "ThrillOfTheKillSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_blue\" data-hover=\"?s=Data%5CGemEffects%2FThrillOfTheKillSupport\" href=\"/us/Thrill_of_the_Kill\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ThrilloftheKillSupport.webp\" alt=\"ThrilloftheKillSupport\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_blue\" data-hover=\"?s=Data%5CGemEffects%2FThrillOfTheKillSupport\" href=\"/us/Thrill_of_the_Kill\">Thrill of the Kill</a>"
+      },
+      "filename": "poe2db_a413aa16847fbc32bfe4.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ThrilloftheKillSupport.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ThrilloftheKillSupport.webp",
+      "name": "Thrill of the Kill",
+      "sha256": "6fe2cbf7c1ef57d7ce78a7bf207549b54711fb0ac1b9356e5300b5d4fb62f8d9",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1988,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Thrill_of_the_Kill_II",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SupportGemThrillOfTheKillTwo",
+        "grantedEffectId": "SupportThrillOfTheKillPlayerTwo",
+        "metadataId": "Metadata/Items/Gems/SkillGemThrillOfTheKillSupportTwo",
+        "variantId": "ThrillOfTheKillSupportTwo"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_blue\" data-hover=\"?s=Data%5CGemEffects%2FThrillOfTheKillSupportTwo\" href=\"/us/Thrill_of_the_Kill_II\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ThrilloftheKillSupport.webp\" alt=\"ThrilloftheKillSupport\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_blue\" data-hover=\"?s=Data%5CGemEffects%2FThrillOfTheKillSupportTwo\" href=\"/us/Thrill_of_the_Kill_II\">Thrill of the Kill II</a>"
+      },
+      "filename": "poe2db_a413aa16847fbc32bfe4.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ThrilloftheKillSupport.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/Support/ThrilloftheKillSupport.webp",
+      "name": "Thrill of the Kill II",
+      "sha256": "6fe2cbf7c1ef57d7ce78a7bf207549b54711fb0ac1b9356e5300b5d4fb62f8d9",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 2100,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Thundergods_Wrath",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemLightningSpellOnHit",
+        "grantedEffectId": "MetaCastLightningSpellOnHitPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemCastLightningSpellOnHit",
+        "variantId": "CastLightningSpellOnHit"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FCastLightningSpellOnHit\" href=\"/us/Thundergods_Wrath\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastLightningSpellOnHitSkill.webp\" alt=\"CastLightningSpellOnHitSkill\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FCastLightningSpellOnHit\" href=\"/us/Thundergods_Wrath\">Thundergod's Wrath</a>"
+      },
+      "filename": "poe2db_2be72a49416e4ca27f63.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastLightningSpellOnHitSkill.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/CastLightningSpellOnHitSkill.webp",
+      "name": "Thundergod's Wrath",
+      "sha256": "c93fa760551f748cfdaaff76b5bb16a91ac5a88e552af1a21d90fee1041aad94",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 5040,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Tricksters_Shard",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemTrickstersShard",
+        "grantedEffectId": "SupportTrickstersShardPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemTrickstersShardSupport",
+        "variantId": "TrickstersShardSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FTrickstersShardSupport\" href=\"/us/Tricksters_Shard\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/TrickstersShard.webp\" alt=\"TrickstersShard\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FTrickstersShardSupport\" href=\"/us/Tricksters_Shard\">Trickster's Shard</a>"
+      },
+      "filename": "poe2db_5985174837a1dfcd29d6.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/TrickstersShard.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/TrickstersShard.webp",
+      "name": "Trickster's Shard",
+      "sha256": "f1775c3e2d73488f55f0f6ddb41c0a490343c367d233395234a972de244277d5",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1552,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Triskelion_Cascade",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemTriskelionCascade",
+        "grantedEffectId": "TriskelionCascadePlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemTriskelionCascade",
+        "variantId": "TriskelionCascade"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FTriskelionCascade\" href=\"/us/Triskelion_Cascade\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionTriskelionCascade.webp\" alt=\"ExpeditionTriskelionCascade\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FTriskelionCascade\" href=\"/us/Triskelion_Cascade\">Triskelion Cascade</a>"
+      },
+      "filename": "poe2db_f40acde11b060742cd2f.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionTriskelionCascade.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionTriskelionCascade.webp",
+      "name": "Triskelion Cascade",
+      "sha256": "17abc1f5b32012c21c3747500b71160582472224f13adf61d75a6d6ba0f85f08",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 4562,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Tuls_Avalanche",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemTulsAvalanche",
+        "grantedEffectId": "SupportTulsAvalanche",
+        "metadataId": "Metadata/Items/Gems/SkillGemTulsAvalancheSupport",
+        "variantId": "TulsAvalancheSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FTulsAvalancheSupport\" href=\"/us/Tuls_Avalanche\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/TulsProgeny.webp\" alt=\"TulsProgeny\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FTulsAvalancheSupport\" href=\"/us/Tuls_Avalanche\">Tul's Avalanche</a>"
+      },
+      "filename": "poe2db_e668048be534a81b946e.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/TulsProgeny.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/TulsProgeny.webp",
+      "name": "Tul's Avalanche",
+      "sha256": "6af34024f58b66aa8b999940866521e95397e47cbdc6cffd7a4ef103d1a7058a",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 4412,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Uhtreds_Constellation",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemUhtredsConstellation",
+        "grantedEffectId": "SupportUhtredsConstellation",
+        "metadataId": "Metadata/Items/Gems/SkillGemUhtredsConstellationSupport",
+        "variantId": "UhtredsConstellationSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FUhtredsConstellationSupport\" href=\"/us/Uhtreds_Constellation\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/UhtredsConstellation.webp\" alt=\"UhtredsConstellation\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FUhtredsConstellationSupport\" href=\"/us/Uhtreds_Constellation\">Uhtred's Constellation</a>"
+      },
+      "filename": "poe2db_1231c9c36f10ac9de856.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/UhtredsConstellation.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/UhtredsConstellation.webp",
+      "name": "Uhtred's Constellation",
+      "sha256": "fafe9fe8d95c2dce97a8daf207b09c1117ce671bb4981374b256feb0712fd839",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 4466,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Uhtreds_Rite",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemUhtredsRite",
+        "grantedEffectId": "SupportUhtredsRitePlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemUhtredsRiteSupport",
+        "variantId": "UhtredsRiteSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FUhtredsRiteSupport\" href=\"/us/Uhtreds_Rite\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/UthredsChalice.webp\" alt=\"UthredsChalice\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FUhtredsRiteSupport\" href=\"/us/Uhtreds_Rite\">Uhtred's Rite</a>"
+      },
+      "filename": "poe2db_322af4f25e17b65ce9c5.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/UthredsChalice.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/UthredsChalice.webp",
+      "name": "Uhtred's Rite",
+      "sha256": "5ef60b7dff2e4be2efd2d539fde9acec8cbcc17e9b4607c33e3d4a2522d424fb",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1996,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Valakos_Charge",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemValakosCharge",
+        "grantedEffectId": "ValakosChargePlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemValakosCharge",
+        "variantId": "ValakosCharge"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FValakosCharge\" href=\"/us/Valakos_Charge\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ValakosLuckLightningCoilSkill.webp\" alt=\"ValakosLuckLightningCoilSkill\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FValakosCharge\" href=\"/us/Valakos_Charge\">Valako's Charge</a>"
+      },
+      "filename": "poe2db_5ba2e9ea11eb20c7697d.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ValakosLuckLightningCoilSkill.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ValakosLuckLightningCoilSkill.webp",
+      "name": "Valako's Charge",
+      "sha256": "924b6f7c4c3f4d05fe754cc176f8691955e8302e0ac65425c45b999790d05615",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1970,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Verisium_Manifestations",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemVerisiumManifestation",
+        "grantedEffectId": "VerisiumManifestationPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemVerisiumManifestation",
+        "variantId": "VerisiumManifestation"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FVerisiumManifestation\" href=\"/us/Verisium_Manifestations\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRunewordManifest.webp\" alt=\"ExpeditionRunewordManifest\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FVerisiumManifestation\" href=\"/us/Verisium_Manifestations\">Verisium Manifestations</a>"
+      },
+      "filename": "poe2db_56fbf0ffd0c3bfd237ee.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRunewordManifest.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionRunewordManifest.webp",
+      "name": "Verisium Manifestations",
+      "sha256": "5899db9fddcf675e36c111591f2f5556d67554756079dac00a336e41963fcc68",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2208,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Virtuous_Barrier",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemAscendancyVirtuousBarrier",
+        "grantedEffectId": "VirtuousBarrierPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemAscendancyGemlingVirtuousBarrier",
+        "variantId": "AscendancyGemlingVirtuousBarrier"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/16f96cd3470dba27c23a3e361e846a7ab5a7e9056d223fc72aa333b431202aa2\" href=\"/us/Virtuous_Barrier\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/GemBarrier.webp\" alt=\"GemBarrier\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_GemEffects_hover/16f96cd3470dba27c23a3e361e846a7ab5a7e9056d223fc72aa333b431202aa2\" href=\"/us/Virtuous_Barrier\">Virtuous Barrier</a>"
+      },
+      "filename": "poe2db_ac7a497acdbd9ecc9df7.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/GemBarrier.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/GemBarrier.webp",
+      "name": "Virtuous Barrier",
+      "sha256": "e58fd5ea44ccebd7451aca11f6f85626c286d41cc1afc7c8b7bed340a59e970c",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1628,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Vivid_Stampede",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SkillGemAscendancyVividStampede",
+        "grantedEffectId": "VividStampedePlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemVividStampede",
+        "variantId": "VividStampede"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FVividStampede\" href=\"/us/Vivid_Stampede\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WildspeakerVividStagsSkill.webp\" alt=\"WildspeakerVividStagsSkill\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FVividStampede\" href=\"/us/Vivid_Stampede\">Vivid Stampede</a>"
+      },
+      "filename": "poe2db_a2715b63ce4c7064c98e.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WildspeakerVividStagsSkill.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WildspeakerVividStagsSkill.webp",
+      "name": "Vivid Stampede",
+      "sha256": "91a3502f9e2f650e799d6c2297299fd198202ac2017cb59eec5746a22a8a2a68",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2164,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Voltaic_Barrier",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemVoltaicBarrier",
+        "grantedEffectId": "VoltaicBarrierPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemVoltaicBarrier",
+        "variantId": "VoltaicBarrier"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FVoltaicBarrier\" href=\"/us/Voltaic_Barrier\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionCracklingBarrier.webp\" alt=\"ExpeditionCracklingBarrier\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FVoltaicBarrier\" href=\"/us/Voltaic_Barrier\">Voltaic Barrier</a>"
+      },
+      "filename": "poe2db_ecc27ade130629f88254.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionCracklingBarrier.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionCracklingBarrier.webp",
+      "name": "Voltaic Barrier",
+      "sha256": "e128e0ede3e96893520d792c5fac7ac25c740070cc0253f24017b3b929a48fc9",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 4602,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Voranas_Siege",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemVoranasSiege",
+        "grantedEffectId": "SupportVoranasSiege",
+        "metadataId": "Metadata/Items/Gems/SkillGemVoranasSiegeSupport",
+        "variantId": "VoranasSiegeSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FVoranasSiegeSupport\" href=\"/us/Voranas_Siege\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/VoranasSiege.webp\" alt=\"VoranasSiege\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FVoranasSiegeSupport\" href=\"/us/Voranas_Siege\">Vorana's Siege</a>"
+      },
+      "filename": "poe2db_b772f949e900591def46.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/VoranasSiege.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/VoranasSiege.webp",
+      "name": "Vorana's Siege",
+      "sha256": "87eb7e0669581d16b9bc4dc6c14c8edca271f84992bad7e93e8295a317122f81",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 4108,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Vruuns_Aftermath",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemVruunsAftermath",
+        "grantedEffectId": "SupportVruunsAftermath",
+        "metadataId": "Metadata/Items/Gems/SkillGemVruunsAftermathSupport",
+        "variantId": "VruunsAftermathSupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FVruunsAftermathSupport\" href=\"/us/Vruuns_Aftermath\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/VruunsAftermath.webp\" alt=\"VruunsAftermath\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FVruunsAftermathSupport\" href=\"/us/Vruuns_Aftermath\">Vruun's Aftermath</a>"
+      },
+      "filename": "poe2db_41332064b7216e6133dc.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/VruunsAftermath.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/VruunsAftermath.webp",
+      "name": "Vruun's Aftermath",
+      "sha256": "c59d7531f2d0e869259c6d94e5a7a29178f3e8247c9432dd4818bdd464778a19",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 4058,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Vruuns_Inevitability",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SupportGemVruunsInevitability",
+        "grantedEffectId": "SupportVruunsInevitability",
+        "metadataId": "Metadata/Items/Gems/SkillGemVruunsInevitabilitySupport",
+        "variantId": "VruunsInevitabilitySupport"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gem_red\" data-hover=\"?s=Data%5CGemEffects%2FVruunsInevitabilitySupport\" href=\"/us/Vruuns_Inevitability\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/VruunsSpike.webp\" alt=\"VruunsSpike\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gem_red\" data-hover=\"?s=Data%5CGemEffects%2FVruunsInevitabilitySupport\" href=\"/us/Vruuns_Inevitability\">Vruun's Inevitability</a>"
+      },
+      "filename": "poe2db_43667d6c494d64618728.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/VruunsSpike.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DItems/Gems/New/NewSupport/Lineage/VruunsSpike.webp",
+      "name": "Vruun's Inevitability",
+      "sha256": "713a7810b533123337e27a7d0ee8d9ecf733b169f68352e2bb27d522fd76be7a",
+      "sourcePage": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1760,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Wardbound_Minions",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemWardboundMinions",
+        "grantedEffectId": "WardboundMinionsPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemWardboundMinions",
+        "variantId": "WardboundMinions"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FWardboundMinions\" href=\"/us/Wardbound_Minions\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionWardboundMinions.webp\" alt=\"ExpeditionWardboundMinions\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FWardboundMinions\" href=\"/us/Wardbound_Minions\">Wardbound Minions</a>"
+      },
+      "filename": "poe2db_1b44e37f942bba87daf9.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionWardboundMinions.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/ExpeditionWardboundMinions.webp",
+      "name": "Wardbound Minions",
+      "sha256": "b69cc280e63a4e774907fe018191e3251815af3d8277e34fb0888ba5b0bc2134",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 1642,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Wild_Protector",
+      "engine": {
+        "gameId": "Metadata/Items/Gem/SkillGemWildProtector",
+        "grantedEffectId": "WildProtectorPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemWildProtector",
+        "variantId": "WildProtector"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FWildProtector\" href=\"/us/Wild_Protector\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WildspeakerBearSkill.webp\" alt=\"WildspeakerBearSkill\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FWildProtector\" href=\"/us/Wild_Protector\">Wild Protector</a>"
+      },
+      "filename": "poe2db_47fea15a7dbd647b3347.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WildspeakerBearSkill.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/WildspeakerBearSkill.webp",
+      "name": "Wild Protector",
+      "sha256": "eaa41bb0256d6082835d85c913a6f5fd2f28fd79d6da7e24b9485a9f2a9a7b58",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    },
+    {
+      "bytes": 2192,
+      "contentType": "image/webp",
+      "detailPage": "https://poe2db.tw/us/Wildwoods_Gifts",
+      "engine": {
+        "gameId": "Metadata/Items/Gems/SkillGemAncientGifts",
+        "grantedEffectId": "AncientGiftsPlayer",
+        "metadataId": "Metadata/Items/Gems/SkillGemAncientGifts",
+        "variantId": "AncientGifts"
+      },
+      "evidence": {
+        "identityMethod": "Exact display name in the same catalogue link; stable IDs from the pinned engine.",
+        "imageAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FAncientGifts\" href=\"/us/Wildwoods_Gifts\"><img loading=\"lazy\" decoding=\"async\" src=\"https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TheHollowMaskSkill.webp\" alt=\"TheHollowMaskSkill\" class=\"w1\" /></img></a>",
+        "nameAnchor": "<a class=\"gemitem\" data-hover=\"?s=Data%5CGemEffects%2FAncientGifts\" href=\"/us/Wildwoods_Gifts\">Wildwood's Gifts</a>"
+      },
+      "filename": "poe2db_9aa7cb0d73039f678e4b.webp",
+      "finalUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TheHollowMaskSkill.webp",
+      "imageUrl": "https://cdn.poe2db.tw/image/Art/2DArt/SkillIcons/TheHollowMaskSkill.webp",
+      "name": "Wildwood's Gifts",
+      "sha256": "a760f10297d48685ff7719fc5b4f7dabbdfffee0a70232572de5bd42323782e2",
+      "sourcePage": "https://poe2db.tw/us/Skill_Gems"
+    }
+  ],
+  "evidenceNote": "Normalized source anchor excerpts, not whole-page snapshots. Each artwork URL is directly observed. Engine IDs join by exact display name; detailIdentity independently confirms the two reference game IDs. Standard-resolution links are selected; 4k variants are excluded.",
+  "pages": [
+    {
+      "bytes": 172812,
+      "finalUrl": "https://poe2db.tw/us/Her_Declaration",
+      "sha256": "837d2577086468aab3c151a3a4230e01bcf206de77fd5f8fdaa4e8ec71ed913f",
+      "url": "https://poe2db.tw/us/Her_Declaration"
+    },
+    {
+      "bytes": 167933,
+      "finalUrl": "https://poe2db.tw/us/Seraphs_Heart",
+      "sha256": "5f720d6c26772c69da723f9da493947a2f97603b3bd14f4e803067b88930ae48",
+      "url": "https://poe2db.tw/us/Seraphs_Heart"
+    },
+    {
+      "bytes": 3430506,
+      "finalUrl": "https://poe2db.tw/us/Support_Gems",
+      "sha256": "4ba8c10020944a210294b05891b39fca949f4bef5c9dc18700a7dcbb84829342",
+      "url": "https://poe2db.tw/us/Support_Gems"
+    },
+    {
+      "bytes": 1384860,
+      "finalUrl": "https://poe2db.tw/us/Skill_Gems",
+      "sha256": "392fd040d40e757e18c025ae49f1b18d6377f8385e5b61cc4e8d08952202ad9c",
+      "url": "https://poe2db.tw/us/Skill_Gems"
+    }
+  ],
+  "schemaVersion": 1,
+  "source": "PoE2DB"
+}

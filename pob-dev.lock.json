@@ -1,0 +1,89 @@
+{
+  "purpose": "1.0 preview engine: PoB2 dev (includes the merged 1.0 passive tree, PR #2699 + #2707) instead of the PoB Web 0.23.0 bundle.",
+  "repository": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+  "branch": "dev",
+  "commit": "31aa878852a6fbfbcf3276825da5a114592f67e1",
+  "commitMessage": "Fix 1.0 tree empty stats default, sinister sockets, and jewel pathing test (#2707)",
+  "fileList": "upstream/pob-dev-files.json (path, size, git blob sha1 for every bundled file)",
+  "compoundAssignments": 23,
+  "continueStatements": 4,
+  "launchExport": {
+    "commit": "d6633d6424df8b22258f37c9746130f0bc0a9ed8",
+    "archiveUrl": "https://codeload.github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/tar.gz/d6633d6424df8b22258f37c9746130f0bc0a9ed8",
+    "archiveSha256": "dfa61f5e4e834fb871d25ad41d400d2579e9f00ec0622255488dc4076a3d192d",
+    "baselineBundleSha256": "1ac6d2136934357577b19661c5d3f7181095d828e9de9877d8b2551f6d2eb8a0",
+    "launchBundleSha256": "6541cefe3206b72745f82fad0f7f5f98aaa2b7c530cac2e0e646715c49ce7484"
+  },
+  "pullRequests": [
+    {
+      "number": 2683,
+      "title": "Add partial support for new Keystone, Embrace the Night",
+      "author": "AdamZ-8113",
+      "state": "open (unmerged) on 2026-12-11T04:35Z",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/pull/2683",
+      "head": "7f7f98adac4bb8f8f16f00d4125b062dd1c4bce9",
+      "diff": "upstream/pob-prs/pr-2683.diff",
+      "sha256": "c923a2f6859296d500a5210298986f8b23fea6e0678d801b9a447fc262e0ff91"
+    },
+    {
+      "number": 2698,
+      "title": "Support martial weapons with new Keystone \"Trarthan Ingenuity\"",
+      "author": "AdamZ-8113",
+      "state": "open (unmerged) on 2026-12-11T05:23Z",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/pull/2698",
+      "head": "a9c1063f40c1267ab5f28c502a6c0afc6e3f17c9",
+      "diff": "upstream/pob-prs/pr-2698.diff",
+      "sha256": "3aa7deb792dd07625da7098aafb0152a31098ba501a520b4a30d8119f2807391"
+    },
+    {
+      "number": 2701,
+      "title": "Support new Keystone \"Withering Disintegration\"",
+      "author": "AdamZ-8113",
+      "state": "open (unmerged) on 2026-12-11T04:22Z",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/pull/2701",
+      "head": "16aad3de45c193b4ca361154fe6aff031f738a5c",
+      "diff": "upstream/pob-prs/pr-2701.diff",
+      "sha256": "363c4e196da789a9720b3d110b44369d2f4c18dcddb1db85e9329ad9db02791c"
+    },
+    {
+      "number": 2703,
+      "title": "Fix Arcane Archery wand bonus scaling",
+      "author": "AdamZ-8113",
+      "state": "open (unmerged) on 2026-12-11T03:31Z",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/pull/2703",
+      "head": "03d8ee31d91a8b80c06c05b7d599ed78dd23665b",
+      "diff": "upstream/pob-prs/pr-2703.diff",
+      "sha256": "26d6a60612a45043a67f9c27a3fcf5560efab1cbe3399568926aa5e94ffbfcf9"
+    },
+    {
+      "number": 2704,
+      "title": "Support 1.0 Energy Shield to Stun/Ailment/Freeze Threshold wording",
+      "author": "soukipedia",
+      "state": "open (unmerged) on 2026-12-11T04:46Z",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/pull/2704",
+      "head": "eb379c9088e60d74e9b53c2b6a0fab852a1d9624",
+      "diff": "upstream/pob-prs/pr-2704.diff",
+      "sha256": "55d7a072c5da5e82c314021594932b5bc10c125b06ee57a6f764673a58289c60"
+    },
+    {
+      "number": 2705,
+      "title": "Support 1.0 charge-consumed, flask-used, and martial weapon conditions",
+      "author": "soukipedia",
+      "state": "open (unmerged) on 2026-12-11T04:46Z",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/pull/2705",
+      "head": "f5e44cbb6f74298aa960631d86092ab06bcb393e",
+      "diff": "upstream/pob-prs/pr-2705.diff",
+      "sha256": "e110de9f73874bab82e4a8e9abf69f172d49b25dfc2383c6bdc7f5789d53ff15"
+    },
+    {
+      "number": 2706,
+      "title": "Add ModParser and ConfigOptions support for 1.0 combat-state conditions",
+      "author": "soukipedia",
+      "state": "open (unmerged) on 2026-12-11T04:53Z",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/pull/2706",
+      "head": "7f8961b9eb636c7dc3dcf226b165a2e1960abc82",
+      "diff": "upstream/pob-prs/pr-2706.diff",
+      "sha256": "8ecfb0b525e987785c9355d8895f1a35a531e12263607060d44641d3c90ac7d3"
+    }
+  ]
+}

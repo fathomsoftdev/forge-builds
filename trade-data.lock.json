@@ -1,0 +1,60 @@
+{
+  "captureSha256": "fbb6400f35becc4714621c469852101664754df21bff832ee87cddca405bb3c2",
+  "catalogues": {
+    "filters": {
+      "bytes": 9593,
+      "capture": {
+        "contentType": "application/json",
+        "scrapeId": "01a22f54-ee1b-75e5-b53e-90b265e32e4b",
+        "source": "Grinding Gear Games trade2",
+        "status": 200,
+        "transport": "Firecrawl rawHtml JSON",
+        "url": "https://www.pathofexile.com/api/trade2/data/filters"
+      },
+      "records": 57,
+      "sha256": "32d7f00521c2e1f9d8619b9e33609b34e256f2157eedbc54ae5f8dbd0dad9dcf"
+    },
+    "items": {
+      "bytes": 186696,
+      "capture": {
+        "contentType": "application/json",
+        "scrapeId": "01a22f54-ee1b-71f3-9b93-a4b969f7a0af",
+        "source": "Grinding Gear Games trade2",
+        "status": 200,
+        "transport": "Firecrawl rawHtml JSON",
+        "url": "https://www.pathofexile.com/api/trade2/data/items"
+      },
+      "records": 3901,
+      "sha256": "0953c3fd0d37c9747be010a9183abb9e87f36a7e866524d770e2444e993087ef"
+    },
+    "leagues": {
+      "bytes": 383,
+      "capture": {
+        "contentType": "application/json",
+        "scrapeId": "01a22f52-36fd-7247-adcf-aca5050dbf71",
+        "source": "Grinding Gear Games trade2",
+        "status": 200,
+        "transport": "Firecrawl rawHtml JSON",
+        "url": "https://www.pathofexile.com/api/trade2/data/leagues"
+      },
+      "records": 6,
+      "sha256": "90cb545b707a3b6e90ce0d704f5d6c178bf88417a649f36f415dec48c7313059"
+    },
+    "stats": {
+      "bytes": 855032,
+      "capture": {
+        "contentType": "application/json",
+        "scrapeId": "01a22f52-ada4-718e-ba07-cc4925298a36",
+        "source": "Grinding Gear Games trade2",
+        "status": 200,
+        "transport": "Firecrawl rawHtml JSON",
+        "url": "https://www.pathofexile.com/api/trade2/data/stats"
+      },
+      "records": 8317,
+      "sha256": "1926da0ad4f309408415cf9afa6107ae69c150418d1aa47e49413f8d19a25975"
+    }
+  },
+  "rightsNote": "Game metadata belongs to Grinding Gear Games. No item listings or account tokens are bundled.",
+  "schemaVersion": 1,
+  "source": "Grinding Gear Games official PoE2 trade2 metadata"
+}
