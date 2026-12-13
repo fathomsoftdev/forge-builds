@@ -42,6 +42,57 @@ public final class BuildDocument {
   public static String setGroupAttribute(String xml,int index,String key,String value){return edit(xml,d->{Element group=group(d,index);if(group==null)throw new IllegalArgumentException("Skill group not found");group.setAttribute(key,value);});}
   public static String activeAttribute(String section){switch(section){case "Tree":return "activeSpec";case "Skills":return "activeSkillSet";case "Items":return "activeItemSet";case "Config":return "activeConfigSet";default:throw new IllegalArgumentException("Unknown build set");}}
   public static String setActive(String xml,String section,String id){String attr=activeAttribute(section);return edit(xml,d->{Element owner=first(d,section);if(owner==null)throw new IllegalArgumentException("Build section not found");owner.setAttribute(attr,id);});}
+  /** Select an authored tree and its unambiguous linked loadouts in one XML transaction. */
+  public static final class LinkedSelection {
+    public final String xml, notice;
+    LinkedSelection(String xml,String notice){this.xml=xml;this.notice=notice;}
+  }
+  public static LinkedSelection selectTree(String xml,String id){
+    final int index;
+    try{index=Integer.parseInt(id)-1;}catch(NumberFormatException e){throw new IllegalArgumentException("Invalid tree set");}
+    final boolean[] changed={false};final java.util.ArrayList<String> unresolved=new java.util.ArrayList<>();
+    String next=edit(xml,d->{
+      Element tree=first(d,"Tree");
+      Element spec=tree==null||index<0?null:(Element)tree.getElementsByTagName("Spec").item(index);
+      if(spec==null)throw new IllegalArgumentException("Tree set not found");
+      changed[0]|=selectAttribute(tree,"activeSpec",id);
+      String title=spec.getAttribute("title");Integer level=LevelPlan.levelIn(title);
+      if(level==null){Element notes=first(d,"Notes");if(notes!=null)level=LevelPlan.levelInNotes(notes.getTextContent(),title);}
+      String[][] sections={{"Skills","SkillSet","skill"},{"Items","ItemSet","equipment"}};
+      for(String[] section:sections){
+        Element owner=first(d,section[0]);if(owner==null)continue;
+        NodeList sets=owner.getElementsByTagName(section[1]);if(sets.getLength()==0)continue;
+        Element match=linkedSet(sets,title,level);
+        if(match==null){if(sets.getLength()>1)unresolved.add(section[2]);continue;}
+        String setId=match.getAttribute("id");
+        if(setId.isEmpty()){unresolved.add(section[2]);continue;}
+        changed[0]|=selectAttribute(owner,activeAttribute(section[0]),setId);
+      }
+    });
+    return new LinkedSelection(changed[0]?next:xml,unresolved.isEmpty()?"":"No unique authored "+String.join(" or ",unresolved)+" set; existing selection kept.");
+  }
+  private static boolean selectAttribute(Element owner,String attr,String id){
+    if(id.equals(owner.getAttribute(attr)))return false;
+    owner.setAttribute(attr,id);return true;
+  }
+  /** Exact title wins; otherwise use a unique latest explicitly numbered stage, never list order. */
+  private static Element linkedSet(NodeList sets,String title,Integer level){
+    if(sets.getLength()==1)return (Element)sets.item(0);
+    Element exact=null;int exactCount=0;
+    for(int i=0;i<sets.getLength();i++){
+      Element set=(Element)sets.item(i);String candidate=set.getAttribute("title");
+      if(!title.trim().isEmpty()&&title.trim().equalsIgnoreCase(candidate.trim())){exact=set;exactCount++;}
+    }
+    if(exactCount!=0)return exactCount==1?exact:null;
+    if(level==null)return null;
+    Element best=null;int bestLevel=-1;boolean ambiguous=false;
+    for(int i=0;i<sets.getLength();i++){
+      Element set=(Element)sets.item(i);Integer n=LevelPlan.levelIn(set.getAttribute("title"));
+      if(n==null||n<1||n>100||n>level)continue;
+      if(n>bestLevel){best=set;bestLevel=n;ambiguous=false;}else if(n==bestLevel)ambiguous=true;
+    }
+    return ambiguous?null:best;
+  }
   public static String weaponSet(String xml,boolean second){return edit(xml,d->{Element items=first(d,"Items");if(items==null)return;String value=String.valueOf(second);items.setAttribute("useSecondWeaponSet",value);NodeList sets=items.getElementsByTagName("ItemSet");for(int i=0;i<sets.getLength();i++){Element set=(Element)sets.item(i);if(set.getAttribute("id").equals(items.getAttribute("activeItemSet")))set.setAttribute("useSecondWeaponSet",value);}});}
   public static String duplicateActive(String xml,String section,String tag,String title){String active=activeAttribute(section);return edit(xml,d->{Element owner=first(d,section);if(owner==null)throw new IllegalArgumentException("Build section is missing");NodeList sets=owner.getElementsByTagName(tag);if(sets.getLength()==0)throw new IllegalArgumentException("No set is available to duplicate");Element original=null;int next=1;for(int i=0;i<sets.getLength();i++){Element set=(Element)sets.item(i);String id=tag.equals("Spec")?String.valueOf(i+1):set.getAttribute("id");try{next=Math.max(next,Integer.parseInt(id)+1);}catch(Exception ignored){}if(id.equals(owner.getAttribute(active)))original=set;}if(original==null)original=(Element)sets.item(0);Element copy=(Element)original.cloneNode(true);copy.setAttribute("title",title);if(!tag.equals("Spec"))copy.setAttribute("id",String.valueOf(next));owner.appendChild(copy);owner.setAttribute(active,String.valueOf(next));});}
   public static String mergePreserved(String original,String exported){

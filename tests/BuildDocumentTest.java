@@ -33,6 +33,22 @@ public class BuildDocumentTest {
     check(set.getElementsByTagName("Skill").getLength()==2,"New skills belong to the active skill set");
     String notes=BuildDocument.setNotes(xml,"<notes> & symbols");check(BuildDocument.notes(notes).equals("<notes> & symbols"),"Notes roundtrip");
     check(BuildCodec.parse(notes).getElementsByTagName("Future").getLength()==1,"Unknown XML section survives edit");
-    System.out.println("PASS: active skill-set isolation, skill creation, escaped notes, unknown section preservation");
+    String linked="<PathOfBuilding2><Tree activeSpec=\"1\"><Spec title=\"Level 10 - Early\"/><Spec title=\"Level 22 - Swap\"/><Spec title=\"Level 31 - Later\"/><Spec title=\"Unmatched\"/></Tree><Skills activeSkillSet=\"9\"><SkillSet id=\"9\" title=\"Level 10 - Early\"/><SkillSet id=\"7\" title=\"Level 22 - Swap\"/></Skills><Items activeItemSet=\"5\"><ItemSet id=\"3\" title=\"Level 22 - Swap\"/><ItemSet id=\"5\" title=\"Level 10 - Early\"/></Items><Config activeConfigSet=\"4\"/><Future value=\"keep\"/></PathOfBuilding2>";
+    BuildDocument.LinkedSelection selected=BuildDocument.selectTree(linked,"2");
+    d=BuildCodec.parse(selected.xml);
+    check(BuildDocument.first(d,"Tree").getAttribute("activeSpec").equals("2"),"Tree selected");
+    check(BuildDocument.first(d,"Skills").getAttribute("activeSkillSet").equals("7"),"Linked skills by title, not order");
+    check(BuildDocument.first(d,"Items").getAttribute("activeItemSet").equals("3"),"Linked gear by title, not order");
+    check(BuildDocument.first(d,"Config").getAttribute("activeConfigSet").equals("4"),"Config preserved");
+    check(BuildDocument.first(d,"Future")!=null,"Unknown fields preserved during linking");
+    check(BuildDocument.selectTree(selected.xml,"2").xml.equals(selected.xml),"Repeated selection avoids reload");
+    BuildDocument.LinkedSelection later=BuildDocument.selectTree(selected.xml,"3");
+    check(BuildDocument.first(BuildCodec.parse(later.xml),"Skills").getAttribute("activeSkillSet").equals("7"),"Hold latest authored skill stage until next");
+    BuildDocument.LinkedSelection unmatched=BuildDocument.selectTree(later.xml,"4");
+    check(!unmatched.notice.isEmpty()&&BuildDocument.first(BuildCodec.parse(unmatched.xml),"Skills").getAttribute("activeSkillSet").equals("7"),"Unmatched stages keep current sets and warn");
+    String ambiguous=linked.replace("Level 22 - Swap\"/></Skills>","Level 22 - Alternative\"/><SkillSet id=\"8\" title=\"Level 22 - Other\"/></Skills>");
+    BuildDocument.LinkedSelection uncertain=BuildDocument.selectTree(ambiguous,"2");
+    check(!uncertain.notice.isEmpty()&&BuildDocument.first(BuildCodec.parse(uncertain.xml),"Skills").getAttribute("activeSkillSet").equals("9"),"Ambiguous stage must not guess");
+    System.out.println("PASS: active skill-set isolation, skill creation, escaped notes, unknown section preservation, linked checkpoints");
   }
 }

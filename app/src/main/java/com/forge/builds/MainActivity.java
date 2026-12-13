@@ -168,7 +168,7 @@ public final class MainActivity extends Activity implements EngineBridge.Listene
     LinearLayout tools=u.row();u.weighted(tools,u.button("Fit build",()->treeView.fit()));u.weighted(tools,u.button("Ascendancy",()->{treeView.showAscendancy(true); }));u.weighted(tools,u.button("Main tree",()->treeView.showAscendancy(false)));body.addView(tools);
     LinearLayout versionRow=u.row();versionRow.setGravity(android.view.Gravity.CENTER_VERTICAL);TextView versionText=u.label(treeLabel(version)+" · "+allocated.length()+" allocated · Pinch to zoom · Tap to inspect");versionRow.addView(versionText,new LinearLayout.LayoutParams(0,-2,1));versionRow.addView(u.button("Tree version",this::treeVersionDialog));body.addView(versionRow);
   }
-  // Level slider: previews the build's own tree sets (checkpoints) at a level; never edits or saves the build.
+  // Drag previews checkpoints locally; releasing or selecting a checkpoint applies the linked sets once.
   private LevelPlan levelPlan;private TextView levelStatus,levelBudget;private SeekBar levelBar;
   private void levelSlider(LinearLayout body,String version){
     LinearLayout box=u.column();box.setPadding(0,u.dp(4),0,0);LinearLayout top=u.row();TextView value=u.text("Lv —",14,Ui.TEXT);value.setTypeface(Typeface.DEFAULT,Typeface.BOLD);value.setMinWidth(u.dp(52));top.addView(value);
@@ -189,10 +189,30 @@ public final class MainActivity extends Activity implements EngineBridge.Listene
     engine.call("forge",j("name","forgeLevelPlan"),r->{if(closed||levelBar!=bar||!origin.equals(buildId)||revision!=generation)return;JSONObject d=r.optJSONObject("data");if(d==null||d.has("error")){status.setText("Level plan unavailable: "+(d==null?responseError(r):d.optString("error")));return;}
       LevelPlan plan=levelPlanFrom(d,notes,version);levelPlan=plan;
       if(plan.checkpoints.isEmpty()){status.setText("Level plan: "+plan.summary()+". Name a tree set like \"Level 22 - Gas Arrow\" (or give its level in the notes) to use the slider.");return;}
-      bar.setEnabled(true);bar.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener(){public void onProgressChanged(SeekBar s,int p,boolean user){if(user)showLevel(p+1,value);}public void onStartTrackingTouch(SeekBar s){}public void onStopTrackingTouch(SeekBar s){}});
-      for(LevelPlan.Checkpoint c:plan.checkpoints){Button b=u.button("Lv "+c.level+" · "+shortTitle(c.spec.title),()->{bar.setProgress(c.level-1);showLevel(c.level,value);});LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(-2,-2);lp.rightMargin=u.dp(6);snaps.addView(b,lp);}
+      bar.setEnabled(true);bar.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener(){public void onProgressChanged(SeekBar s,int p,boolean user){if(user)showLevel(p+1,value);}public void onStartTrackingTouch(SeekBar s){}public void onStopTrackingTouch(SeekBar s){applyCheckpoint(plan.at(s.getProgress()+1));}});
+      for(LevelPlan.Checkpoint c:plan.checkpoints){Button b=u.button("Lv "+c.level+" · "+shortTitle(c.spec.title),()->{bar.setProgress(c.level-1);showLevel(c.level,value);applyCheckpoint(c);});LinearLayout.LayoutParams lp=new LinearLayout.LayoutParams(-2,-2);lp.rightMargin=u.dp(6);snaps.addView(b,lp);}
       Button current=u.button("Current tree",()->{endLevelPreview();value.setText("Lv —");});snaps.addView(current);
-      status.setText("Level plan: "+plan.summary()+". Drag to preview; the build itself does not change.");});
+      status.setText("Level plan: "+plan.summary()+". Drag to preview; release to apply linked sets.");for(LevelPlan.Checkpoint c:plan.checkpoints){if(c.spec.active){bar.setProgress(c.level-1);value.setText("Lv "+c.level);break;}}});
+  }
+  private void applyCheckpoint(LevelPlan.Checkpoint c){
+    if(c==null||!available())return;
+    // Confirm the engine's authored index still identifies the same tree in the saved document.
+    Element tree=BuildDocument.first(BuildCodec.parse(xml),"Tree");
+    Element spec=tree==null?null:(Element)tree.getElementsByTagName("Spec").item(c.index);
+    if(spec==null||!c.spec.title.equals(spec.getAttribute("title"))||!c.spec.treeVersion.equals(spec.getAttribute("treeVersion"))){
+      endLevelPreview();error("The checkpoint changed. Reopen the tree and try again.");return;
+    }
+    applyTreeSet(String.valueOf(c.index+1));
+  }
+  private void applyTreeSet(String id){
+    if(!available())return;
+    try{
+      BuildDocument.LinkedSelection selected=BuildDocument.selectTree(xml,id);
+      if(!selected.notice.isEmpty())Toast.makeText(this,selected.notice,Toast.LENGTH_LONG).show();
+      if(selected.xml.equals(xml)){endLevelPreview();return;}
+      if(levelBar!=null)levelBar.setEnabled(false);
+      editXml(selected.xml,null);
+    }catch(Exception ex){endLevelPreview();error(ex.getMessage());}
   }
   // The canvas takes the remaining height. Reserve these lines before scrubbing updates their text.
   private TextView levelSummaryLine(String text,int color){
@@ -310,7 +330,7 @@ public final class MainActivity extends Activity implements EngineBridge.Listene
     new AlertDialog.Builder(this).setTitle("Build sets").setItems(labels,(dialog,which)->{
       String section=sections[which],tag=tags[which];Element owner=BuildDocument.first(BuildCodec.parse(xml),section);if(owner==null)return;NodeList sets=owner.getElementsByTagName(tag);String[] names=new String[sets.getLength()+1];String[] ids=new String[sets.getLength()];String active=owner.getAttribute(BuildDocument.activeAttribute(section));
       for(int i=0;i<sets.getLength();i++){Element set=(Element)sets.item(i);ids[i]=tag.equals("Spec")?String.valueOf(i+1):set.getAttribute("id");String title=set.getAttribute("title");names[i]=(ids[i].equals(active)?"Selected · ":"")+(title.isEmpty()?"Set "+ids[i]:title)+(tag.equals("Spec")&&!set.getAttribute("treeVersion").isEmpty()&&!title.contains(treeLabel(set.getAttribute("treeVersion")))?" · "+treeLabel(set.getAttribute("treeVersion")):"");}names[names.length-1]="Duplicate selected set";
-      new AlertDialog.Builder(this).setTitle(labels[which]).setItems(names,(d,i)->{if(i==ids.length)prompt("Duplicate set","Set name","New set",name->editXml(BuildDocument.duplicateActive(xml,section,tag,name),null));else editXml(BuildDocument.setActive(xml,section,ids[i]),null);}).setNegativeButton("Close",null).show();
+      new AlertDialog.Builder(this).setTitle(labels[which]).setItems(names,(d,i)->{if(i==ids.length)prompt("Duplicate set","Set name","New set",name->editXml(BuildDocument.duplicateActive(xml,section,tag,name),null));else if(section.equals("Tree"))applyTreeSet(ids[i]);else if(!ids[i].equals(active))editXml(BuildDocument.setActive(xml,section,ids[i]),null);}).setNegativeButton("Close",null).show();
     }).setNegativeButton("Close",null).show();
   }
   private void gemPicker(boolean support,Integer group,Integer index){
@@ -415,7 +435,7 @@ public final class MainActivity extends Activity implements EngineBridge.Listene
     }xml=complete;engineXml=exported;fetchAll(then);}catch(Exception ex){restoreEngine(previous,turn,ex.getMessage());}});}
   private void mutate(String type,JSONObject args){mutate(type,args,null);}
   private void mutate(String type,JSONObject args,Runnable then){if(!available()||!persist())return;busy=true;int turn=++generation;String previous=engineXml;setStatus("Recalculating with PoB\u2026");engine.call(type,args,r->{if(turn!=generation)return;String e=responseError(r);if(!e.isEmpty()){restoreEngine(previous,turn,e);return;}afterMutation(type,args,then);});}
-  private void editXml(String next,Runnable then){if(!available())return;final String incoming;try{incoming=BuildDocument.normalizeRoot(notesDraft==null?next:BuildDocument.setNotes(next,notesDraft));}catch(Exception ex){error(ex.getMessage());return;}if(!persist())return;busy=true;int turn=++generation;String previous=engineXml;setStatus("Applying build changes…");engine.call("loadBuild",j("xml",incoming),r->{if(turn!=generation)return;if(!r.optBoolean("success")||!responseError(r).isEmpty()){restoreEngine(previous,turn,responseError(r));return;}engine.call("exportBuild",null,exported->{if(turn!=generation)return;try{String e=responseError(exported);if(!e.isEmpty())throw new IllegalArgumentException(e);String normalized=BuildCodec.decode(exported.getJSONObject("data").getString("code"));xml=BuildDocument.mergePreserved(incoming,normalized);engineXml=normalized;notesDraft=null;allocated=r.optJSONArray("allocatedNodes");fetchAll(then);}catch(Exception ex){restoreEngine(previous,turn,ex.getMessage());}});});}
+  private void editXml(String next,Runnable then){if(!available())return;if(next.equals(xml)&&notesDraft==null){if(then!=null)then.run();return;}final String incoming;try{incoming=BuildDocument.normalizeRoot(notesDraft==null?next:BuildDocument.setNotes(next,notesDraft));}catch(Exception ex){error(ex.getMessage());return;}if(!persist())return;busy=true;int turn=++generation;String previous=engineXml;setStatus("Applying build changes…");engine.call("loadBuild",j("xml",incoming),r->{if(turn!=generation)return;if(!r.optBoolean("success")||!responseError(r).isEmpty()){restoreEngine(previous,turn,responseError(r));return;}engine.call("exportBuild",null,exported->{if(turn!=generation)return;try{String e=responseError(exported);if(!e.isEmpty())throw new IllegalArgumentException(e);String normalized=BuildCodec.decode(exported.getJSONObject("data").getString("code"));xml=BuildDocument.mergePreserved(incoming,normalized);engineXml=normalized;notesDraft=null;allocated=r.optJSONArray("allocatedNodes");fetchAll(then);}catch(Exception ex){restoreEngine(previous,turn,ex.getMessage());}});});}
   private boolean persist(){if(!loaded||xml.isEmpty())return true;try{if(notesDraft!=null){xml=BuildDocument.setNotes(xml,notesDraft);notesDraft=null;}store.save(buildId,buildName,xml,source);return true;}catch(Exception ex){setStatus("Save failed: "+ex.getMessage());return false;}}
 
   private void newBuild(){if(!available())return;try{String blank=asset("blank.xml");prompt("New build","Build name","New build",name->loadXml(blank,name,"Created on this device",null));}catch(Exception ex){error(ex.getMessage());}}
