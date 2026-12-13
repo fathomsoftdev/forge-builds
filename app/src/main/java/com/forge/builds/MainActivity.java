@@ -210,8 +210,9 @@ public final class MainActivity extends Activity implements EngineBridge.Listene
       BuildDocument.LinkedSelection selected=BuildDocument.selectTree(xml,id);
       if(!selected.notice.isEmpty())Toast.makeText(this,selected.notice,Toast.LENGTH_LONG).show();
       if(selected.xml.equals(xml)){endLevelPreview();return;}
-      if(levelBar!=null)levelBar.setEnabled(false);
       editXml(selected.xml,null);
+      if(busy&&levelBar!=null)levelBar.setEnabled(false);
+      else if(!busy)endLevelPreview();
     }catch(Exception ex){endLevelPreview();error(ex.getMessage());}
   }
   // The canvas takes the remaining height. Reserve these lines before scrubbing updates their text.
